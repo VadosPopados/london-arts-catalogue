@@ -17,6 +17,7 @@ import argparse
 import concurrent.futures as cf
 import datetime as dt
 import hashlib
+import html as html_lib
 import json
 import re
 import sys
@@ -25,6 +26,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urldefrag
 
 import requests
+from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 from dateutil import parser as dparser
 
@@ -37,6 +39,7 @@ REPORT = ROOT / "public" / "data" / "report.json"
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+LONDON = ZoneInfo("Europe/London")
 TODAY = dt.date.today()
 HORIZON = TODAY + dt.timedelta(days=550)
 
@@ -55,6 +58,7 @@ RE_UNTIL = re.compile(r"\b(?:until|ends?|closes?|runs? until|to)\s+" + WD + DAY 
 RE_DATE = re.compile(r"\b" + WD + DAY + r"\s+" + MON + r"(?:,?\s+" + YEAR + r")?\b", re.I)
 RE_TIME = re.compile(r"\b(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\b|\b([01]?\d|2[0-3]):([0-5]\d)\b", re.I)
 
+GENERIC_TITLES = {"what's on", "whats on", "exhibitions", "events", "main navigation", "menu", "home", ""}
 EVENT_TYPES = ("Event", "ExhibitionEvent", "MusicEvent", "TheaterEvent",
                "EducationEvent", "VisualArtsEvent", "SocialEvent", "LiteraryEvent")
 
@@ -110,6 +114,8 @@ def parse_iso(s) -> tuple[dt.date | None, str | None]:
         except (ValueError, OverflowError):
             return None, None
     has_time = "T" in s and not re.search(r"T00:00(:00)?", s)
+    if v.tzinfo is not None:
+        v = v.astimezone(LONDON)
     return v.date(), (v.strftime("%H:%M") if has_time else None)
 
 
@@ -198,6 +204,7 @@ def clean(s, n=None):
     if not s:
         return ""
     s = BeautifulSoup(s, "html.parser").get_text(" ") if "<" in s else s
+    s = html_lib.unescape(html_lib.unescape(s))
     s = re.sub(r"\s+", " ", s).strip()
     if n and len(s) > n:
         s = s[: n - 1].rsplit(" ", 1)[0] + "…"
@@ -215,9 +222,10 @@ def extract(html: str, url: str, venue: dict) -> list[dict]:
     title = meta(soup, "og:title", "twitter:title") or (soup.h1.get_text(" ") if soup.h1 else "") \
         or (soup.title.get_text() if soup.title else "")
     title = strip_site(clean(title), venue["name"])
-    h1 = clean(soup.h1.get_text(" ")) if soup.h1 else ""
-    if h1 and 3 < len(h1) < 160 and h1.lower() not in ("what's on", "exhibitions", "events"):
-        title = h1
+    h1s = [clean(h.get_text(" ")) for h in soup.find_all("h1")]
+    h1s = [h for h in h1s if 3 < len(h) < 160 and h.lower() not in GENERIC_TITLES]
+    if h1s and (not title or title.lower() in GENERIC_TITLES or title.lower() == venue["name"].lower()):
+        title = h1s[0]
     desc = clean(meta(soup, "og:description", "description", "twitter:description"), 400)
     image = meta(soup, "og:image", "twitter:image")
     out = []
@@ -234,6 +242,11 @@ def extract(html: str, url: str, venue: dict) -> list[dict]:
             e = None  # concert with a sale window etc.
         if not want_range and e == s:
             e = None
+        loc = obj.get("location")
+        loc = loc[0] if isinstance(loc, list) and loc else loc
+        loc_name = clean(" ".join(str(loc.get(k) or "") for k in ("name", "address")) if isinstance(loc, dict) else str(loc or ""))
+        if venue.get("require_location") and loc_name and not re.search(venue["require_location"], loc_name, re.I):
+            continue
         out.append(dict(title=clean(obj.get("name")) or title, start=s, end=e, time=st,
                         image=first(obj.get("image")) or image,
                         description=clean(obj.get("description"), 400) or desc))
@@ -258,6 +271,8 @@ def extract(html: str, url: str, venue: dict) -> list[dict]:
     else:
         near = main_text[:1500]
 
+    if venue.get("require_location") and not re.search(venue["require_location"], near + " " + dateish, re.I):
+        return [dict(skip="location")]
     s = e = tm = None
     for chunk in (dateish, near, main_text):
         if not chunk:
@@ -329,21 +344,23 @@ def classify(ev, venue):
     return venue.get("short_as", "lectures")
 
 
-def keep(ev, venue) -> bool:
+def keep(ev, venue, explain=False):
+    def no(reason):
+        return reason if explain else False
     end = ev["end"] or ev["start"]
     if end and end < TODAY:
-        return False
+        return no("past")
     if ev["start"] and ev["start"] > HORIZON:
-        return False
+        return no("too far ahead")
     if ev["category"] == "exhibitions" and venue["category"] == "exhibitions" and venue.get("min_days") and ev["start"] and ev["end"]:
         if (ev["end"] - ev["start"]).days < venue["min_days"]:
-            return False
+            return no("too short for exhibition")
     if ev["category"] != "exhibitions" and ev["end"] and ev["start"] and (ev["end"] - ev["start"]).days > 3:
-        return False  # a "talk" spanning weeks is really a display/course
+        return no("multi-day talk")  # a "talk" spanning weeks is really a display/course
     if venue.get("keywords") and ev["category"] != "exhibitions":
         hay = f"{ev['title']} {ev['description']}".lower()
         if not any(re.search(r"\b" + re.escape(k) + r"\w{0,3}\b", hay) for k in venue["keywords"]):
-            return False
+            return no("no keyword")
     return True
 
 
@@ -381,7 +398,7 @@ def scrape_spektrix(venue, rep):
 
 def scrape_venue(venue, debug=False):
     t0 = time.time()
-    rep = dict(venue=venue["id"], links=0, pages_ok=0, no_date=0, kept=0, error=None, samples=[])
+    rep = dict(venue=venue["id"], links=0, pages_ok=0, no_date=0, kept=0, error=None, dropped={}, samples=[])
     events = []
     try:
         if venue.get("spektrix"):
@@ -403,12 +420,18 @@ def scrape_venue(venue, debug=False):
                 if len(rep["samples"]) < 3:
                     rep["samples"].append(f"NODATE {u}")
             for it in items:
+                if it.get("skip"):
+                    rep["dropped"][it["skip"]] = rep["dropped"].get(it["skip"], 0) + 1
+                    continue
                 ev = dict(it, url=u, venue=venue["name"], venue_id=venue["id"])
                 ev["category"] = classify(ev, venue)
                 if venue.get("exclude_title") and re.search(venue["exclude_title"], ev["title"], re.I):
                     continue
-                if keep(ev, venue):
+                why = keep(ev, venue, explain=True)
+                if why is True:
                     events.append(ev)
+                else:
+                    rep["dropped"][why] = rep["dropped"].get(why, 0) + 1
             time.sleep(0.5)
     except Exception as e:  # never let one venue kill the run
         rep["error"] = f"{e.__class__.__name__}: {e}"
@@ -443,13 +466,15 @@ def dedupe_cross_venue(merged):
     """Orchestra sites (LSO, LPO, Philharmonia) repeat hall listings: drop the copy."""
     by_slot = {}
     for e in merged.values():
-        if e["category"] == "concerts" and e.get("time"):
-            by_slot.setdefault((e["start"], e["time"]), []).append(e)
+        if e["category"] == "concerts":
+            by_slot.setdefault(e["start"], []).append(e)
     drop = set()
     for items in by_slot.values():
         for i, a in enumerate(items):
             for b in items[i + 1:]:
                 if a["venue_id"] == b["venue_id"] or b["id"] in drop or a["id"] in drop:
+                    continue
+                if a.get("time") and b.get("time") and a["time"] != b["time"]:
                     continue
                 ta, tb = _tokens(a["title"]), _tokens(b["title"])
                 if ta and tb and len(ta & tb) / min(len(ta), len(tb)) >= 0.5:
@@ -474,6 +499,7 @@ def main():
     if OUT.exists():
         old = json.loads(OUT.read_text()).get("events", [])
     old_by_id = {e["id"]: e for e in old}
+    old_venues = {e["venue_id"] for e in old}
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 
     results, reports = {}, []
@@ -492,7 +518,9 @@ def main():
             continue
         for ev in events:
             j = to_json(ev)
-            j["first_seen"] = old_by_id.get(j["id"], {}).get("first_seen", now)
+            # a venue scraped for the first time shouldn't flag its whole programme as new
+            fallback = now if vid in old_venues else "initial"
+            j["first_seen"] = old_by_id.get(j["id"], {}).get("first_seen", fallback)
             merged[j["id"]] = j
     for e in old:  # venues not scraped this run (--only)
         if e["venue_id"] not in scraped_ids and (e.get("end") or e.get("start") or "9") >= TODAY.isoformat():

@@ -73,6 +73,7 @@ main { padding: 0 1.25rem 3rem; max-width: 1400px; }
 .chip.open { color: var(--new); }
 .chip.close { color: var(--closing); }
 .chip.more { color: var(--muted); }
+.cnt { display: none; }
 .going { position: absolute; top: .25rem; right: .35rem; font-size: .7rem; color: var(--accent); }
 
 #bar { position: fixed; bottom: 1rem; left: 50%; transform: translateX(-50%) translateY(150%); background: var(--fg); color: var(--bg); padding: .6rem 1rem; border-radius: 8px; transition: transform .2s; }
@@ -83,6 +84,6 @@ main { padding: 0 1.25rem 3rem; max-width: 1400px; }
   .cards { grid-template-columns: 1fr; }
   .thumb { flex-basis: 72px; } .thumb img { width: 72px; height: 72px; }
   .day { min-height: 56px; } .chip { display: none; } .chip.open, .chip.close { display: none; }
-  .day::after { content: ""; }
+  .cnt { display: block; margin-top: auto; align-self: center; font-size: .75rem; background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 0 .4rem; }
   .me { margin-left: 0; width: 100%; }
 }

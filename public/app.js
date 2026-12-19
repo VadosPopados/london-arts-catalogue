@@ -236,6 +236,8 @@ function renderCalendar(list) {
       evs.slice(0, 3).forEach((e) => cell.append(chip((e.time ? e.time + " " : "") + e.title)));
       if (evs.length > 3) cell.append(chip(`+${evs.length - 3} more`, "more"));
     }
+    const nAll = isExh ? list.filter((e) => e.start === d || e.end === d).length : list.filter((e) => e.start === d).length;
+    if (nAll) { const c = document.createElement("span"); c.className = "cnt"; c.textContent = nAll; cell.append(c); }
     if (going) { const g = document.createElement("span"); g.className = "going"; g.textContent = `👥 ${going}`; g.title = `${going} interested`; cell.append(g); }
     cell.onclick = () => { S.selDay = S.selDay === d ? null : d; render(); };
     grid.append(cell);

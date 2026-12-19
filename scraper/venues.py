@@ -21,6 +21,18 @@ URLs and link patterns are best guesses checked against the live sites by the
 GitHub Actions run; see data/report.json after each run for per-venue counts.
 """
 
+# Halls that also host pop/tribute/film nights: keep only classical-looking titles.
+CLASSICAL_KEYWORDS = [
+    "orchestra", "symphony", "symphonic", "philharmonic", "sinfonia", "quartet", "quintet", "trio",
+    "piano", "pianist", "violin", "cello", "viola", "harpsichord", "organ", "choir", "choral", "chamber",
+    "recital", "concerto", "sonata", "requiem", "mass", "oratorio", "messiah", "baroque", "opera",
+    "soprano", "mezzo", "tenor", "baritone", "consort", "ensemble", "bach", "mozart", "beethoven",
+    "handel", "haydn", "schubert", "brahms", "vivaldi", "tchaikovsky", "mahler", "chopin", "rachmaninov",
+    "rachmaninoff", "elgar", "debussy", "ravel", "strauss", "dvořák", "dvorak", "sibelius", "shostakovich",
+    "prokofiev", "stravinsky", "verdi", "puccini", "monteverdi", "purcell", "britten", "vaughan williams",
+    "holst", "planets", "four seasons", "candlelit", "carols", "lunchtime concert", "classical",
+]
+
 ART_KEYWORDS = [
     "art", "artist", "painting", "painter", "sculpture", "drawing", "print",
     "gallery", "museum", "exhibition", "curator", "portrait", "architecture",
@@ -67,6 +79,7 @@ VENUES = [
     dict(id="serpentine", name="Serpentine", category="exhibitions",
          listings=["https://www.serpentinegalleries.org/whats-on/"],
          link=r"serpentinegalleries\.org/whats-on/[a-z0-9-]+/?$",
+         exclude=r"podcast|radio|newsletter|park-nights|support",
          min_days=14),
     dict(id="hayward", disabled="blocked by Cloudflare bot check", name="Hayward Gallery", category="exhibitions",
          listings=["https://www.southbankcentre.co.uk/whats-on/art-exhibitions"],
@@ -79,6 +92,7 @@ VENUES = [
     dict(id="barbican-art", name="Barbican Art Gallery", category="exhibitions",
          listings=["https://www.barbican.org.uk/whats-on/art-design"],
          link=r"barbican\.org\.uk/whats-on/20\d\d/event/[a-z0-9-]+/?$",
+         exclude=r"conservatory|tour|cinema|film",
          min_days=14),
     dict(id="dulwich", disabled="blocked by Cloudflare bot check", name="Dulwich Picture Gallery", category="exhibitions",
          listings=["https://www.dulwichpicturegallery.org.uk/whats-on/exhibitions/"],
@@ -118,6 +132,7 @@ VENUES = [
     dict(id="cadogan", name="Cadogan Hall", category="concerts",
          listings=["https://cadoganhall.com/whats-on/"],
          link=r"cadoganhall\.com/(whats-on|events?)/[a-z0-9-]+/?$",
+         keywords=CLASSICAL_KEYWORDS,
          exclude=r"/whats-on/(page|category)/"),
     dict(id="smitf", name="St Martin-in-the-Fields", category="concerts",
          listings=["https://www.stmartin-in-the-fields.org/whats-on/"],
@@ -133,7 +148,8 @@ VENUES = [
     dict(id="sjp", name="St James's Piccadilly", category="concerts",
          listings=["https://www.sjp.org.uk/whats-on/", "https://www.sjp.org.uk/whats-on/?_filter=concerts"],
          link=r"sjp\.org\.uk/whats-on/[a-z0-9-]+/?$",
-         exclude_title=r"\b(service|eucharist|evensong|worship|mass|prayer|market|annunciation|advent|christmas day|carol service)\b"),
+         keywords=CLASSICAL_KEYWORDS,
+         exclude_title=r"\b(service|eucharist|evensong|worship|mass|prayer|market|annunciation|advent|christmas day|carol service|market|marketplace|forum|liturgy)\b"),
     dict(id="lso", name="LSO (Barbican)", category="concerts",
          listings=["https://www.lso.co.uk/whats-on/"] + [f"https://www.lso.co.uk/whats-on/page/{i}/" for i in range(2, 6)],
          link=r"lso\.co\.uk/whats-on/[a-z0-9-]+/?$",
@@ -142,12 +158,12 @@ VENUES = [
     dict(id="lpo", name="LPO (Royal Festival Hall)", category="concerts",
          listings=["https://www.lpo.org.uk/whats-on/"],
          link=r"lpo\.org\.uk/event/[a-z0-9-]+/?$",
-         require_text=r"Royal Festival Hall|Queen Elizabeth Hall", max_events=150),
+         require_location=r"Royal Festival Hall|Queen Elizabeth Hall|Southbank|London", max_events=150),
     dict(id="philharmonia", name="Philharmonia (Royal Festival Hall)", category="concerts",
          listings=["https://philharmonia.co.uk/whats-on/"] + [f"https://philharmonia.co.uk/whats-on/page/{i}/" for i in range(2, 5)],
          link=r"philharmonia\.co\.uk/whats-on/[a-z0-9-]+/?$",
          exclude=r"/whats-on/(page|category|20\d\d)",
-         require_text=r"Royal Festival Hall|Queen Elizabeth Hall", max_events=120),
+         require_location=r"Royal Festival Hall|Queen Elizabeth Hall|Southbank|London", max_events=120),
 
     # ------------------------------------------------------------------ lectures
     dict(id="gresham", name="Gresham College", category="lectures",
@@ -163,7 +179,7 @@ VENUES = [
          listings=["https://events.bl.uk/", "https://events.bl.uk/?page=2", "https://events.bl.uk/?page=3"],
          link=r"events\.bl\.uk/(events|exhibitions)/[a-z0-9-]+/?$",
          exclude=r"relaxed|accessible|family|tour",
-         keywords=ART_KEYWORDS + ["history", "manuscript", "book", "talk", "lecture"]),
+         keywords=ART_KEYWORDS + ["manuscript", "illuminat"]),
     dict(id="paul-mellon", name="Paul Mellon Centre", category="lectures",
          listings=["https://www.paul-mellon-centre.ac.uk/whats-on"],
          link=r"paul-mellon-centre\.ac\.uk/whats-on/[a-z0-9-]+/[a-z0-9-]+/?$"),
