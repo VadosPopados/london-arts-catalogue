@@ -1,0 +1,396 @@
+{
+ "updated": "2026-12-19T12:33:37+00:00",
+ "venues": [
+  {
+   "venue": "barbican-art",
+   "links": 17,
+   "pages_ok": 17,
+   "no_date": 0,
+   "kept": 17,
+   "error": null,
+   "samples": [
+    "2026-12-18..2027-01-03  Visit the Conservatory",
+    "2026-10-09..2027-02-28  Robert Ryman",
+    "2026-10-01..2027-01-24  Yuko Mohri: In Concert",
+    "2027-04-15..2027-08-29  Characters of Fashion",
+    "2025-02-10..2027-01-01  Concrete and Clay"
+   ],
+   "seconds": 14
+  },
+  {
+   "venue": "barbican-music",
+   "links": 17,
+   "pages_ok": 17,
+   "no_date": 0,
+   "kept": 16,
+   "error": null,
+   "samples": [
+    "2027-01-15..None 19:30 Beatrice Rana in Recital",
+    "2026-12-20..None  London Symphony Orchestra/Gustavo Gimeno",
+    "2026-12-19..None  Christmas Carol Singalong",
+    "2026-12-21..None 19:30 Christmas with King\u2019s College Choir",
+    "2026-12-22..None 19:30 Candlelit Carols"
+   ],
+   "seconds": 14
+  },
+  {
+   "venue": "bm-events",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "british-museum",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "cadogan",
+   "links": 25,
+   "pages_ok": 25,
+   "no_date": 0,
+   "kept": 24,
+   "error": null,
+   "samples": [
+    "2026-12-19..None 19:30 Ralph McTell",
+    "2026-12-20..None 13:30 The Snowman in Concert",
+    "2026-12-21..None 19:30 Go West",
+    "2026-12-23..None 14:30 Candlelit Carols",
+    "2026-12-28..None 17:00 Swing Into Christmas"
+   ],
+   "seconds": 50
+  },
+  {
+   "venue": "courtauld",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "courtauld-talks",
+   "links": 2,
+   "pages_ok": 2,
+   "no_date": 1,
+   "kept": 0,
+   "error": null,
+   "samples": [
+    "NODATE https://courtauld.ac.uk/whats-on/permanent-collection-display/"
+   ],
+   "seconds": 2
+  },
+  {
+   "venue": "design-museum",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 1
+  },
+  {
+   "venue": "dulwich",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "gresham",
+   "links": 5,
+   "pages_ok": 5,
+   "no_date": 5,
+   "kept": 0,
+   "error": null,
+   "samples": [
+    "NODATE https://www.gresham.ac.uk/whats-on/venues",
+    "NODATE https://www.gresham.ac.uk/whats-on/accessibility-barnards-inn-hall",
+    "NODATE https://www.gresham.ac.uk/watch-now/browse-all"
+   ],
+   "seconds": 4
+  },
+  {
+   "venue": "hayward",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "kings-gallery",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "kings-place",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "national-gallery",
+   "links": 9,
+   "pages_ok": 9,
+   "no_date": 0,
+   "kept": 9,
+   "error": null,
+   "samples": [
+    "2026-08-29..2027-09-05  Across the UK",
+    "2026-10-03..2027-01-31  Renoir and Love",
+    "2026-10-15..2027-02-07  Yinka Shonibare and Thomas Gainsborough: A Conversation",
+    "2026-11-21..2027-04-11  Van Eyck: The Portraits",
+    "2027-03-04..2027-05-30  Catharina van Hemessen: Signature Works"
+   ],
+   "seconds": 7
+  },
+  {
+   "venue": "ng-talks",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "npg",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "paul-mellon",
+   "links": 6,
+   "pages_ok": 5,
+   "no_date": 0,
+   "kept": 5,
+   "error": null,
+   "samples": [
+    "2027-01-06..None  British Art in Motion 2026",
+    "2027-01-20..None 05:30 Pleasure Gardens and the Problems of Pleasure; or Who Doesn\u2019t Enjoy a ",
+    "2027-01-28..None 05:30 Cartographies of Repair: Fragmented and Inherited Archives",
+    "2027-02-18..None 03:00 Pre-Conference Workshop, Drawing as Knowledge: Space and Place",
+    "2027-02-19..None 10:00 Drawing as Knowledge: Space and Place"
+   ],
+   "seconds": 5
+  },
+  {
+   "venue": "ra-talks",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 1
+  },
+  {
+   "venue": "royal-academy",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "royal-albert-hall",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "serpentine",
+   "links": 17,
+   "pages_ok": 17,
+   "no_date": 0,
+   "kept": 10,
+   "error": null,
+   "samples": [
+    "2018-03-29..2026-12-31  Serpentine Podcast",
+    "2026-10-08..2027-01-10 10:00 Justin Caguiat: Change Ringing",
+    "2026-09-23..2027-03-07 10:00 Amar Kanwar",
+    "2027-02-11..2027-04-18 10:00 Alechinsky: In Paperland",
+    "2027-04-29..2027-08-22 10:00 Matt Copson"
+   ],
+   "seconds": 18
+  },
+  {
+   "venue": "sjss",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 2
+  },
+  {
+   "venue": "smitf",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 1
+  },
+  {
+   "venue": "southbank",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "tate-britain",
+   "links": 3,
+   "pages_ok": 3,
+   "no_date": 0,
+   "kept": 3,
+   "error": null,
+   "samples": [
+    "2026-11-12..2027-04-11  Vanessa Bell & Duncan Grant Inside Bloomsbury",
+    "2026-10-08..2027-02-14  The 90 s : Art and Fashion",
+    "2027-03-26..2027-08-22  Sonia Boyce"
+   ],
+   "seconds": 2
+  },
+  {
+   "venue": "tate-modern",
+   "links": 4,
+   "pages_ok": 4,
+   "no_date": 0,
+   "kept": 4,
+   "error": null,
+   "samples": [
+    "2026-06-08..2027-05-03  Julio Le Parc Light. Colour. Action.",
+    "2026-06-25..2027-01-03  Frida: The Making of an Icon",
+    "2026-07-14..2027-01-17  Ana Mendieta",
+    "2026-10-14..2027-02-21  Light and Magic The Birth of Art Photography"
+   ],
+   "seconds": 3
+  },
+  {
+   "venue": "va",
+   "links": 5,
+   "pages_ok": 5,
+   "no_date": 0,
+   "kept": 5,
+   "error": null,
+   "samples": [
+    "2026-10-24..2027-01-17  Freddie Mercury | Splendid Things",
+    "2026-04-18..2027-01-10  The Music is Black: A British Story",
+    "2026-05-16..2027-01-10  Rising Voices: Contemporary Art from Asia, Australia and the Pacific",
+    "2026-11-07..2027-05-09  Constantinople to Istanbul: One City, Two Empires",
+    "2027-03-13..2028-01-30  Punk to Pop"
+   ],
+   "seconds": 5
+  },
+  {
+   "venue": "wallace",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 1
+  },
+  {
+   "venue": "wallace-events",
+   "links": 2,
+   "pages_ok": 2,
+   "no_date": 0,
+   "kept": 2,
+   "error": null,
+   "samples": [
+    "2027-03-12..None  Exhibitions and Displays",
+    "2026-12-19..None  Exhibitions, concerts, talks, tours and workshops at the Wallace Colle"
+   ],
+   "seconds": 2
+  },
+  {
+   "venue": "warburg",
+   "links": 0,
+   "pages_ok": 0,
+   "no_date": 0,
+   "kept": 0,
+   "error": null,
+   "samples": [],
+   "seconds": 0
+  },
+  {
+   "venue": "whitechapel",
+   "links": 8,
+   "pages_ok": 8,
+   "no_date": 0,
+   "kept": 4,
+   "error": null,
+   "samples": [
+    "2026-10-07..2027-02-14  Cecilia Vicu\u00f1a: Living Threads",
+    "2026-10-07..2027-02-14  Cecilia Vicu\u00f1a: Foraging Quipu",
+    "2026-10-07..2027-01-17  Screen Portraits: Whitechapel Gallery Artists \u2013 Part 2",
+    "2027-03-17..2027-09-05  Through Holes in the Clouds"
+   ],
+   "seconds": 18
+  },
+  {
+   "venue": "wigmore",
+   "links": 12,
+   "pages_ok": 12,
+   "no_date": 0,
+   "kept": 12,
+   "error": null,
+   "samples": [
+    "2026-12-19..None 19:30 Boris Giltburg piano",
+    "2026-12-20..None 11:30 Will Duerden double bass ; Svitlana Kosenko piano",
+    "2026-12-20..None 19:30 Alina Ibragimova violin ; C\u00e9dric Tiberghien piano",
+    "2026-12-21..None 13:00 The Cardinall\u2019s Musick",
+    "2026-12-21..None 19:30 Jean-Efflam Bavouzet piano"
+   ],
+   "seconds": 10
+  }
+ ]
+}
