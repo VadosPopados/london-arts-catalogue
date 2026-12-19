@@ -5,59 +5,65 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>London Arts</title>
   <meta name="robots" content="noindex">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23004225'/><text x='50' y='70' font-size='62' text-anchor='middle' fill='%23F6F3EC' font-family='Georgia'>L</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <div class="brand">
-      <h1>London Arts</h1>
-      <span id="updated" class="muted"></span>
-    </div>
-    <nav class="tabs" role="tablist">
-      <button role="tab" data-tab="exhibitions" aria-selected="true">Exhibitions</button>
-      <button role="tab" data-tab="lectures">Lectures</button>
-      <button role="tab" data-tab="concerts">Concerts</button>
-    </nav>
-    <div class="me" id="me" hidden>
-      <label>Shown to friends as
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <h1>London Arts</h1>
+        <span id="updated" class="updated"></span>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="Sections">
+        <button role="tab" id="tab-exhibitions" aria-controls="panel" data-tab="exhibitions" aria-selected="true">Exhibitions<span class="tabcount" hidden></span></button>
+        <button role="tab" id="tab-lectures" aria-controls="panel" data-tab="lectures" aria-selected="false" tabindex="-1">Lectures<span class="tabcount" hidden></span></button>
+        <button role="tab" id="tab-concerts" aria-controls="panel" data-tab="concerts" aria-selected="false" tabindex="-1">Concerts<span class="tabcount" hidden></span></button>
+      </nav>
+      <div class="me" id="me" hidden>
+        <label for="myname">Shown to friends as</label>
         <input id="myname" maxlength="40" autocomplete="nickname">
-      </label>
+      </div>
     </div>
   </header>
 
-  <section class="toolbar">
-    <div class="seg" role="group" aria-label="View">
-      <button data-view="list" aria-pressed="true">List</button>
-      <button data-view="calendar">Calendar</button>
+  <section class="filterbar" aria-label="Filters">
+    <div class="filterbar-inner">
+      <button class="filters-toggle" id="filtersToggle" aria-expanded="false" aria-controls="filters">Filters</button>
+      <div class="filters" id="filters">
+        <div class="chips" role="group" aria-label="Timeframe">
+          <button class="chip" data-when="weekend" aria-pressed="false">This Weekend</button>
+          <button class="chip" data-when="14" aria-pressed="false">Next 14 Days</button>
+          <button class="chip" data-when="all" aria-pressed="true">All Upcoming</button>
+        </div>
+        <label class="toggle"><input type="checkbox" id="free"> Free only</label>
+        <select id="area" aria-label="Area"><option value="">All areas</option></select>
+        <select id="status" aria-label="Status">
+          <option value="active">Active</option>
+          <option value="shortlisted">Shortlisted</option>
+          <option value="booked">Booked</option>
+          <option value="hidden">Hidden</option>
+        </select>
+        <label class="toggle" id="goingwrap" hidden><input type="checkbox" id="onlygoing"> Friends interested</label>
+        <input id="q" type="search" placeholder="Search titles, venues, performers" aria-label="Search">
+      </div>
+      <div class="views" role="group" aria-label="View">
+        <button data-view="list" aria-pressed="true">List</button>
+        <button data-view="calendar" aria-pressed="false">Calendar</button>
+      </div>
     </div>
-    <input id="q" type="search" placeholder="Search title or venue">
-    <select id="venue"><option value="">All venues</option></select>
-    <label class="chk"><input type="checkbox" id="onlynew"> New only</label>
-    <label class="chk" id="goingwrap" hidden><input type="checkbox" id="onlygoing"> Friends interested</label>
   </section>
 
-  <main id="main"><p class="muted">Loading…</p></main>
+  <main id="panel" role="tabpanel" aria-labelledby="tab-exhibitions" tabindex="-1">
+    <p class="empty">Loading…</p>
+  </main>
 
-  <template id="card-tpl">
-    <article class="card">
-      <a class="thumb" target="_blank" rel="noopener"><img alt="" loading="lazy"></a>
-      <div class="body">
-        <div class="badges"></div>
-        <h3><a class="title" target="_blank" rel="noopener"></a></h3>
-        <div class="meta"><span class="venue"></span> · <span class="when"></span></div>
-        <p class="desc"></p>
-        <div class="people"></div>
-        <div class="actions">
-          <span class="interest"></span>
-          <span class="cal">
-            <a class="gcal" target="_blank" rel="noopener">Google Calendar</a>
-            <a class="ics" href="#">Apple / Outlook (.ics)</a>
-          </span>
-        </div>
-      </div>
-    </article>
-  </template>
+  <footer class="foot">
+    <span>Listings gathered daily from venue websites. Always check the venue page before you travel.</span>
+  </footer>
 
   <script src="app.js"></script>
 </body>

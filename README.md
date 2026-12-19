@@ -84,6 +84,8 @@ which is fine as long as step 3 covers every hostname.
   **Scrape events** → **Run workflow**.
 - **Per-venue health**: `public/data/report.json` lists links found, pages read
   and events kept for every venue after each run.
+- **Shortlist / Booked / Hide** are personal and saved in each browser
+  (localStorage), so they don't sync between devices.
 - **Names**: each friend can set how they appear ("Shown to friends as") in the
   top-right corner; it defaults to the part of their email before the @.
 
