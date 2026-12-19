@@ -37,7 +37,7 @@ ART_KEYWORDS = [
     "art", "artist", "painting", "painter", "sculpture", "drawing", "print",
     "gallery", "museum", "exhibition", "curator", "portrait", "architecture",
     "renaissance", "baroque", "impressionis", "modernis", "medieval", "icon",
-    "photograph", "design", "craft", "collection", "masterpiece", "fresco",
+    "photograph", "masterpiece", "fresco", "old master", "art history",
     "turner", "rembrandt", "van gogh", "michelangelo", "leonardo", "titian",
 ]
 
@@ -158,15 +158,16 @@ VENUES = [
     dict(id="lpo", name="LPO (Royal Festival Hall)", category="concerts",
          listings=["https://www.lpo.org.uk/whats-on/"],
          link=r"lpo\.org\.uk/event/[a-z0-9-]+/?$",
-         require_location=r"Royal Festival Hall|Queen Elizabeth Hall|Southbank|London", max_events=150),
+         require_location=r"Royal Festival Hall|Queen Elizabeth Hall|Southbank Centre|Purcell Room", max_events=150),
     dict(id="philharmonia", name="Philharmonia (Royal Festival Hall)", category="concerts",
          listings=["https://philharmonia.co.uk/whats-on/"] + [f"https://philharmonia.co.uk/whats-on/page/{i}/" for i in range(2, 5)],
          link=r"philharmonia\.co\.uk/whats-on/[a-z0-9-]+/?$",
          exclude=r"/whats-on/(page|category|20\d\d)",
-         require_location=r"Royal Festival Hall|Queen Elizabeth Hall|Southbank|London", max_events=120),
+         require_location=r"Royal Festival Hall|Queen Elizabeth Hall|Southbank Centre|Purcell Room", max_events=120),
 
     # ------------------------------------------------------------------ lectures
     dict(id="gresham", name="Gresham College", category="lectures",
+         disabled="listing is built by JavaScript; series pages only list past lectures",
          listings=["https://www.gresham.ac.uk/whats-on/venues/lecture-series-2026-27"],
          sublink=r"gresham\.ac\.uk/watch-now/series/[a-z0-9-]+/?$",
          link=r"gresham\.ac\.uk/watch-now/[a-z0-9-]+/?$",

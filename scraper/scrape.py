@@ -448,7 +448,18 @@ def ev_id(ev):
     return hashlib.sha1(f"{ev['url']}|{ev['start']}|{ev.get('time') or ''}".encode()).hexdigest()[:12]
 
 
+def fix_time(t, category):
+    """Evening events published as '5:30' without pm show up as 05:30: assume pm."""
+    if t and category != "exhibitions":
+        h, m = map(int, t.split(":"))
+        if 1 <= h <= 7:
+            return f"{h + 12:02d}:{m:02d}"
+    return t
+
+
 def to_json(ev):
+    ev["time"] = fix_time(ev.get("time"), ev["category"])
+    ev["title"] = re.sub(r"\s*\(\d{1,2} [A-Z][a-z]{2} \d{2,4}\)$", "", ev["title"])
     return {
         "id": ev_id(ev), "category": ev["category"], "venue": ev["venue"], "venue_id": ev["venue_id"],
         "title": ev["title"], "url": ev["url"],
