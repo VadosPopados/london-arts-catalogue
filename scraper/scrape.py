@@ -211,7 +211,7 @@ def strip_site(title: str, venue_name: str) -> str:
 
 def extract(html: str, url: str, venue: dict) -> list[dict]:
     soup = BeautifulSoup(html, "html.parser")
-    want_range = venue["category"] == "exhibitions"
+    want_range = venue["category"] in ("exhibitions", "auto")
     title = meta(soup, "og:title", "twitter:title") or (soup.h1.get_text(" ") if soup.h1 else "") \
         or (soup.title.get_text() if soup.title else "")
     title = strip_site(clean(title), venue["name"])
@@ -293,7 +293,18 @@ def discover(venue) -> list[str]:
     pat = re.compile(venue["link"], re.I)
     exc = re.compile(venue["exclude"], re.I) if venue.get("exclude") else None
     links: list[str] = []
-    for lurl in venue["listings"]:
+    listings = list(venue["listings"])
+    if venue.get("sublink"):  # two-level sites: listing -> series pages -> events
+        sub = re.compile(venue["sublink"], re.I)
+        for lurl in venue["listings"]:
+            html = fetch(lurl)
+            if html:
+                for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
+                    u = urldefrag(urljoin(lurl, a["href"].strip()))[0].split("?")[0]
+                    if sub.search(u) and u not in listings:
+                        listings.append(u)
+        listings = listings[: venue.get("max_sublistings", 40)]
+    for lurl in listings:
         html = fetch(lurl)
         if not html:
             continue
@@ -306,20 +317,66 @@ def discover(venue) -> list[str]:
     return links[: venue.get("max_events", 120)]
 
 
+def classify(ev, venue):
+    """For category "auto": long-running items are exhibitions, short ones use `short_as`."""
+    if venue["category"] != "auto":
+        return venue["category"]
+    if ev["start"] and ev["end"] and (ev["end"] - ev["start"]).days >= venue.get("min_days", 14):
+        return "exhibitions"
+    if ev["end"] and not ev["start"]:
+        return "exhibitions"
+    ev["end"] = None if ev["end"] == ev["start"] else ev["end"]
+    return venue.get("short_as", "lectures")
+
+
 def keep(ev, venue) -> bool:
     end = ev["end"] or ev["start"]
     if end and end < TODAY:
         return False
     if ev["start"] and ev["start"] > HORIZON:
         return False
-    if venue["category"] == "exhibitions" and venue.get("min_days") and ev["start"] and ev["end"]:
+    if ev["category"] == "exhibitions" and venue["category"] == "exhibitions" and venue.get("min_days") and ev["start"] and ev["end"]:
         if (ev["end"] - ev["start"]).days < venue["min_days"]:
             return False
-    if venue.get("keywords"):
+    if ev["category"] != "exhibitions" and ev["end"] and ev["start"] and (ev["end"] - ev["start"]).days > 3:
+        return False  # a "talk" spanning weeks is really a display/course
+    if venue.get("keywords") and ev["category"] != "exhibitions":
         hay = f"{ev['title']} {ev['description']}".lower()
-        if not any(re.search(r"\b" + re.escape(k), hay) for k in venue["keywords"]):
+        if not any(re.search(r"\b" + re.escape(k) + r"\w{0,3}\b", hay) for k in venue["keywords"]):
             return False
     return True
+
+
+def scrape_spektrix(venue, rep):
+    """Venues whose box office runs on Spektrix expose a public events API."""
+    base = venue["spektrix"].rstrip("/")
+    r = session.get(f"{base}/api/v3/events", timeout=30)
+    r.raise_for_status()
+    events = []
+    for e in r.json():
+        if not e.get("isOnSale", True) and not e.get("firstInstanceDateTime"):
+            continue
+        rep["links"] += 1
+        s, tm = parse_iso(e.get("firstInstanceDateTime"))
+        last, _ = parse_iso(e.get("lastInstanceDateTime"))
+        if not s:
+            continue
+        url = venue.get("event_url", "").format(id=e.get("id"), slug=e.get("webEventId") or e.get("id")) or venue["listings"][0]
+        if any(str(e.get(k, "")).lower() != str(v).lower() for k, v in venue.get("spektrix_filter", {}).items()):
+            continue
+        ev = dict(title=clean(e.get("name")), start=s, end=last if last and last != s else None, time=tm,
+                  image=e.get("imageUrl") or e.get("thumbnailUrl"),
+                  description=clean(e.get("htmlDescription") or e.get("description"), 400),
+                  url=e.get("webUrl") or url, venue=venue["name"], venue_id=venue["id"])
+        if venue.get("exclude_title") and re.search(venue["exclude_title"], ev["title"], re.I):
+            continue
+        ev["category"] = classify(ev, venue)
+        if ev["category"] != "exhibitions" and ev["end"]:
+            ev["end"] = None  # multi-date run: list it on its first date
+        if keep(ev, venue):
+            events.append(ev)
+    rep["pages_ok"] = rep["links"]
+    return events
 
 
 def scrape_venue(venue, debug=False):
@@ -327,20 +384,29 @@ def scrape_venue(venue, debug=False):
     rep = dict(venue=venue["id"], links=0, pages_ok=0, no_date=0, kept=0, error=None, samples=[])
     events = []
     try:
-        links = discover(venue)
+        if venue.get("spektrix"):
+            events = scrape_spektrix(venue, rep)
+            links = []
+        else:
+            links = discover(venue)
         rep["links"] = len(links)
         for u in links:
             html = fetch(u)
             if not html:
                 continue
             rep["pages_ok"] += 1
+            if venue.get("require_text") and not re.search(venue["require_text"], html, re.I):
+                continue
             items = extract(html, u, venue)
             if not items:
                 rep["no_date"] += 1
                 if len(rep["samples"]) < 3:
                     rep["samples"].append(f"NODATE {u}")
             for it in items:
-                ev = dict(it, url=u, venue=venue["name"], venue_id=venue["id"], category=venue["category"])
+                ev = dict(it, url=u, venue=venue["name"], venue_id=venue["id"])
+                ev["category"] = classify(ev, venue)
+                if venue.get("exclude_title") and re.search(venue["exclude_title"], ev["title"], re.I):
+                    continue
                 if keep(ev, venue):
                     events.append(ev)
             time.sleep(0.5)
@@ -369,15 +435,40 @@ def to_json(ev):
     }
 
 
+def _tokens(t):
+    return set(re.findall(r"[a-z]{3,}", t.lower())) - {"the", "and", "with", "concert", "orchestra", "london"}
+
+
+def dedupe_cross_venue(merged):
+    """Orchestra sites (LSO, LPO, Philharmonia) repeat hall listings: drop the copy."""
+    by_slot = {}
+    for e in merged.values():
+        if e["category"] == "concerts" and e.get("time"):
+            by_slot.setdefault((e["start"], e["time"]), []).append(e)
+    drop = set()
+    for items in by_slot.values():
+        for i, a in enumerate(items):
+            for b in items[i + 1:]:
+                if a["venue_id"] == b["venue_id"] or b["id"] in drop or a["id"] in drop:
+                    continue
+                ta, tb = _tokens(a["title"]), _tokens(b["title"])
+                if ta and tb and len(ta & tb) / min(len(ta), len(tb)) >= 0.5:
+                    drop.add(b["id"] if b["venue_id"] in ORCHESTRAS else a["id"])
+    return {k: v for k, v in merged.items() if k not in drop}
+
+
+ORCHESTRAS = {"lso", "lpo", "philharmonia"}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="comma separated venue ids")
     ap.add_argument("--debug", action="store_true")
     args = ap.parse_args()
-    venues = VENUES
+    venues = [v for v in VENUES if not v.get("disabled")]
     if args.only:
         ids = set(args.only.split(","))
-        venues = [v for v in VENUES if v["id"] in ids]
+        venues = [v for v in venues if v["id"] in ids]
 
     old = []
     if OUT.exists():
@@ -412,9 +503,11 @@ def main():
         for e in merged.values():
             e["first_seen"] = "initial"
 
+    merged = dedupe_cross_venue(merged)
     events = sorted(merged.values(), key=lambda e: (e["start"] or "", e.get("time") or "", e["title"]))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"updated": now, "events": events}, ensure_ascii=False, indent=1))
+    reports += [dict(venue=v["id"], disabled=v["disabled"]) for v in VENUES if v.get("disabled")]
     REPORT.write_text(json.dumps({"updated": now, "venues": sorted(reports, key=lambda r: r["venue"])}, indent=1))
     log(f"wrote {len(events)} events")
 
