@@ -9,6 +9,10 @@ on:
         description: "Comma-separated venue ids (blank = all)"
         required: false
         default: ""
+      probe:
+        description: "Debug only: probe these venue ids/URLs instead of scraping"
+        required: false
+        default: ""
       debug:
         description: "Include sample events in report.json"
         type: boolean
@@ -33,13 +37,18 @@ jobs:
           cache: pip
           cache-dependency-path: scraper/requirements.txt
       - run: pip install -r scraper/requirements.txt
+      - name: Probe
+        if: ${{ inputs.probe != '' }}
+        run: python scraper/probe.py "${{ inputs.probe }}"
       - name: Scrape
+        if: ${{ inputs.probe == '' || inputs.probe == null }}
         run: |
           ARGS=""
           if [ -n "${{ inputs.only }}" ]; then ARGS="--only ${{ inputs.only }}"; fi
           if [ "${{ inputs.debug }}" != "false" ]; then ARGS="$ARGS --debug"; fi
           python scraper/scrape.py $ARGS
       - name: Commit data
+        if: ${{ inputs.probe == '' || inputs.probe == null }}
         run: |
           git config user.name "events-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
