@@ -39,7 +39,12 @@ jobs:
       - run: pip install -r scraper/requirements.txt
       - name: Probe
         if: ${{ inputs.probe != '' }}
-        run: python scraper/probe.py "${{ inputs.probe }}"
+        run: |
+          python scraper/probe.py "${{ inputs.probe }}"
+          git config user.name "events-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b probe-dump-${{ github.run_id }}
+          git add -f probe-dump && git commit -qm "probe dump" && git push -q origin HEAD
       - name: Scrape
         if: ${{ inputs.probe == '' || inputs.probe == null }}
         run: |

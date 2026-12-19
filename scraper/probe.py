@@ -22,6 +22,8 @@ for url in targets:
     except Exception as e:
         print(f"=== {url} ERROR {e}"); continue
     print(f"=== {url} -> {r.status_code} {r.url} len={len(r.text)}")
+    dump = Path("probe-dump"); dump.mkdir(exist_ok=True)
+    (dump / (re.sub(r"[^a-z0-9]+", "_", url.lower())[8:90] + ".html")).write_text(r.text)
     soup = BeautifulSoup(r.text, "html.parser")
     host = urlparse(r.url).netloc
     seen = []
