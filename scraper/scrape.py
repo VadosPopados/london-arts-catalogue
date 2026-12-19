@@ -58,6 +58,7 @@ RE_UNTIL = re.compile(r"\b(?:until|ends?|closes?|runs? until|to)\s+" + WD + DAY 
 RE_DATE = re.compile(r"\b" + WD + DAY + r"\s+" + MON + r"(?:,?\s+" + YEAR + r")?\b", re.I)
 RE_TIME = re.compile(r"\b(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\b|\b([01]?\d|2[0-3]):([0-5]\d)\b", re.I)
 
+GLOBAL_EXCLUDE = re.compile(r"\b(tours?|rehearsal|members.? (view|event|evening)|workshop|relaxed|family|kids|toddler|study day|for my business|registered designs|self-publishing)\b", re.I)
 GENERIC_TITLES = {"what's on", "whats on", "exhibitions", "events", "main navigation", "menu", "home", ""}
 EVENT_TYPES = ("Event", "ExhibitionEvent", "MusicEvent", "TheaterEvent",
                "EducationEvent", "VisualArtsEvent", "SocialEvent", "LiteraryEvent")
@@ -355,6 +356,8 @@ def keep(ev, venue, explain=False):
     if ev["category"] == "exhibitions" and venue["category"] == "exhibitions" and venue.get("min_days") and ev["start"] and ev["end"]:
         if (ev["end"] - ev["start"]).days < venue["min_days"]:
             return no("too short for exhibition")
+    if ev["category"] != "exhibitions" and GLOBAL_EXCLUDE.search(ev["title"]):
+        return no("excluded title")
     if ev["category"] != "exhibitions" and ev["end"] and ev["start"] and (ev["end"] - ev["start"]).days > 3:
         return no("multi-day talk")  # a "talk" spanning weeks is really a display/course
     if venue.get("keywords") and ev["category"] != "exhibitions":
