@@ -1,21 +1,22 @@
 {
- "updated": "2026-12-19T12:40:41+00:00",
+ "updated": "2026-12-19T12:46:11+00:00",
  "venues": [
   {
    "venue": "barbican-art",
-   "links": 17,
-   "pages_ok": 17,
+   "links": 12,
+   "pages_ok": 12,
    "no_date": 0,
-   "kept": 17,
+   "kept": 12,
    "error": null,
+   "dropped": {},
    "samples": [
-    "2026-12-18..2027-01-03  Visit the Conservatory",
     "2026-10-09..2027-02-28  Robert Ryman",
     "2026-10-01..2027-01-24  Yuko Mohri: In Concert",
     "2027-04-15..2027-08-29  Characters of Fashion",
-    "2025-02-10..2027-01-01  Concrete and Clay"
+    "2025-02-10..2027-01-01  Concrete and Clay",
+    "2026-10-28..2027-01-30  Relaxed View of Robert Ryman: The Real Thing"
    ],
-   "seconds": 11
+   "seconds": 8
   },
   {
    "venue": "barbican-music",
@@ -24,6 +25,9 @@
    "no_date": 0,
    "kept": 16,
    "error": null,
+   "dropped": {
+    "past": 1
+   },
    "samples": [
     "2027-01-15..None 19:30 Beatrice Rana in Recital",
     "2026-12-20..None  London Symphony Orchestra/Gustavo Gimeno",
@@ -31,7 +35,7 @@
     "2026-12-21..None 19:30 Christmas with King\u2019s College Choir",
     "2026-12-22..None 19:30 Candlelit Carols"
    ],
-   "seconds": 12
+   "seconds": 11
   },
   {
    "venue": "bm-events",
@@ -42,16 +46,20 @@
    "links": 25,
    "pages_ok": 25,
    "no_date": 0,
-   "kept": 9,
+   "kept": 6,
    "error": null,
+   "dropped": {
+    "past": 1,
+    "no keyword": 34
+   },
    "samples": [
     "2026-10-30..2027-06-20  Conquest: The Making of Norman England",
-    "2026-12-31..None 23:00 Public library events",
     "2027-01-11..None 10:00 History of Medicine Study Day",
-    "2027-01-12..None 10:00 Introduction to Self-Publishing",
-    "2027-01-12..None 19:00 Grown Ups"
+    "2027-01-18..None 11:00 Start using the British Library for my business",
+    "2027-01-19..None 12:00 Introduction to registered designs",
+    "2027-01-20..None 16:00 Members\u2019 View: Agatha Christie"
    ],
-   "seconds": 20
+   "seconds": 19
   },
   {
    "venue": "british-museum",
@@ -62,16 +70,20 @@
    "links": 25,
    "pages_ok": 25,
    "no_date": 0,
-   "kept": 24,
+   "kept": 12,
    "error": null,
+   "dropped": {
+    "past": 1,
+    "no keyword": 12
+   },
    "samples": [
-    "2026-12-19..None 19:30 Ralph McTell",
     "2026-12-20..None 13:30 The Snowman in Concert",
-    "2026-12-21..None 19:30 Go West",
     "2026-12-23..None 14:30 Candlelit Carols",
-    "2026-12-28..None 17:00 Swing Into Christmas"
+    "2026-12-28..None 17:00 Swing Into Christmas",
+    "2027-01-17..None 19:00 Academy of St Martin in the Fields & Joshua Bell",
+    "2027-01-20..None 19:30 Royal Philharmonic Orchestra"
    ],
-   "seconds": 42
+   "seconds": 45
   },
   {
    "venue": "courtauld",
@@ -80,11 +92,12 @@
    "no_date": 1,
    "kept": 1,
    "error": null,
+   "dropped": {},
    "samples": [
     "NODATE https://courtauld.ac.uk/whats-on/permanent-collection-display/",
     "2026-10-02..2027-01-10  Salman Toor: Someone Like You"
    ],
-   "seconds": 1
+   "seconds": 2
   },
   {
    "venue": "design-museum",
@@ -93,13 +106,17 @@
    "no_date": 0,
    "kept": 4,
    "error": null,
+   "dropped": {
+    "past": 3,
+    "too short for exhibition": 2
+   },
    "samples": [
     "2026-10-02..2027-04-04  Es Devlin: Other Worlds",
     "2026-10-15..2027-01-31  LAIKA presents Wildwood: The Exhibition",
     "2026-02-13..2027-01-24  PLATFORM: Simone Brewster",
     "2026-11-06..2027-08-08  The Nue Black Aesthetic"
    ],
-   "seconds": 7
+   "seconds": 6
   },
   {
    "venue": "dulwich",
@@ -112,10 +129,13 @@
    "no_date": 1,
    "kept": 0,
    "error": null,
+   "dropped": {
+    "past": 119
+   },
    "samples": [
     "NODATE https://www.gresham.ac.uk/watch-now/playlists"
    ],
-   "seconds": 133
+   "seconds": 83
   },
   {
    "venue": "hayward",
@@ -134,16 +154,19 @@
    "links": 55,
    "pages_ok": 55,
    "no_date": 0,
-   "kept": 56,
+   "kept": 49,
    "error": null,
+   "dropped": {
+    "location": 7
+   },
    "samples": [
-    "2027-01-03..None 15:30 New Year at Saffron Hall",
     "2027-01-13..None 20:00 Concertgebouw, Bruges",
     "2027-01-14..None 20:00 Palais des Beaux-Arts, Brussels",
     "2027-01-15..None 20:00 Theater Heerlen, Heerlen",
-    "2027-01-16..None 20:15 Muziekgebouw Frits Philips, Eindhoven"
+    "2027-01-16..None 20:15 Muziekgebouw Frits Philips, Eindhoven",
+    "2027-01-17..None 14:00 TivoliVredenburg, Utrecht"
    ],
-   "seconds": 68
+   "seconds": 48
   },
   {
    "venue": "lso",
@@ -152,14 +175,15 @@
    "no_date": 0,
    "kept": 60,
    "error": null,
+   "dropped": {},
    "samples": [
-    "2026-12-20..None 19:00 Mussorgsky, Bart\u00f3k and Tchaikovsky",
-    "2027-01-06..None 18:30 Half Six Fix: John Adams at 80",
-    "2027-01-07..None 19:00 John Adams at 80",
-    "2027-01-08..None 12:30 Free Friday Lunchtime Concert",
-    "2027-01-10..None 19:00 John Adams at 80"
+    "2026-12-20..None 19:00 Mussorgsky, Prokofiev and Tchaikovsky (20 Dec 26)",
+    "2027-01-06..None 18:30 Half Six Fix: John Adams at 80 (6 Jan 27)",
+    "2027-01-07..None 19:00 John Adams at 80 (7 Jan 27)",
+    "2027-01-08..None 12:30 Free Friday Lunchtime Concert (8 Jan 27)",
+    "2027-01-10..None 19:00 John Adams at 80 (10 Jan 27)"
    ],
-   "seconds": 65
+   "seconds": 62
   },
   {
    "venue": "national-gallery",
@@ -168,6 +192,7 @@
    "no_date": 0,
    "kept": 9,
    "error": null,
+   "dropped": {},
    "samples": [
     "2026-08-29..2027-09-05  Across the UK",
     "2026-10-03..2027-01-31  Renoir and Love",
@@ -175,7 +200,7 @@
     "2026-11-21..2027-04-11  Van Eyck: The Portraits",
     "2027-03-04..2027-05-30  Catharina van Hemessen: Signature Works"
    ],
-   "seconds": 7
+   "seconds": 6
   },
   {
    "venue": "npg",
@@ -188,6 +213,7 @@
    "no_date": 0,
    "kept": 5,
    "error": null,
+   "dropped": {},
    "samples": [
     "2027-01-06..None  British Art in Motion 2026",
     "2027-01-20..None 05:30 Pleasure Gardens and the Problems of Pleasure; or Who Doesn\u2019t Enjoy a ",
@@ -195,23 +221,26 @@
     "2027-02-18..None 03:00 Pre-Conference Workshop, Drawing as Knowledge: Space and Place",
     "2027-02-19..None 10:00 Drawing as Knowledge: Space and Place"
    ],
-   "seconds": 14
+   "seconds": 23
   },
   {
    "venue": "philharmonia",
    "links": 52,
    "pages_ok": 52,
    "no_date": 0,
-   "kept": 52,
+   "kept": 24,
    "error": null,
+   "dropped": {
+    "location": 28
+   },
    "samples": [
-    "2026-12-20..None 14:30 Soho Theatre Walthamstow: Philharmonia Brass at Christmas",
-    "2026-12-21..None 19:30 Christmas with King\u2019s College Choir",
+    "2026-12-21..None 19:30 Christmas with King's College Choir",
     "2026-12-27..None 15:00 The Planets",
-    "2026-12-29..None 19:30 Beethoven\u2019s Ninth",
-    "2026-12-30..None 19:30 Rachmaninov\u2019s Piano Concerto No. 2"
+    "2026-12-29..None 19:30 Beethoven's Ninth",
+    "2026-12-30..None 19:30 Rachmaninov's Piano Concerto No. 2",
+    "2027-01-13..None 10:00 Royal Festival Hall Organ Tour"
    ],
-   "seconds": 150
+   "seconds": 156
   },
   {
    "venue": "royal-academy",
@@ -220,14 +249,15 @@
    "no_date": 0,
    "kept": 21,
    "error": null,
+   "dropped": {},
    "samples": [
-    "2026-10-02..2027-01-31  Main navigation",
-    "2026-11-21..2027-03-14  Main navigation",
-    "2027-04-09..2027-09-19  Main navigation",
-    "2026-11-20..2027-01-10  Main navigation",
-    "2027-03-02..2027-03-31  Main navigation"
+    "2026-10-02..2027-01-31  Painting the French Riviera",
+    "2026-11-21..2027-03-14  Peggy Guggenheim in London",
+    "2027-04-09..2027-09-19  Rembrandt",
+    "2026-11-20..2027-01-10  SEQUENCE",
+    "2027-03-02..2027-03-31  I Prefer Sunrises: Celebrating David Hockney at the RA"
    ],
-   "seconds": 20
+   "seconds": 16
   },
   {
    "venue": "royal-albert-hall",
@@ -235,33 +265,37 @@
   },
   {
    "venue": "serpentine",
-   "links": 17,
-   "pages_ok": 17,
+   "links": 16,
+   "pages_ok": 16,
    "no_date": 0,
-   "kept": 10,
+   "kept": 9,
    "error": null,
+   "dropped": {
+    "past": 3,
+    "too short for exhibition": 4
+   },
    "samples": [
-    "2018-03-29..2026-12-31  Serpentine Podcast",
-    "2026-10-08..2027-01-10 10:00 Justin Caguiat: Change Ringing",
-    "2026-09-23..2027-03-07 10:00 Amar Kanwar",
+    "2026-10-08..2027-01-10 11:00 Justin Caguiat: Change Ringing",
+    "2026-09-23..2027-03-07 11:00 Amar Kanwar",
     "2027-02-11..2027-04-18 10:00 Alechinsky: In Paperland",
-    "2027-04-29..2027-08-22 10:00 Matt Copson"
+    "2027-04-29..2027-08-22 11:00 Matt Copson",
+    "2027-05-26..2027-09-05 11:00 Adrian Piper, I'm This Space: Selected Works 1967 - 2027"
    ],
-   "seconds": 15
+   "seconds": 14
   },
   {
    "venue": "sjp",
    "links": 9,
    "pages_ok": 8,
    "no_date": 3,
-   "kept": 4,
+   "kept": 3,
    "error": null,
+   "dropped": {},
    "samples": [
     "NODATE https://www.sjp.org.uk/whats-on/sunday-eucharist/",
     "NODATE https://www.sjp.org.uk/whats-on/sunday-forum/",
     "NODATE https://www.sjp.org.uk/whats-on/danced-liturgy/",
-    "2027-09-05..None  TAP at Piccadilly Artisanal Marketplace",
-    "2026-12-19..None 12:30 Carols for All \u2013 Follow the Star",
+    "2026-12-19..None 12:30 Carols for All",
     "2026-12-19..None 19:30 Candlelight Carols",
     "2026-12-20..None 18:00 Festival of Lessons & Carols"
    ],
@@ -272,16 +306,19 @@
    "links": 36,
    "pages_ok": 36,
    "no_date": 0,
-   "kept": 14,
+   "kept": 15,
    "error": null,
+   "dropped": {
+    "past": 21
+   },
    "samples": [
     "2026-12-20..None 15:00 The Snowman Live in Concert",
     "2026-12-20..None 13:30 Wallace & Gromit: The Wrong Trousers Live in Concert",
-    "2026-12-19..None  Christmas Concert at Westminster Abbey",
-    "2026-12-19..None  Hey for Christmas!",
-    "2027-01-28..None  Dvo\u0159\u00e1k\u2019s American Quartet"
+    "2026-12-20..None  Christmas Concert at Westminster Abbey",
+    "2026-12-20..None  Hey for Christmas!",
+    "2027-01-28..None  Dvo\u0159\u00e1k's American Quartet"
    ],
-   "seconds": 33
+   "seconds": 30
   },
   {
    "venue": "smitf",
@@ -290,6 +327,7 @@
    "no_date": 0,
    "kept": 135,
    "error": null,
+   "dropped": {},
    "samples": [
     "2027-06-03..None 19:00 12 Ensemble: Max Richter\u2019s Vivaldi Recomposed",
     "2027-01-15..None 19:00 A Choral Celebration with Will Todd",
@@ -310,13 +348,17 @@
    "no_date": 3,
    "kept": 4,
    "error": null,
+   "dropped": {
+    "no keyword": 2,
+    "past": 1
+   },
    "samples": [
     "NODATE https://www.tate.org.uk/whats-on/tate-britain/chris-ofili-requiem",
     "NODATE https://www.tate.org.uk/whats-on/tate-britain/story-space",
     "NODATE https://www.tate.org.uk/whats-on/tate-britain/art-chit-chats",
-    "2026-11-12..2027-04-11  Vanessa Bell & Duncan Grant Inside Bloomsbury",
-    "2026-10-08..2027-02-14  The 90 s : Art and Fashion",
-    "2026-05-13..2027-01-17  Tate Britain Commission 2026 Zineb Sedira When Words Fall Silent, Cine",
+    "2026-11-12..2027-04-11  Vanessa Bell & Duncan Grant",
+    "2026-10-08..2027-02-14  The 90s: Art and Fashion",
+    "2026-05-13..2027-01-17  Zineb Sedira",
     "2027-03-26..2027-08-22  Sonia Boyce"
    ],
    "seconds": 10
@@ -328,15 +370,19 @@
    "no_date": 1,
    "kept": 6,
    "error": null,
+   "dropped": {
+    "no keyword": 3,
+    "past": 2
+   },
    "samples": [
     "NODATE https://www.tate.org.uk/whats-on/tate-modern/10-minute-talks",
-    "2026-06-08..2027-05-03  Julio Le Parc Light. Colour. Action.",
+    "2026-06-08..2027-05-03  Julio Le Parc",
     "2026-06-25..2027-01-03  Frida: The Making of an Icon",
     "2026-07-14..2027-01-17  Ana Mendieta",
-    "2026-10-14..2027-02-21  Light and Magic The Birth of Art Photography",
-    "2026-10-13..2027-04-11  Hyundai Commission Tarek Atoui: Hold"
+    "2026-10-14..2027-02-21  Light and Magic",
+    "2026-10-13..2027-04-11  Tarek Atoui: Hold"
    ],
-   "seconds": 14
+   "seconds": 13
   },
   {
    "venue": "va",
@@ -345,6 +391,7 @@
    "no_date": 0,
    "kept": 5,
    "error": null,
+   "dropped": {},
    "samples": [
     "2026-10-24..2027-01-17  Freddie Mercury | Splendid Things",
     "2026-04-18..2027-01-10  The Music is Black: A British Story",
@@ -361,6 +408,10 @@
    "no_date": 1,
    "kept": 22,
    "error": null,
+   "dropped": {
+    "past": 5,
+    "no keyword": 2
+   },
    "samples": [
     "NODATE https://www.wallacecollection.org/whats-on/events/highlights-of-the-collection-tours/",
     "2026-11-18..2027-03-21  Cosimo I de\u2019 Medici: Art and Dynasty",
@@ -369,7 +420,7 @@
     "2026-12-23..None  A Wallace Collection Christmas: A Skating Scene",
     "2027-01-02..None  Collection in Focus: Sculpture"
    ],
-   "seconds": 26
+   "seconds": 23
   },
   {
    "venue": "warburg",
@@ -382,10 +433,13 @@
    "no_date": 0,
    "kept": 4,
    "error": null,
+   "dropped": {
+    "past": 4
+   },
    "samples": [
     "2026-10-07..2027-02-14  Cecilia Vicu\u00f1a: Living Threads",
     "2026-10-07..2027-02-14  Cecilia Vicu\u00f1a: Foraging Quipu",
-    "2026-10-07..2027-01-17  Screen Portraits: Whitechapel Gallery Artists \u2013 Part 2",
+    "2026-10-07..2027-01-17  Screen Portraits: Whitechapel Gallery Artists - Part 2",
     "2027-03-17..2027-09-05  Through Holes in the Clouds"
    ],
    "seconds": 17
@@ -397,14 +451,15 @@
    "no_date": 0,
    "kept": 60,
    "error": null,
+   "dropped": {},
    "samples": [
     "2026-12-19..None 19:30 Boris Giltburg piano",
-    "2026-12-20..None 11:30 Will Duerden double bass ; Svitlana Kosenko piano",
-    "2026-12-20..None 19:30 Alina Ibragimova violin ; C\u00e9dric Tiberghien piano",
+    "2026-12-20..None 11:30 Will Duerden double bass; Svitlana Kosenko piano",
+    "2026-12-20..None 19:30 Alina Ibragimova violin; C\u00e9dric Tiberghien piano",
     "2026-12-21..None 13:00 The Cardinall\u2019s Musick",
     "2026-12-21..None 19:30 Jean-Efflam Bavouzet piano"
    ],
-   "seconds": 47
+   "seconds": 48
   }
  ]
 }
