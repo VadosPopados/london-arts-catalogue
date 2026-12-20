@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:51:32+00:00",
+ "updated": "2026-12-20T10:49:25+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -660,132 +660,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "f1e90889092e",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Christmas Carol Singalong",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/christmas-carol-singalong",
-   "start": "2026-12-19",
-   "end": null,
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/BAR25%201500x800_CCS.jpg.avif?itok=nufzO4w3",
-   "description": "Get ready to raise your voices and your holiday spirits!",
-   "first_seen": "initial"
-  },
-  {
-   "id": "aab855d6c87c",
-   "category": "lectures",
-   "venue": "The Wallace Collection",
-   "venue_id": "wallace",
-   "title": "Collection in Focus: Paintings",
-   "url": "https://www.wallacecollection.org/whats-on/events/collection-in-focus-paintings-16/",
-   "start": "2026-12-19",
-   "end": null,
-   "time": null,
-   "image": "https://www.wallacecollection.org/media/images/image-c050e8a9-c07a-4f6e-90be-bcf1.2e16d0ba.fill-720x720.jpg",
-   "description": "Uncover one of the finest collections in the world on our free, hour-long themed tours.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "f94434eb148b",
-   "category": "lectures",
-   "venue": "The Wallace Collection",
-   "venue_id": "wallace-events",
-   "title": "Exhibitions, concerts, talks, tours and workshops at the Wallace Collection",
-   "url": "https://www.wallacecollection.org/whats-on/events/",
-   "start": "2026-12-19",
-   "end": null,
-   "time": null,
-   "image": "https://www.wallacecollection.org/media/images/woman_pointing_at_armour_with_man.2e16d0ba.fill-720x720.jpg",
-   "description": "Explore the range of events at the museum including our exhibitions, workshops, talks, Friday Lates, and concerts.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "51463bde4a54",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "Hail Mary!",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/hail-mary/",
-   "start": "2026-12-19",
-   "end": null,
-   "time": null,
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/05/HG102060FLAT_FINALBRIGHT.jpg",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "077a1c4d786a",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Carols for All",
-   "url": "https://www.sjp.org.uk/whats-on/carols-for-all-follow-the-star-3/",
-   "start": "2026-12-19",
-   "end": null,
-   "time": "12:30",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/MG_0025-scaled-e1790159535287.jpg",
-   "description": "Join the shepherds and wise men on their journey towards the manger, accompanied by much-loved Christmas carols sung by the St James's Music Scholars.A warm, uplifting and wonderfully festive 50 minutes, perfect for families, friends, colleagues and anyone looking to pause and enjoy the magic of Christmas in the heart of London.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "388d22476b66",
-   "category": "concerts",
-   "venue": "St Martin-in-the-Fields",
-   "venue_id": "smitf",
-   "title": "The Gift of Christmas by Candlelight",
-   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
-   "start": "2026-12-19",
-   "end": null,
-   "time": "16:00",
-   "image": "",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "8f9876b1865b",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Boris Giltburg piano",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612191930",
-   "start": "2026-12-19",
-   "end": null,
-   "time": "19:30",
-   "image": "https://admin.wigmore-hall.org.uk/images/5xe8-k6Xb-Id_1mvah_1s8gcGvA=/6616/width-600/.phpref51299sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_pfs4eeA",
-   "description": "Boris Giltburg piano Prokofiev",
-   "first_seen": "initial"
-  },
-  {
-   "id": "cbbf64731fe5",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Candlelight Carols",
-   "url": "https://www.sjp.org.uk/whats-on/candlelight-carols-2/",
-   "start": "2026-12-19",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/08/Picture-1.jpg",
-   "description": "Saturday 19 December 7.30pm Choral favourites, audience carols, spell-binding repertoire and readings.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "8856db73978b",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "Christmas Concert at Westminster Abbey",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/christmas-concert-at-westminster-abbey-2/",
-   "start": "2026-12-20",
-   "end": null,
-   "time": null,
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/09/christmasconcert2026_landscape.jpg",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
    "id": "75c438af3dbf",
    "category": "concerts",
    "venue": "Sinfonia Smith Square",
@@ -814,6 +688,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "5a161e0a65f7",
+   "category": "concerts",
+   "venue": "Sinfonia Smith Square",
+   "venue_id": "sjss",
+   "title": "Wallace & Gromit: The Wrong Trousers Live in Concert",
+   "url": "https://www.sinfoniasmithsq.org.uk/event/wallace-gromit-the-wrong-trousers/",
+   "start": "2026-12-20",
+   "end": null,
+   "time": "11:00",
+   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/06/WG-TWT_Full-Card.jpg",
+   "description": "",
+   "first_seen": "2026-12-20T10:49:25+00:00"
+  },
+  {
    "id": "d481ce6977d9",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -828,6 +716,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "c6be910068a6",
+   "category": "concerts",
+   "venue": "Sinfonia Smith Square",
+   "venue_id": "sjss",
+   "title": "The Snowman Live in Concert",
+   "url": "https://www.sinfoniasmithsq.org.uk/event/the-snowman-live-in-concert-london/",
+   "start": "2026-12-20",
+   "end": null,
+   "time": "13:00",
+   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2025/06/The-Snowman-Flying-with-credit-line-copy-1024x719.jpg",
+   "description": "",
+   "first_seen": "2026-12-20T10:49:25+00:00"
+  },
+  {
    "id": "acfa6e5b69f1",
    "category": "concerts",
    "venue": "Cadogan Hall",
@@ -839,34 +741,6 @@
    "time": "13:30",
    "image": null,
    "description": "Watch The Snowman and Paddington Bear's First Concert with live orchestral accompaniment at Cadogan Hall on 20 December 2026.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "be127ba52edb",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "Wallace & Gromit: The Wrong Trousers Live in Concert",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/wallace-gromit-the-wrong-trousers/",
-   "start": "2026-12-20",
-   "end": null,
-   "time": "13:30",
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/06/WG-TWT_Full-Card.jpg",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "3bcab4aeda7e",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "The Snowman Live in Concert",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/the-snowman-live-in-concert-london/",
-   "start": "2026-12-20",
-   "end": null,
-   "time": "15:00",
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2025/06/The-Snowman-Flying-with-credit-line-copy-1024x719.jpg",
-   "description": "",
    "first_seen": "initial"
   },
   {
@@ -910,6 +784,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/he1o88cArz6z0kRN1LUAkzLWpDU=/6618/width-600/.phpref53035sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_w9CHAuX",
    "description": "Alina Ibragimova violin; Cédric Tiberghien piano Bartók, Enescu, Kodály and Mozart",
    "first_seen": "initial"
+  },
+  {
+   "id": "df27aed41fa6",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "Christmas Carols by Candlelight",
+   "url": "https://www.sjp.org.uk/whats-on/christmas-carols-by-candlelight-11/",
+   "start": "2026-12-20",
+   "end": null,
+   "time": "20:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/ChristmasCarols3-2.png",
+   "description": "Sunday 20 December 8pm Celebrate Christmas with the Piccadilly Christmas Singers at St James Piccadilly, featuring traditional carols in a magical candlelit setting.",
+   "first_seen": "2026-12-20T10:49:25+00:00"
   },
   {
    "id": "b9d937ba753d",
@@ -1217,20 +1105,6 @@
    "time": "19:30",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/BAR25%201500x800_JW.jpg.avif?itok=WwthnXLT",
    "description": "Experience the power and magic of the movies with a thrilling concert event and an epic night of iconic film music.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "c20b31f4a6cc",
-   "category": "concerts",
-   "venue": "St Martin-in-the-Fields",
-   "venue_id": "smitf",
-   "title": "Family Classics for Christmas",
-   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
-   "start": "2026-12-29",
-   "end": null,
-   "time": "14:30",
-   "image": "",
-   "description": "",
    "first_seen": "initial"
   },
   {
@@ -1696,6 +1570,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "c086fa413aeb",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "The National Youth Orchestra: Voyage",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/the-national-youth-orchestra-zimmer-tchaikovsky",
+   "start": "2027-01-08",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Voyage%201920x1080.jpg.avif?itok=m6QGJcyH",
+   "description": "The National Youth Orchestra take you on an adventure through time, space and the human spirit.",
+   "first_seen": "2026-12-20T10:49:25+00:00"
+  },
+  {
    "id": "6f853b4a7060",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -1735,20 +1623,6 @@
    "time": null,
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Untitled%20design%20%2852%29.jpg.avif?itok=bhm1seJ0",
    "description": "Experience the breadth of composer John Adams’ music, from relentless, pulsating minimalism to a powerful exploration of faith and social justice.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "a16625893fde",
-   "category": "lectures",
-   "venue": "Royal Academy of Arts",
-   "venue_id": "royal-academy",
-   "title": "Family workshop for children with SEND: Inside/Outside",
-   "url": "https://www.royalacademy.org.uk/event/family-workshop-for-children-with-send-january-2027",
-   "start": "2027-01-10",
-   "end": null,
-   "time": "11:00",
-   "image": "https://cdn.royalacademy.org.uk/images/mxoofqyg2j29okbi1i.jpg?width=800&ratio=4:3&format=auto",
-   "description": "Explore different perspectives and viewpoints. From the outside looking in, and inside looking out.",
    "first_seen": "initial"
   },
   {
@@ -1794,20 +1668,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "6a91d3100f60",
-   "category": "lectures",
-   "venue": "British Library",
-   "venue_id": "british-library",
-   "title": "History of Medicine Study Day",
-   "url": "https://events.bl.uk/events/history-of-medicine-study-day",
-   "start": "2027-01-11",
-   "end": null,
-   "time": "10:00",
-   "image": "https://british-library.transforms.svdcdn.com/production/School-workshops-London/history-of-medicine-study-day-event-image.jpg?w=1200&h=600&q=100&auto=format&fit=crop&dm=1785165033&s=b9842fa10863ecb39866229469c4d6eb",
-   "description": "We invite GCSE History students to join us for our hands-on History of Medicine Study Days in collaboration with the Royal College of Physicians.Linked to our major exhibition, Agatha Christie: A World of Mystery, students will explore themes including war-time medical innovations, the link between poisons and drugs, and the role of women in the history of medicine.The day will include an…",
-   "first_seen": "initial"
-  },
-  {
    "id": "476c7ddd192c",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -1833,20 +1693,6 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/DvUDShVa5YFg0KKCOAVH2UcHWoI=/6874/width-600/.phpref33923sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_FTMWxhb",
    "description": "Llŷr Williams piano Bach, Brahms, Dukas and Liszt",
-   "first_seen": "initial"
-  },
-  {
-   "id": "30c7d76c0f12",
-   "category": "lectures",
-   "venue": "The Wallace Collection",
-   "venue_id": "wallace",
-   "title": "Library and Archive Tour: Arms and Armour",
-   "url": "https://www.wallacecollection.org/whats-on/events/library-and-archive-tour-arms-and-armour/",
-   "start": "2027-01-12",
-   "end": null,
-   "time": null,
-   "image": "https://www.wallacecollection.org/media/images/image-ce9455e1-e086-4b52-afdc-3398.2e16d0ba.fill-720x720.jpg",
-   "description": "Join us for a behind the scenes tour of the Wallace Collection Library and Archives.",
    "first_seen": "initial"
   },
   {
@@ -1889,20 +1735,6 @@
    "time": "10:00",
    "image": "https://cdn.royalacademy.org.uk/images/mszyodwy5pj63r25t.jpg?width=800&ratio=4:3&format=auto",
    "description": "Enjoy an exclusive morning of life drawing for members and Friends of the RA.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "5d0a357340b1",
-   "category": "concerts",
-   "venue": "Philharmonia (Royal Festival Hall)",
-   "venue_id": "philharmonia",
-   "title": "Royal Festival Hall Organ Tour",
-   "url": "https://philharmonia.co.uk/whats-on/organ-tour/",
-   "start": "2027-01-13",
-   "end": null,
-   "time": "10:00",
-   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2023/04/15010558/RFH-organ-credit-Robert-Piwko-1024x683.jpg",
-   "description": "",
    "first_seen": "initial"
   },
   {
@@ -1959,20 +1791,6 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/t5oyqNseord6T3hMjDW4G4gmfxI=/6878/width-600/.phpref29251sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_vgh8EoX",
    "description": "Wigmore Soloists Beethoven, Dvořák and Mozart",
-   "first_seen": "initial"
-  },
-  {
-   "id": "f0483ac1aa6f",
-   "category": "lectures",
-   "venue": "The Wallace Collection",
-   "venue_id": "wallace",
-   "title": "Audio-Described Tour: Cosimo I de’ Medici",
-   "url": "https://www.wallacecollection.org/whats-on/events/audio-described-tour-cosimo-i-de-medici/",
-   "start": "2027-01-14",
-   "end": null,
-   "time": null,
-   "image": "https://www.wallacecollection.org/media/images/image-ad64c857-0402-42e8-878e-c881.2e16d0ba.fill-720x720.jpg",
-   "description": "Join audio-describer Karly Allen for a detailed verbal exploration of our latest display, 'Cosimo I de’ Medici: Art and Dynasty'.",
    "first_seen": "initial"
   },
   {
@@ -2088,20 +1906,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "f8223ccb0e45",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Beatrice Rana in Recital",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/beatrice-rana-in-recital",
-   "start": "2027-01-15",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/BR1%20%281%29.jpg.avif?itok=LMFvn02h",
-   "description": "Emotion, imagination and mind-boggling skill – this solo programme from Italian pianist Beatrice Rana has everything a piano fan could wish for.",
-   "first_seen": "initial"
-  },
-  {
    "id": "3f3cb3188b16",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -2113,20 +1917,6 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/ac-QDVitkmGxwwNyBxahTdQcOz4=/7111/width-600/.phpref53075sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_2NQqXm7",
    "description": "James Newby baritone; Apartment House Agnostic",
-   "first_seen": "initial"
-  },
-  {
-   "id": "9b0d5f36a603",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Paris",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-paris-15-jan-27/",
-   "start": "2027-01-15",
-   "end": null,
-   "time": "20:00",
-   "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-61.jpg?resize=150%2C150&gravity",
-   "description": "Sir Simon Rattle conducts the LSO in music by John Adams: Frenzy, an extract from The Gospel According to the Other Mary and Harmonielehre – an electrifying journey through the composer's luminous soundworld.",
    "first_seen": "initial"
   },
   {
@@ -2214,20 +2004,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "af441c15e203",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Paris",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-paris-16-jan-27/",
-   "start": "2027-01-16",
-   "end": null,
-   "time": "20:00",
-   "image": "https://images.lso.co.uk/uploads/2026/02/Untitled-design-63.jpg?resize=150%2C150&gravity",
-   "description": "John Adams joins the LSO for an evening of his own music, including After the Fall with pianist Víkingur Ólafsson, plus Shaker Loops, Short Ride in a Fast Machine and The Chairman Dances.",
-   "first_seen": "initial"
-  },
-  {
    "id": "c29f39535832",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -2253,20 +2029,6 @@
    "time": "19:00",
    "image": null,
    "description": "Joshua Bell joins the Academy of St Martin in the Fields for Dvořák and Mendelssohn at Cadogan Hall on 17 January 2027.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "44fb408b2667",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Luxembourg",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-luxembourg-17-jan-27/",
-   "start": "2027-01-17",
-   "end": null,
-   "time": "19:00",
-   "image": "https://images.lso.co.uk/uploads/2023/05/Sir-Simon-Rattle-conducting.jpg?resize=150%2C150&gravity",
-   "description": "Sir Simon Rattle conducts a programme of John Adams masterworks in Luxembourg",
    "first_seen": "initial"
   },
   {
@@ -2309,20 +2071,6 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/ZwQbPIdanteQp-O3Guy_4QMwROU=/6892/width-600/.phpref53040sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_Q6GuGbP",
    "description": "Basel Chamber Orchestra; Hugo Ticciati violin, leader; Avi Avital mandolin Debussy, Ravel, Haydn and more",
-   "first_seen": "initial"
-  },
-  {
-   "id": "bbf87adaa492",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Coesfeld",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-coesfeld-18-jan-2027/",
-   "start": "2027-01-18",
-   "end": null,
-   "time": "19:30",
-   "image": "https://images.lso.co.uk/uploads/2026/02/Untitled-design-63.jpg?resize=150%2C150&gravity",
-   "description": "John Adams conducts an evening of his own works in Coesfeld",
    "first_seen": "initial"
   },
   {
@@ -2382,20 +2130,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "8ecd0a74a0e8",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Dortmund",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-dortmund-19-jan-2027/",
-   "start": "2027-01-19",
-   "end": null,
-   "time": "19:30",
-   "image": "https://images.lso.co.uk/uploads/2026/02/Untitled-design-63.jpg?resize=150%2C150&gravity",
-   "description": "John Adams conducts an evening of his own works in Dortmund",
-   "first_seen": "initial"
-  },
-  {
    "id": "0d74bbc4ed14",
    "category": "lectures",
    "venue": "Royal Academy of Arts",
@@ -2421,20 +2155,6 @@
    "time": "13:00",
    "image": "https://admin.wigmore-hall.org.uk/images/aHOh-N-U-WDnXdHcLdxvbFkkqfc=/6896/width-600/.phpref54953sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_iAu3rpf",
    "description": "Houses by the Lakes – A Holocaust Memorial Day Concert Marking the 85th anniversary of the Wannsee Conference",
-   "first_seen": "initial"
-  },
-  {
-   "id": "3236a44c8b07",
-   "category": "lectures",
-   "venue": "British Library",
-   "venue_id": "british-library",
-   "title": "Members’ View: Agatha Christie",
-   "url": "https://events.bl.uk/events/members-view-agatha-christie",
-   "start": "2027-01-20",
-   "end": null,
-   "time": "16:00",
-   "image": "https://british-library.transforms.svdcdn.com/production/Cultural-Events/Agatha-Members-Views.png?w=1200&h=600&q=100&auto=format&fit=crop&dm=1782920957&s=574612316c1bd6139a8b16ee0faaf774",
-   "description": "Explore Agatha Christie: A World of Mystery in new Members-only time slots, offering a quieter way to explore the exhibition alongside fellow Members. Take your time uncovering the stories, objects and hidden details woven throughout Christie’s world.You are welcome to bring a guest with you. Please book tickets for both you and your guest, and remember to bring your Members’ card with you.Pop…",
    "first_seen": "initial"
   },
   {
@@ -2519,20 +2239,6 @@
    "time": "19:30",
    "image": null,
    "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "efb183f9e805",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Düsseldorf",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-dusseldorf-20-jan-2027/",
-   "start": "2027-01-20",
-   "end": null,
-   "time": "20:00",
-   "image": "https://images.lso.co.uk/uploads/2026/10/DEBUSSY-RAMEAU-2-dyAri-Magg-Deutsche-Grammophon--scaled.jpg?resize=150%2C150&gravity",
-   "description": "John Adams conducts an evening of his own works in Düsseldorf.",
    "first_seen": "initial"
   },
   {
@@ -2690,20 +2396,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "17c5be85a155",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Cologne",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-cologne-22-jan-2027/",
-   "start": "2027-01-22",
-   "end": null,
-   "time": "20:00",
-   "image": "https://images.lso.co.uk/uploads/2026/10/Untitled-2000-x-1250-px-1-1.png?resize=150%2C150&gravity",
-   "description": "John Adams conducts an evening of his own works in Cologne with pianist Víkingur Ólafsson.",
-   "first_seen": "initial"
-  },
-  {
    "id": "852e25472ef3",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -2771,20 +2463,6 @@
    "time": "19:00",
    "image": "",
    "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "9e4855d287d4",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Frankfurt",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-frankfurt-23-jan-2027/",
-   "start": "2027-01-23",
-   "end": null,
-   "time": "19:00",
-   "image": "https://images.lso.co.uk/uploads/2026/02/Untitled-design-63.jpg?resize=150%2C150&gravity",
-   "description": "John Adams conducts an evening of his own works on tour in Frankfurt.",
    "first_seen": "initial"
   },
   {
@@ -2872,20 +2550,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "90313c4d04cf",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Hamburg",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-hamburg-27-jan-2027/",
-   "start": "2027-01-24",
-   "end": null,
-   "time": "20:00",
-   "image": "https://images.lso.co.uk/uploads/2026/11/Mozart-1-dyAri-Magg-Deutsche-Grammophon-scaled-aspect-ratio-2560-1296-scaled.jpg?resize=150%2C150&gravity",
-   "description": "John Adams conducts an evening of his own works in Hamburg.",
-   "first_seen": "initial"
-  },
-  {
    "id": "b6c70849b274",
    "category": "exhibitions",
    "venue": "Barbican Art Gallery",
@@ -2942,6 +2606,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "a1ea3aa2198a",
+   "category": "concerts",
+   "venue": "Wigmore Hall",
+   "venue_id": "wigmore",
+   "title": "The Women’s Orchestra of Auschwitz",
+   "url": "https://www.wigmore-hall.org.uk/whats-on/202701261300",
+   "start": "2027-01-26",
+   "end": null,
+   "time": "13:00",
+   "image": "https://admin.wigmore-hall.org.uk/images/JSrTSkcZIaA6NVedQ5miy1gbWhA=/6911/width-600/.phpref54926sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_lS4D5CK",
+   "description": "The Women’s Orchestra of Auschwitz A talk with author Anne Sebba",
+   "first_seen": "2026-12-20T10:49:25+00:00"
+  },
+  {
    "id": "7d2e50b35cd1",
    "category": "concerts",
    "venue": "Cadogan Hall",
@@ -2953,20 +2631,6 @@
    "time": "19:00",
    "image": null,
    "description": "See Fritz Lang's Metropolis with Gottfried Huppertz's original score performed live by Covent Garden Sinfonia on 26 January 2027.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "c5d6c4bea75e",
-   "category": "concerts",
-   "venue": "LPO (Royal Festival Hall)",
-   "venue_id": "lpo",
-   "title": "Private Members' Rehearsal",
-   "url": "https://lpo.org.uk/event/members-rehearsal-27-jan/",
-   "start": "2027-01-27",
-   "end": null,
-   "time": "10:30",
-   "image": "https://lpo.org.uk/wp-content/uploads/2024/12/LPO-and-Principal-Conductor-Edward-Gardner-Photo-courtesy-of-Greg-Felton.jpg",
-   "description": "Friends, Benefactors and Thomas Beecham Group members can enjoy exclusive access to attend a private rehearsal at the Royal Festival Hall.",
    "first_seen": "initial"
   },
   {
@@ -3009,20 +2673,6 @@
    "time": null,
    "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/11/dsfgd.jpg",
    "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "ee216fc12e96",
-   "category": "lectures",
-   "venue": "The Wallace Collection",
-   "venue_id": "wallace",
-   "title": "Sixteenth Century Fencing Schools and the Elizabethan Theatre",
-   "url": "https://www.wallacecollection.org/whats-on/events/sixteenth-century-fencing-schools-and-the-elizabethan-theatre/",
-   "start": "2027-01-28",
-   "end": null,
-   "time": null,
-   "image": "https://www.wallacecollection.org/media/images/image-41e21b3a-6dd8-4fdd-9a19-11e3.2e16d0ba.fill-720x720.jpg",
-   "description": "Join Librarian Anna McAlaney to explore the collection’s 16th century fencing manuals and their impact on Elizabethan theatre.",
    "first_seen": "initial"
   },
   {
@@ -3093,20 +2743,6 @@
    "time": "20:30",
    "image": "https://cdn.royalacademy.org.uk/images/mpxxsqbkatfhw7760.jpg?width=800&ratio=4:3&format=auto",
    "description": "Join us for a special screening of Otto Preminger's 1958 adaptation of Françoise Sagan's novel, Bonjour Tristesse.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "8a47ca32c249",
-   "category": "lectures",
-   "venue": "The Wallace Collection",
-   "venue_id": "wallace",
-   "title": "Saturday Workshop: Wax Sculpture",
-   "url": "https://www.wallacecollection.org/whats-on/events/saturday-workshop-wax-sculpture/",
-   "start": "2027-01-30",
-   "end": null,
-   "time": null,
-   "image": "https://www.wallacecollection.org/media/images/image-9c800319-8870-463c-94a6-34fe.2e16d0ba.fill-720x720.jpg",
-   "description": "Take an in-depth look at the intricate porcelain masterpieces featured in our new display with the help of sculptor Sarah Tombs.",
    "first_seen": "initial"
   },
   {
@@ -3418,6 +3054,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "19453416e77b",
+   "category": "concerts",
+   "venue": "Cadogan Hall",
+   "venue_id": "cadogan",
+   "title": "Strasbourg Philharmonic Orchestra",
+   "url": "https://cadoganhall.com/whats-on/zios-2026-27-strasbourg-philharmonic/",
+   "start": "2027-02-11",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Maria Ioudenitch joins the Strasbourg Philharmonic for Saint-Saëns, Prokofiev and Rachmaninov at Cadogan Hall on 11 February 2027.",
+   "first_seen": "2026-12-20T10:49:25+00:00"
+  },
+  {
    "id": "cca8ca5366cd",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -3502,20 +3152,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "467a172a6164",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "Family Concert",
-   "url": "https://www.lso.co.uk/whats-on/family-concert-13-feb-27/",
-   "start": "2027-02-13",
-   "end": null,
-   "time": "14:30",
-   "image": "https://images.lso.co.uk/uploads/2026/04/LSO-Family-Concert_R8A6990-1.jpg?resize=150%2C150&gravity",
-   "description": "A fun opportunity for families to learn more about music and the instruments of the orchestra, with music based on a theme and free workshops before the concert.",
-   "first_seen": "initial"
-  },
-  {
    "id": "5ed86b698af3",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -3541,20 +3177,6 @@
    "time": "19:00",
    "image": "",
    "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "d580d8181b5f",
-   "category": "concerts",
-   "venue": "LPO (Royal Festival Hall)",
-   "venue_id": "lpo",
-   "title": "Private Members' Rehearsal",
-   "url": "https://lpo.org.uk/event/members-rehearsal-17-feb/",
-   "start": "2027-02-17",
-   "end": null,
-   "time": "10:30",
-   "image": "https://lpo.org.uk/wp-content/uploads/2024/12/LPO-and-Principal-Conductor-Edward-Gardner-Photo-courtesy-of-Greg-Felton.jpg",
-   "description": "Friends, Benefactors and Thomas Beecham Group members can enjoy exclusive access to attend a private rehearsal at the Royal Festival Hall.",
    "first_seen": "initial"
   },
   {
@@ -3600,34 +3222,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "a3a215892dad",
-   "category": "lectures",
-   "venue": "The Wallace Collection",
-   "venue_id": "wallace",
-   "title": "The Founders of the Wallace Collection",
-   "url": "https://www.wallacecollection.org/whats-on/events/the-founders-of-the-wallace-collection/",
-   "start": "2027-02-18",
-   "end": null,
-   "time": null,
-   "image": "https://www.wallacecollection.org/media/images/image-78c925b9-9eb4-41ae-a1bd-fab8.2e16d0ba.fill-720x720.jpg",
-   "description": "Learn more about the scandals, intrigues, and remarkable personalities that shaped the Wallace Collection.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "52fc99adfecb",
-   "category": "lectures",
-   "venue": "Paul Mellon Centre",
-   "venue_id": "paul-mellon",
-   "title": "Pre-Conference Workshop, Drawing as Knowledge: Space and Place",
-   "url": "https://www.paul-mellon-centre.ac.uk/whats-on/forthcoming/drawing-matter-drawing-as-knowledge",
-   "start": "2027-02-18",
-   "end": null,
-   "time": "15:00",
-   "image": "https://www.paul-mellon-centre.ac.uk/media/w450/listings/eb_image_1101_3cd1d03cfb.jpg",
-   "description": "A pre-conference workshop hosted by Drawing Matter, to view drawings from the collection. The conference Drawing as Knowledge: Space and Place, taking place…",
-   "first_seen": "initial"
-  },
-  {
    "id": "15fea7c9b01c",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -3639,20 +3233,6 @@
    "time": "19:00",
    "image": "https://images.lso.co.uk/uploads/2026/03/270218-Alisa-Weilerstein-masthead.jpg?resize=150%2C150&gravity",
    "description": "Elgar's intimate, introspective Cello Concerto and Tchaikovsky's intense, emotional Fifth Symphony with conductor Sir Antonio Pappano and soloist Alisa Weilerstein.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "30be47ae67ca",
-   "category": "lectures",
-   "venue": "The Wallace Collection",
-   "venue_id": "wallace",
-   "title": "Rachel Kneebone: Creative Clay Workshop",
-   "url": "https://www.wallacecollection.org/whats-on/events/rachel-kneebone-creative-clay-workshop-3/",
-   "start": "2027-02-19",
-   "end": null,
-   "time": null,
-   "image": "https://www.wallacecollection.org/media/images/image-ebb15a0d-2eb5-442f-8b84-0664.2e16d0ba.fill-720x720.jpg",
-   "description": "Get creative in our hands on clay making workshop with artist Mirand Lopatkin.",
    "first_seen": "initial"
   },
   {
@@ -3894,34 +3474,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "9005386c6bd4",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Palm Desert",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-palm-desert-26-27-feb-27/",
-   "start": "2027-02-26",
-   "end": null,
-   "time": "19:30",
-   "image": "https://images.lso.co.uk/uploads/2026/03/270218-Alisa-Weilerstein-masthead.jpg?resize=150%2C150&gravity",
-   "description": "The LSO and Chief Conductor Sir Antonio Pappano are joined by cellist Alisa Weilerstein for a programme of emotional depth and sweeping grandeur.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "e5135f5ab146",
-   "category": "concerts",
-   "venue": "LPO (Royal Festival Hall)",
-   "venue_id": "lpo",
-   "title": "Private Members' Rehearsal",
-   "url": "https://lpo.org.uk/event/members-rehearsal-27-feb/",
-   "start": "2027-02-27",
-   "end": null,
-   "time": "10:30",
-   "image": "https://lpo.org.uk/wp-content/uploads/2024/12/LPO-and-Principal-Conductor-Edward-Gardner-Photo-courtesy-of-Greg-Felton.jpg",
-   "description": "Friends, Benefactors and Thomas Beecham Group members can enjoy exclusive access to attend a private rehearsal at the Royal Festival Hall.",
-   "first_seen": "initial"
-  },
-  {
    "id": "b088f00d2691",
    "category": "concerts",
    "venue": "LPO (Royal Festival Hall)",
@@ -3992,20 +3544,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "924209ded397",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Los Angeles",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-los-angeles-28-feb-2027/",
-   "start": "2027-02-28",
-   "end": null,
-   "time": "19:30",
-   "image": "https://images.lso.co.uk/uploads/2026/03/261125-Sir-Antonio-Pappano-masthead-c-Mark-Allan.jpg?resize=150%2C150&gravity",
-   "description": "Sir Antonio Pappano, Maxim Vengerov and the LSO bring the elegance of Beethoven and power of Shostakovich to Los Angeles.",
-   "first_seen": "initial"
-  },
-  {
    "id": "754ae6ccc932",
    "category": "exhibitions",
    "venue": "Royal Academy of Arts",
@@ -4045,20 +3583,6 @@
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270303_Javier-Perianes_c-Marco-Borggreve.jpg",
    "description": "Javier Perianes in Schumann's love-filled Piano Concerto, with Webern's Im Sommerwind and Brahms's exuberant First Piano Quartet.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "2c14b879a2fe",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Ann Arbor (3 March 2027)",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-ann-arbor-3-march-2027/",
-   "start": "2027-03-03",
-   "end": null,
-   "time": "19:30",
-   "image": "https://images.lso.co.uk/uploads/2026/03/270221-Vengerov-masthead.jpg?resize=150%2C150&gravity",
-   "description": "Sir Antonio Pappano and Maxim Vengerov present Beethoven's Violin Concerto, alongside one of Shostakovich's most dramatic symphonies.",
    "first_seen": "initial"
   },
   {
@@ -4129,20 +3653,6 @@
    "time": "19:30",
    "image": "https://images.lso.co.uk/uploads/2026/12/B_12000-scaled.jpg?resize=150%2C150&gravity",
    "description": "Singer, cellist and composer Ayanna Witter-Johnson is back at LSO St Luke's, exploring her sophomore album New Roots.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "9ffd1dc72e0f",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Ann Arbor",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-ann-arbor-4-mar-2027/",
-   "start": "2027-03-04",
-   "end": null,
-   "time": "19:30",
-   "image": "https://images.lso.co.uk/uploads/2024/03/LSO-Pappano-Gerstein-Barbican-121023-1272-scaled.jpg?resize=150%2C150&gravity",
-   "description": "The LSO and Chief Conductor Sir Antonio Pappano are joined by cellist Alisa Weilerstein for a programme of Maconchy, Elgar and Strauss.",
    "first_seen": "initial"
   },
   {
@@ -4230,62 +3740,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "aa2c36336a84",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Orlando",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-orlando-6-mar-27/",
-   "start": "2027-03-06",
-   "end": null,
-   "time": "19:30",
-   "image": "https://images.lso.co.uk/uploads/2026/11/Untitled-design-17.jpg?resize=150%2C150&gravity",
-   "description": "In Orlando, Maconchy, Elgar and Tchaikovsky chart a journey from darkness to hope, with Alisa Weilerstein, Sir Antonio Pappano and the LSO.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "e2305c483c7a",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in West Palm Beach (7 March 2027)",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-west-palm-beach-7-march-2027/",
-   "start": "2027-03-07",
-   "end": null,
-   "time": "14:00",
-   "image": "https://images.lso.co.uk/uploads/2026/03/270218-Alisa-Weilerstein-masthead.jpg?resize=150%2C150&gravity",
-   "description": "Sir Antonio Pappano takes the podium alongside acclaimed cellist Alisa Weilerstein in a programme of Maconchy, Elgar and Strauss.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "d7c11a25b3ad",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in West Palm Beach (8 March 2027)",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-west-palm-beach-8-march-2027/",
-   "start": "2027-03-08",
-   "end": null,
-   "time": "19:30",
-   "image": "https://images.lso.co.uk/uploads/2026/03/270221-Vengerov-masthead.jpg?resize=150%2C150&gravity",
-   "description": "Sir Antonio Pappano and Maxim Vengerov present Beethoven's Violin Concerto, alongside one of Shostakovich's most dramatic symphonies.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "a002da6447ab",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Naples",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-naples-9-mar-27/",
-   "start": "2027-03-09",
-   "end": null,
-   "time": "19:30",
-   "image": "https://images.lso.co.uk/uploads/2024/05/2024_01_AntonioPappano24__c_FrancesMarshall2203-copy-scaled.jpg?resize=150%2C150&gravity",
-   "description": "In Naples, Maxim Vengerov joins the LSO for Beethoven's radiant Violin Concerto and Shostakovich's powerful Symphony No 8, charting beauty, conflict and resilience.",
-   "first_seen": "initial"
-  },
-  {
    "id": "2f998cb10a3f",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -4353,20 +3807,6 @@
    "time": "19:30",
    "image": null,
    "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "e8dc5159dae5",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in Boston",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-boston-11-mar-27/",
-   "start": "2027-03-11",
-   "end": null,
-   "time": "19:30",
-   "image": "https://images.lso.co.uk/uploads/2024/04/120924-Pappano-event-masthead-C-Frances-Marshall-e1742312936547.jpg?resize=150%2C150&gravity",
-   "description": "Two masterpieces of Romanticism take centre stage, pairing Beethoven's sublime Violin Concerto with Strauss' epic musical self-portrait, Ein Heldenleben.",
    "first_seen": "initial"
   },
   {
@@ -4440,34 +3880,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "563f261addd8",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in New York",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-new-york-13-march-27/",
-   "start": "2027-03-13",
-   "end": null,
-   "time": "20:00",
-   "image": "https://images.lso.co.uk/uploads/2024/04/230325-Pappano-event-masthead-C-Frances-Marshall.jpg?resize=150%2C150&gravity",
-   "description": "Experience Beethoven's revolutionary, sole Violin Concerto performed by one of the instrument's greatest players.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "49f50560386a",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "On Tour in New York",
-   "url": "https://www.lso.co.uk/whats-on/on-tour-in-new-york-14-march-27/",
-   "start": "2027-03-14",
-   "end": null,
-   "time": "14:00",
-   "image": "https://images.lso.co.uk/uploads/2024/04/110924-Pappano-event-masthead-C-Frances-Marshall.jpg?resize=150%2C150&gravity",
-   "description": "In this Sunday matinee, Sir Antonio Pappano conducts the London Symphony Orchestra in Beethoven's rarely heard Triple Concerto, joined by soloists Maxim Vengerov, Alisa Weilerstein and Kirill Gerstein.",
-   "first_seen": "initial"
-  },
-  {
    "id": "793e5e242edf",
    "category": "concerts",
    "venue": "Philharmonia (Royal Festival Hall)",
@@ -4507,20 +3919,6 @@
    "time": null,
    "image": "https://www.wallacecollection.org/media/images/image-b88fe5d6-c74c-4b86-856d-bbbd.2e16d0ba.fill-720x720.jpg",
    "description": "Join Jacqui Ansell to discover the pleasures of elegance, fantasy and fashion in Watteau's exquisite works.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "980b94ca62ef",
-   "category": "lectures",
-   "venue": "British Library",
-   "venue_id": "british-library",
-   "title": "Members’ View: Agatha Christie",
-   "url": "https://events.bl.uk/events/members-view-agatha-christie",
-   "start": "2027-03-17",
-   "end": null,
-   "time": "16:00",
-   "image": "https://british-library.transforms.svdcdn.com/production/Cultural-Events/Agatha-Members-Views.png?w=1200&h=600&q=100&auto=format&fit=crop&dm=1782920957&s=574612316c1bd6139a8b16ee0faaf774",
-   "description": "Explore Agatha Christie: A World of Mystery in new Members-only time slots, offering a quieter way to explore the exhibition alongside fellow Members. Take your time uncovering the stories, objects and hidden details woven throughout Christie’s world.You are welcome to bring a guest with you. Please book tickets for both you and your guest, and remember to bring your Members’ card with you.Pop…",
    "first_seen": "initial"
   },
   {
@@ -4608,20 +4006,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "d879baf67ec7",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "Free Friday Lunchtime Concert: Relaxed Concert",
-   "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-relaxed-concert-19-mar-27/",
-   "start": "2027-03-19",
-   "end": null,
-   "time": "12:30",
-   "image": "https://images.lso.co.uk/uploads/2026/03/24E3131-scaled.jpg?resize=150%2C150&gravity",
-   "description": "A short concert designed for learning disabled and neurodiverse audiences, and for anyone who benefits from a more flexible sensory or communication environment.",
-   "first_seen": "initial"
-  },
-  {
    "id": "157b7cfdd4ef",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -4647,20 +4031,6 @@
    "time": "19:30",
    "image": "",
    "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "f44266cc34dc",
-   "category": "concerts",
-   "venue": "LPO (Royal Festival Hall)",
-   "venue_id": "lpo",
-   "title": "Private Members' Rehearsal",
-   "url": "https://lpo.org.uk/event/members-rehearsal-20-mar-copy/",
-   "start": "2027-03-20",
-   "end": null,
-   "time": "10:30",
-   "image": "https://lpo.org.uk/wp-content/uploads/2024/12/LPO-and-Principal-Conductor-Edward-Gardner-Photo-courtesy-of-Greg-Felton.jpg",
-   "description": "Friends, Benefactors and Thomas Beecham Group members can enjoy exclusive access to attend a private rehearsal at the Royal Festival Hall.",
    "first_seen": "initial"
   },
   {
@@ -4930,20 +4300,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "d6a371fa85f8",
-   "category": "concerts",
-   "venue": "LPO (Royal Festival Hall)",
-   "venue_id": "lpo",
-   "title": "Private Members' Rehearsal",
-   "url": "https://lpo.org.uk/event/members-rehearsal-07-apr/",
-   "start": "2027-04-07",
-   "end": null,
-   "time": "10:30",
-   "image": "https://lpo.org.uk/wp-content/uploads/2024/12/LPO-and-Principal-Conductor-Edward-Gardner-Photo-courtesy-of-Greg-Felton.jpg",
-   "description": "Friends, Benefactors and Thomas Beecham Group members can enjoy exclusive access to attend a private rehearsal at the Royal Festival Hall.",
-   "first_seen": "initial"
-  },
-  {
    "id": "57b44cfbb4b6",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -5196,20 +4552,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "36052fa1d65a",
-   "category": "concerts",
-   "venue": "LPO (Royal Festival Hall)",
-   "venue_id": "lpo",
-   "title": "Private Members' Rehearsal",
-   "url": "https://lpo.org.uk/event/members-rehearsal-21-apr/",
-   "start": "2027-04-21",
-   "end": null,
-   "time": "10:30",
-   "image": "https://lpo.org.uk/wp-content/uploads/2024/12/LPO-and-Principal-Conductor-Edward-Gardner-Photo-courtesy-of-Greg-Felton.jpg",
-   "description": "Friends, Benefactors and Thomas Beecham Group members can enjoy exclusive access to attend a private rehearsal at the Royal Festival Hall.",
-   "first_seen": "initial"
-  },
-  {
    "id": "4b69475c086f",
    "category": "concerts",
    "venue": "LPO (Royal Festival Hall)",
@@ -5443,20 +4785,6 @@
    "start": "2027-05-07",
    "end": null,
    "time": "19:00",
-   "image": "",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "c15fca149d5c",
-   "category": "concerts",
-   "venue": "St Martin-in-the-Fields",
-   "venue_id": "smitf",
-   "title": "Family Classics: A Space Exploration",
-   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
-   "start": "2027-05-08",
-   "end": null,
-   "time": "14:30",
    "image": "",
    "description": "",
    "first_seen": "initial"
@@ -6115,20 +5443,6 @@
    "start": "2027-07-09",
    "end": null,
    "time": "13:00",
-   "image": "",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "cc70ae86b443",
-   "category": "concerts",
-   "venue": "St Martin-in-the-Fields",
-   "venue_id": "smitf",
-   "title": "Family Classics: Myths and Legends",
-   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
-   "start": "2027-07-10",
-   "end": null,
-   "time": "14:30",
    "image": "",
    "description": "",
    "first_seen": "initial"
