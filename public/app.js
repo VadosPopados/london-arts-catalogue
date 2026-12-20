@@ -85,15 +85,18 @@ async function loadState() {
     const st = await r.json();
     S.api = true; S.me = st.me; S.interests = st.interests || [];
     $("#me").hidden = false; $("#goingwrap").hidden = false;
-    $("#myname").value = S.me.name || "";
+    $("#myname").value = S.me.username || "";
+    $("#userbar").hidden = !!S.me.username;
   } catch { S.api = false; }
 }
 
 async function toggleInterest(ev, date, on) {
+  if (on && !S.me?.username) { askUsername(); return; }
   const r = await fetch("api/interest", {
     method: "POST", headers: { "content-type": "application/json" },
     body: JSON.stringify({ event_id: ev.id, date, on, title: ev.title }),
   });
+  if (r.status === 409) { askUsername(); return; }
   if (!r.ok) { toast("Couldn't save, please try again."); return; }
   S.interests = (await r.json()).interests;
   render();
@@ -734,9 +737,29 @@ $("#filtersToggle").addEventListener("click", (e) => {
   e.currentTarget.setAttribute("aria-expanded", open);
   $("#filters").classList.toggle("is-open", open);
 });
+function askUsername() {
+  $("#userbar").hidden = false;
+  $("#userbar").scrollIntoView({ block: "nearest" });
+  $("#newname").focus();
+  toast("Choose a username first");
+}
+async function saveUsername(name) {
+  const r = await fetch("api/me", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ username: name.trim() }) });
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok) return body.error || "Couldn't save username";
+  S.me = body.me; S.interests = body.interests || S.interests;
+  $("#myname").value = S.me.username; $("#userbar").hidden = true;
+  render(); toast("Username saved");
+  return null;
+}
 $("#myname").addEventListener("change", async (e) => {
-  const r = await fetch("api/me", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ name: e.target.value }) });
-  if (r.ok) { await loadState(); render(); toast("Name saved"); } else toast("Couldn't save name");
+  const err = await saveUsername(e.target.value);
+  if (err) { toast(err); e.target.value = S.me?.username || ""; }
+});
+$("#userform").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const err = await saveUsername($("#newname").value);
+  $("#usererr").textContent = err || "";
 });
 // keep sticky concert date headers just under the sticky masthead
 const setSticky = () => document.documentElement.style.setProperty("--sticky-top", $(".masthead").offsetHeight + "px");

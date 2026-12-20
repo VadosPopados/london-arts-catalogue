@@ -2,7 +2,7 @@
 --   npx wrangler d1 execute london-arts --remote --file=schema.sql
 CREATE TABLE IF NOT EXISTS users (
   email TEXT PRIMARY KEY,
-  name  TEXT NOT NULL
+  name  TEXT NOT NULL      -- the username friends see; emails are never shown
 );
 CREATE TABLE IF NOT EXISTS interests (
   event_id   TEXT NOT NULL,

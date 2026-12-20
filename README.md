@@ -86,8 +86,9 @@ which is fine as long as step 3 covers every hostname.
   and events kept for every venue after each run.
 - **Shortlist / Booked / Hide** are personal and saved in each browser
   (localStorage), so they don't sync between devices.
-- **Names**: each friend can set how they appear ("Shown to friends as") in the
-  top-right corner; it defaults to the part of their email before the @.
+- **Usernames**: friends still sign in with their email (Cloudflare's one-time
+  code), but on first visit they pick a username. Only usernames are ever shown
+  or sent to the browser; emails stay on the server.
 
 ## Venues
 

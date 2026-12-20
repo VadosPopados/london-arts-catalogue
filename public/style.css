@@ -42,6 +42,13 @@ button { cursor: pointer; }
 .me { margin-left: auto; padding-bottom: .65rem; display: flex; align-items: center; gap: .5rem; font-size: .78rem; color: var(--text-muted); }
 .me input { width: 9.5rem; padding: .3rem .5rem; border: 1px solid var(--border-subtle); border-radius: 2px; background: var(--bg-canvas); font-size: .85rem; }
 
+/* ---------------------------------------------------------------- username prompt */
+.userbar { background: var(--bg-hover); border-bottom: 1px solid var(--border-subtle); }
+.userbar-inner { max-width: var(--maxw); margin: 0 auto; padding: .7rem var(--pad); display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; font-size: .86rem; }
+.userbar-inner p { margin: 0; flex: 1 1 22rem; }
+.userbar-inner input { padding: .35rem .6rem; border: 1px solid var(--border-subtle); border-radius: 2px; background: var(--bg-surface); width: 12rem; }
+.userbar-err { color: var(--status-urgent); font-size: .8rem; }
+
 /* ---------------------------------------------------------------- filter bar */
 .filterbar { border-bottom: 1px solid var(--border-subtle); background: var(--bg-canvas); }
 .filterbar-inner { max-width: var(--maxw); margin: 0 auto; padding: .7rem var(--pad); display: flex; gap: 1rem; align-items: center; }

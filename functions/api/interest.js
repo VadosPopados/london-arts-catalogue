@@ -1,4 +1,4 @@
-import { state, defaultName } from "./_lib.js";
+import { state, usernameOf } from "./_lib.js";
 
 // POST {event_id, date: "YYYY-MM-DD", on: true|false, title?}
 export const onRequestPost = async ({ request, env, data }) => {
@@ -8,7 +8,10 @@ export const onRequestPost = async ({ request, env, data }) => {
     return Response.json({ error: "bad request" }, { status: 400 });
   }
   const title = typeof body.title === "string" ? body.title.slice(0, 200) : null;
-  await env.DB.prepare("INSERT OR IGNORE INTO users (email, name) VALUES (?, ?)").bind(data.email, defaultName(data.email)).run();
+  const me = await env.DB.prepare("SELECT name FROM users WHERE email = ?").bind(data.email).first();
+  if (on && !usernameOf(data.email, me?.name)) {
+    return Response.json({ error: "Choose a username first." }, { status: 409 });
+  }
   if (on) {
     await env.DB.prepare(
       "INSERT OR IGNORE INTO interests (event_id, date, email, title, created_at) VALUES (?, ?, ?, ?, ?)"

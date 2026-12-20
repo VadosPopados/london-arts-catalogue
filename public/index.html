@@ -24,8 +24,8 @@
         <button role="tab" id="tab-concerts" aria-controls="panel" data-tab="concerts" aria-selected="false" tabindex="-1">Concerts<span class="tabcount" hidden></span></button>
       </nav>
       <div class="me" id="me" hidden>
-        <label for="myname">Shown to friends as</label>
-        <input id="myname" maxlength="40" autocomplete="nickname">
+        <label for="myname">Username</label>
+        <input id="myname" maxlength="24" autocomplete="username" spellcheck="false" placeholder="choose one">
       </div>
     </div>
   </header>
@@ -56,6 +56,15 @@
       </div>
     </div>
   </section>
+
+  <div class="userbar" id="userbar" hidden>
+    <form class="userbar-inner" id="userform">
+      <p><strong>Choose a username.</strong> Friends see only this name next to events you're interested in, never your email.</p>
+      <input id="newname" maxlength="24" autocomplete="username" spellcheck="false" placeholder="e.g. vadim" aria-label="Username" required>
+      <button class="btn-primary is-on" type="submit">Save</button>
+      <span class="userbar-err" id="usererr" role="alert"></span>
+    </form>
+  </div>
 
   <main id="panel" role="tabpanel" aria-labelledby="tab-exhibitions" tabindex="-1">
     <p class="empty">Loading…</p>
