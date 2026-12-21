@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:49:25+00:00",
+ "updated": "2026-12-21T12:57:15+00:00",
  "venues": [
   {
    "venue": "barbican-art",
@@ -16,24 +16,24 @@
     "2025-02-10..2027-01-01  Concrete and Clay",
     "2026-10-28..2027-01-30  Relaxed View of Robert Ryman: The Real Thing"
    ],
-   "seconds": 10
+   "seconds": 9
   },
   {
    "venue": "barbican-music",
-   "links": 15,
-   "pages_ok": 15,
+   "links": 17,
+   "pages_ok": 17,
    "no_date": 0,
-   "kept": 15,
+   "kept": 17,
    "error": null,
    "dropped": {},
    "samples": [
-    "2026-12-20..None  London Symphony Orchestra/Gustavo Gimeno",
+    "2026-12-27..None  Visit the Conservatory",
+    "2027-01-15..None 19:30 Beatrice Rana in Recital",
     "2026-12-21..None 19:30 Christmas with King\u2019s College Choir",
     "2026-12-22..None 19:30 Candlelit Carols",
-    "2026-12-23..None 15:00 Christmas with Sir Karl Jenkins",
-    "2026-12-27..None 15:00 The Planets"
+    "2026-12-23..None 15:00 Christmas with Sir Karl Jenkins"
    ],
-   "seconds": 12
+   "seconds": 13
   },
   {
    "venue": "bm-events",
@@ -54,7 +54,7 @@
    "samples": [
     "2026-10-30..2027-06-20  Conquest: The Making of Norman England"
    ],
-   "seconds": 29
+   "seconds": 22
   },
   {
    "venue": "british-museum",
@@ -65,21 +65,20 @@
    "links": 25,
    "pages_ok": 25,
    "no_date": 0,
-   "kept": 13,
+   "kept": 12,
    "error": null,
    "dropped": {
-    "past": 1,
-    "no keyword": 10,
+    "no keyword": 12,
     "excluded title": 1
    },
    "samples": [
-    "2026-12-20..None 13:30 The Snowman in Concert",
     "2026-12-23..None 14:30 Candlelit Carols",
     "2026-12-28..None 17:00 Swing Into Christmas",
     "2027-01-17..None 19:00 Academy of St Martin in the Fields & Joshua Bell",
-    "2027-01-20..None 19:30 Royal Philharmonic Orchestra"
+    "2027-01-20..None 19:30 Royal Philharmonic Orchestra",
+    "2027-01-23..None 19:30 The Pink Singers"
    ],
-   "seconds": 34
+   "seconds": 40
   },
   {
    "venue": "courtauld",
@@ -109,7 +108,7 @@
    "samples": [
     "2026-10-02..2027-04-04  Es Devlin: Other Worlds",
     "2026-10-15..2027-01-31  LAIKA presents Wildwood: The Exhibition",
-    "2026-02-13..2027-01-24  PLATFORM: Simone Brewster",
+    "2026-02-13..2027-01-21  PLATFORM: Simone Brewster",
     "2026-11-06..2027-08-08  The Nue Black Aesthetic"
    ],
    "seconds": 7
@@ -152,7 +151,7 @@
     "2027-01-27..None 19:30 Hilary Hahn plays Mozart",
     "2027-02-06..None 19:30 Beethoven & Tchaikovsky"
    ],
-   "seconds": 97
+   "seconds": 94
   },
   {
    "venue": "lso",
@@ -165,13 +164,13 @@
     "excluded title": 22
    },
    "samples": [
-    "2026-12-20..None 19:00 Mussorgsky, Prokofiev and Tchaikovsky (20 Dec 26)",
     "2027-01-06..None 18:30 Half Six Fix: John Adams at 80 (6 Jan 27)",
     "2027-01-07..None 19:00 John Adams at 80 (7 Jan 27)",
     "2027-01-08..None 12:30 Free Friday Lunchtime Concert (8 Jan 27)",
-    "2027-01-10..None 19:00 John Adams at 80 (10 Jan 27)"
+    "2027-01-10..None 19:00 John Adams at 80 (10 Jan 27)",
+    "2027-01-13..None 19:00 John Adams at 80 (13 Jan 27)"
    ],
-   "seconds": 80
+   "seconds": 73
   },
   {
    "venue": "national-gallery",
@@ -210,17 +209,17 @@
     "2027-01-28..None 05:30 Cartographies of Repair: Fragmented and Inherited Archives",
     "2027-02-19..None 10:00 Drawing as Knowledge: Space and Place"
    ],
-   "seconds": 7
+   "seconds": 127
   },
   {
    "venue": "philharmonia",
-   "links": 52,
-   "pages_ok": 52,
+   "links": 51,
+   "pages_ok": 51,
    "no_date": 0,
    "kept": 18,
    "error": null,
    "dropped": {
-    "location": 33,
+    "location": 32,
     "excluded title": 1
    },
    "samples": [
@@ -230,7 +229,7 @@
     "2027-02-28..None 15:00 Beethoven 2 & Tavener's Protecting Veil",
     "2027-03-04..None 19:30 Beethoven 3 & Lindberg's Violin Concerto"
    ],
-   "seconds": 164
+   "seconds": 159
   },
   {
    "venue": "royal-academy",
@@ -249,7 +248,7 @@
     "2026-11-20..2027-01-10  SEQUENCE",
     "2027-03-02..2027-03-31  I Prefer Sunrises: Celebrating David Hockney at the RA"
    ],
-   "seconds": 18
+   "seconds": 19
   },
   {
    "venue": "royal-albert-hall",
@@ -273,58 +272,59 @@
     "2027-04-29..2027-08-22 11:00 Matt Copson",
     "2027-05-26..2027-09-05 11:00 Adrian Piper, I'm This Space: Selected Works 1967 - 2027"
    ],
-   "seconds": 21
+   "seconds": 17
   },
   {
    "venue": "sjp",
    "links": 9,
    "pages_ok": 8,
-   "no_date": 4,
+   "no_date": 2,
    "kept": 2,
    "error": null,
-   "dropped": {},
+   "dropped": {
+    "excluded title": 1
+   },
    "samples": [
-    "NODATE https://www.sjp.org.uk/whats-on/sunday-eucharist/",
-    "NODATE https://www.sjp.org.uk/whats-on/sunday-forum/",
-    "NODATE https://www.sjp.org.uk/whats-on/danced-liturgy/",
-    "2026-12-20..None 18:00 Festival of Lessons & Carols",
-    "2026-12-20..None 20:00 Christmas Carols by Candlelight"
+    "NODATE https://www.sjp.org.uk/whats-on/weekday-morning-prayer/",
+    "NODATE https://www.sjp.org.uk/whats-on/sanctuary/",
+    "2026-12-21..None 13:10 Estelle Gonzalez (viola)",
+    "2026-12-22..None 19:45 'On Christmas Night' (Christmas with English Chamber Choir)"
    ],
    "seconds": 9
   },
   {
    "venue": "sjss",
-   "links": 35,
-   "pages_ok": 35,
+   "links": 36,
+   "pages_ok": 36,
    "no_date": 0,
-   "kept": 13,
+   "kept": 11,
    "error": null,
    "dropped": {
-    "past": 22
+    "past": 25
    },
    "samples": [
-    "2026-12-20..None 13:00 The Snowman Live in Concert",
-    "2026-12-20..None 11:00 Wallace & Gromit: The Wrong Trousers Live in Concert",
     "2026-12-22..None  Angelus ad Virginem",
     "2026-12-23..None 19:00 Bach's Christmas Oratorio",
+    "2026-12-22..None 19:30 Handel's Messiah",
+    "2026-12-30..None 19:30 London Parade Concert Series",
     "2027-01-28..None  Dvo\u0159\u00e1k's American Quartet"
    ],
-   "seconds": 50
+   "seconds": 32
   },
   {
    "venue": "smitf",
    "links": 0,
-   "pages_ok": 287,
+   "pages_ok": 289,
    "no_date": 0,
-   "kept": 130,
+   "kept": 129,
    "error": null,
    "dropped": {},
    "samples": [
     "2027-06-03..None 19:00 12 Ensemble: Max Richter\u2019s Vivaldi Recomposed",
     "2027-01-15..None 19:00 A Choral Celebration with Will Todd",
     "2026-12-29..None 19:00 A Christmas Baroque by Candlelight",
-    "2026-12-20..None 19:30 A Christmas Celebration",
-    "2027-01-02..None 19:00 A Viennese New Year by Candlelight"
+    "2027-01-02..None 19:00 A Viennese New Year by Candlelight",
+    "2027-05-25..None 19:30 Academy of St Martin in the Field and Eric Lu"
    ],
    "seconds": 3
   },
@@ -337,11 +337,10 @@
    "links": 10,
    "pages_ok": 10,
    "no_date": 3,
-   "kept": 4,
+   "kept": 5,
    "error": null,
    "dropped": {
-    "excluded title": 2,
-    "past": 1
+    "excluded title": 2
    },
    "samples": [
     "NODATE https://www.tate.org.uk/whats-on/tate-britain/chris-ofili-requiem",
@@ -349,10 +348,11 @@
     "NODATE https://www.tate.org.uk/whats-on/tate-britain/art-chit-chats",
     "2026-11-12..2027-04-11  Vanessa Bell & Duncan Grant",
     "2026-10-08..2027-02-14  The 90s: Art and Fashion",
+    "2026-12-04..2027-05-16  Art Now: Clara Hastrup",
     "2026-05-13..2027-01-17  Zineb Sedira",
     "2027-03-26..2027-08-22  Sonia Boyce"
    ],
-   "seconds": 17
+   "seconds": 13
   },
   {
    "venue": "tate-modern",
@@ -362,18 +362,17 @@
    "kept": 6,
    "error": null,
    "dropped": {
-    "excluded title": 3,
-    "past": 2
+    "excluded title": 5
    },
    "samples": [
     "NODATE https://www.tate.org.uk/whats-on/tate-modern/10-minute-talks",
     "2026-06-08..2027-05-03  Julio Le Parc",
     "2026-06-25..2027-01-03  Frida: The Making of an Icon",
-    "2026-07-14..2027-01-17  Ana Mendieta",
     "2026-10-14..2027-02-21  Light and Magic",
+    "2026-07-14..2027-01-17  Ana Mendieta",
     "2026-10-13..2027-04-11  Tarek Atoui: Hold"
    ],
-   "seconds": 15
+   "seconds": 16
   },
   {
    "venue": "va",
@@ -412,7 +411,7 @@
     "2027-01-02..None  Collection in Focus: Sculpture",
     "2026-11-18..2027-03-21  The Medici Makeover: Cosimo\u2019s new court at Palazzo Vecchio"
    ],
-   "seconds": 29
+   "seconds": 26
   },
   {
    "venue": "warburg",
@@ -434,7 +433,7 @@
     "2026-10-07..2027-01-17  Screen Portraits: Whitechapel Gallery Artists - Part 2",
     "2027-03-17..2027-09-05  Through Holes in the Clouds"
    ],
-   "seconds": 15
+   "seconds": 17
   },
   {
    "venue": "wigmore",
@@ -445,13 +444,13 @@
    "error": null,
    "dropped": {},
    "samples": [
-    "2026-12-20..None 11:30 Will Duerden double bass; Svitlana Kosenko piano",
-    "2026-12-20..None 19:30 Alina Ibragimova violin; C\u00e9dric Tiberghien piano",
     "2026-12-21..None 13:00 The Cardinall\u2019s Musick",
     "2026-12-21..None 19:30 Jean-Efflam Bavouzet piano",
-    "2026-12-22..None 11:00 Apartment House"
+    "2026-12-22..None 11:00 Apartment House",
+    "2026-12-22..None 21:00 Ian Bostridge tenor; Iestyn Davies countertenor; Peter Brathwaite bari",
+    "2026-12-23..None 19:30 Dunedin Consort; John Butt director; Zo\u00eb Brookshaw soprano; Joanna Son"
    ],
-   "seconds": 52
+   "seconds": 51
   }
  ]
 }

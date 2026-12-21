@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:49:25+00:00",
+ "updated": "2026-12-21T12:57:15+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -51,7 +51,7 @@
    "title": "PLATFORM: Simone Brewster",
    "url": "https://designmuseum.org/exhibitions-and-displays/platform-simone-brewster",
    "start": "2026-02-13",
-   "end": "2027-01-24",
+   "end": "2027-01-21",
    "time": null,
    "image": "http://designmuseum.org//image/89fe1606-4291-492b-930e-042c71229a47?width=1920?width=240&height=240",
    "description": "PLATFORM is an annual display dedicated to showcasing contemporary design practice. Opening in February 2026, the second edition in the series will present the fascinating work of designer Simone Brewster.",
@@ -660,144 +660,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "75c438af3dbf",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "Hey for Christmas!",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/hey-for-christmas/",
-   "start": "2026-12-20",
-   "end": null,
+   "id": "12c88dc038ca",
+   "category": "exhibitions",
+   "venue": "Tate Britain",
+   "venue_id": "tate-britain",
+   "title": "Art Now: Clara Hastrup",
+   "url": "https://www.tate.org.uk/whats-on/tate-britain/art-now-clara-hastrup",
+   "start": "2026-12-04",
+   "end": "2027-05-16",
    "time": null,
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/06/DSCF8328.jpg",
+   "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Art_Now_Clara_Hastrup_lead_image.width-600.jpg",
    "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "0e28997e570a",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "London Symphony Orchestra/Gustavo Gimeno",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/london-symphony-orchestragustavo-gimeno",
-   "start": "2026-12-20",
-   "end": null,
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Untitled%20design%20%2857%29.jpg.avif?itok=WywbnGY_",
-   "description": "Experience Russian Romanticism’s wildest, stormiest night, Bartók’s exhilarating modernism, and the irresistible magic of Tchaikovsky’s ballet music.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "5a161e0a65f7",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "Wallace & Gromit: The Wrong Trousers Live in Concert",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/wallace-gromit-the-wrong-trousers/",
-   "start": "2026-12-20",
-   "end": null,
-   "time": "11:00",
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/06/WG-TWT_Full-Card.jpg",
-   "description": "",
-   "first_seen": "2026-12-20T10:49:25+00:00"
-  },
-  {
-   "id": "d481ce6977d9",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Will Duerden double bass; Svitlana Kosenko piano",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612201130",
-   "start": "2026-12-20",
-   "end": null,
-   "time": "11:30",
-   "image": "https://admin.wigmore-hall.org.uk/images/5CSSyaPhzgvE_gel7r34LgzsfUY=/6617/width-600/.phpref40279sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_PEGrEe1",
-   "description": "Will Duerden double bass; Svitlana Kosenko piano Bottesini, Fauré, R Schumann, Ravel and Vilmos Montag",
-   "first_seen": "initial"
-  },
-  {
-   "id": "c6be910068a6",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "The Snowman Live in Concert",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/the-snowman-live-in-concert-london/",
-   "start": "2026-12-20",
-   "end": null,
-   "time": "13:00",
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2025/06/The-Snowman-Flying-with-credit-line-copy-1024x719.jpg",
-   "description": "",
-   "first_seen": "2026-12-20T10:49:25+00:00"
-  },
-  {
-   "id": "acfa6e5b69f1",
-   "category": "concerts",
-   "venue": "Cadogan Hall",
-   "venue_id": "cadogan",
-   "title": "The Snowman in Concert",
-   "url": "https://cadoganhall.com/whats-on/the-snowman-in-concert-and-paddington-bears-first-concert-2026/",
-   "start": "2026-12-20",
-   "end": null,
-   "time": "13:30",
-   "image": null,
-   "description": "Watch The Snowman and Paddington Bear's First Concert with live orchestral accompaniment at Cadogan Hall on 20 December 2026.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "1ad80a77d9f3",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Festival of Lessons & Carols",
-   "url": "https://www.sjp.org.uk/whats-on/christmas-festival-of-lessons-carols-2/",
-   "start": "2026-12-20",
-   "end": null,
-   "time": "18:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2024/08/MG_0424-scaled-e1755172029749.jpg",
-   "description": "Parish carol service with biblical readings, poetry and music from our Lay Singers and Music Scholars.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "0e62970f4973",
-   "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "Mussorgsky, Prokofiev and Tchaikovsky",
-   "url": "https://www.lso.co.uk/whats-on/mussorgsky-prokofiev-and-tchaikovsky-20-dec-26/",
-   "start": "2026-12-20",
-   "end": null,
-   "time": "19:00",
-   "image": "https://images.lso.co.uk/uploads/2024/04/150924-Yuja-Wang-event-masthead-C-Julia-Wesely.jpg?resize=150%2C150&gravity",
-   "description": "Gustavo Gimeno conducts Mussorgsky, Bartók and Tchaikovsky, with Yuja Wang performing Bartók's Piano Concerto No 1 in a vivid and exhilarating programme with the LSO.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "2c3d1fd9f5d3",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Alina Ibragimova violin; Cédric Tiberghien piano",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612201930",
-   "start": "2026-12-20",
-   "end": null,
-   "time": "19:30",
-   "image": "https://admin.wigmore-hall.org.uk/images/he1o88cArz6z0kRN1LUAkzLWpDU=/6618/width-600/.phpref53035sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_w9CHAuX",
-   "description": "Alina Ibragimova violin; Cédric Tiberghien piano Bartók, Enescu, Kodály and Mozart",
-   "first_seen": "initial"
-  },
-  {
-   "id": "df27aed41fa6",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Christmas Carols by Candlelight",
-   "url": "https://www.sjp.org.uk/whats-on/christmas-carols-by-candlelight-11/",
-   "start": "2026-12-20",
-   "end": null,
-   "time": "20:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/ChristmasCarols3-2.png",
-   "description": "Sunday 20 December 8pm Celebrate Christmas with the Piccadilly Christmas Singers at St James Piccadilly, featuring traditional carols in a magical candlelit setting.",
-   "first_seen": "2026-12-20T10:49:25+00:00"
+   "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
    "id": "b9d937ba753d",
@@ -826,6 +700,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/aH46tdmgwbcLtTUgP5B552HLq-w=/6620/width-600/.phpref53127sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_CwWmarc",
    "description": "The Cardinall’s Musick Heaven and Earth in Little Space – Christmas Choral Music",
    "first_seen": "initial"
+  },
+  {
+   "id": "9fbe4d00feb5",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "Estelle Gonzalez (viola)",
+   "url": "https://www.sjp.org.uk/whats-on/estelle-gonzalez-viola/",
+   "start": "2026-12-21",
+   "end": null,
+   "time": "13:10",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/11/IMG_1550.webp",
+   "description": "Monday 21 December 1.10pm In June 2026, Estelle was awarded the Rachel Godlee Viola Prize at the Royal Northern College of Music.",
+   "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
    "id": "51111d55dcbc",
@@ -912,6 +800,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "9f23e4e69788",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "'On Christmas Night' (Christmas with English Chamber Choir)",
+   "url": "https://www.sjp.org.uk/whats-on/on-christmas-night-christmas-with-english-chamber-choir/",
+   "start": "2026-12-22",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/08/Screenshot-2026-08-19-at-07.08.05-722x1024.png",
+   "description": "Tuesday 22 December 7.45pm A joyous and virtuosic concert of Glorious Christmas Choral Favourites given by the outstanding English Chamber Choir.",
+   "first_seen": "2026-12-21T12:57:15+00:00"
+  },
+  {
    "id": "afc64ff350ea",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -994,6 +896,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/maTIPI3g5qdekKj4rBq6DAFBI_o=/6628/width-600/.phpref26891sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_H1bxHRs",
    "description": "Dunedin Consort; John Butt director; Zoë Brookshaw soprano; Joanna Songi soprano; Sarah Anne Champion alto; Guy Cutting tenor; Chris Webb bass An Early German Christmas",
    "first_seen": "initial"
+  },
+  {
+   "id": "ea1cf4da4bd2",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "Visit the Conservatory",
+   "url": "https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory",
+   "start": "2026-12-27",
+   "end": null,
+   "time": null,
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2017-08/0955-HDR%20Conservatory%2C%20Barbican%20Centre%2C%20CREDIT%20Max%20Colson.jpg.avif?itok=Moh1pDbn",
+   "description": "Visit the second biggest Conservatory in London and explore our hidden tropical oasis.",
+   "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
    "id": "fc36f32bd528",
@@ -1176,6 +1092,20 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "2c30315567ac",
+   "category": "concerts",
+   "venue": "Sinfonia Smith Square",
+   "venue_id": "sjss",
+   "title": "London Parade Concert Series",
+   "url": "https://www.sinfoniasmithsq.org.uk/event/london-parade-concert-series/",
+   "start": "2026-12-30",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2025/11/Generic-Concert-image.jpg",
+   "description": "",
+   "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
    "id": "fafc9e990fa1",
@@ -1696,6 +1626,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "82ed747e5b8c",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "London Schools Symphony Orchestra",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-schools-symphony-orchestra-symphonic-fusion",
+   "start": "2027-01-11",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/25%20-%20%28c%29%20-%20David%20Monteith-Hodge%20-%20Photographise%20please%20credit%20-%20LSSO%20Rehearsal%20130926%20-%20%28DMH_1527%29.jpg.avif?itok=0ij6vRpN",
+   "description": "Symphonic Fusion offers a programme of striking creativity, where the city’s rich musical heritage and contemporary spirit are brought to life by the young musicians who define its future.",
+   "first_seen": "2026-12-21T12:57:15+00:00"
+  },
+  {
    "id": "c2c8c15f5b3c",
    "category": "exhibitions",
    "venue": "Barbican Art Gallery",
@@ -1904,6 +1848,20 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "f8223ccb0e45",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "Beatrice Rana in Recital",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/beatrice-rana-in-recital",
+   "start": "2027-01-15",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/BR1%20%281%29.jpg.avif?itok=LMFvn02h",
+   "description": "Emotion, imagination and mind-boggling skill – this solo programme from Italian pianist Beatrice Rana has everything a piano fan could wish for.",
+   "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
    "id": "3f3cb3188b16",
@@ -2634,6 +2592,34 @@
    "first_seen": "initial"
   },
   {
+   "id": "f97d0290f7e7",
+   "category": "concerts",
+   "venue": "Wigmore Hall",
+   "venue_id": "wigmore",
+   "title": "Pieter Wispelwey cello; Piers Lane piano",
+   "url": "https://www.wigmore-hall.org.uk/whats-on/202701261930",
+   "start": "2027-01-26",
+   "end": null,
+   "time": "19:30",
+   "image": "https://admin.wigmore-hall.org.uk/images/JjAr-kvcgYviO7qekd3CLeylC1s=/7087/width-600/.phpref55427sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_Hi5xOO6",
+   "description": "Pieter Wispelwey cello; Piers Lane piano Beethoven",
+   "first_seen": "2026-12-21T12:57:15+00:00"
+  },
+  {
+   "id": "9d500073ed0c",
+   "category": "concerts",
+   "venue": "Wigmore Hall",
+   "venue_id": "wigmore",
+   "title": "Mark Steinberg violin; Jonathan Biss piano",
+   "url": "https://www.wigmore-hall.org.uk/whats-on/202701271300",
+   "start": "2027-01-27",
+   "end": null,
+   "time": "13:00",
+   "image": "https://admin.wigmore-hall.org.uk/images/26yn4qoBVDkwS8JgiuTqFm4uc3o=/6912/width-600/.phpref51427sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_ty9rS8K",
+   "description": "Mark Steinberg violin; Jonathan Biss piano Mozart Violin Sonatas",
+   "first_seen": "2026-12-21T12:57:15+00:00"
+  },
+  {
    "id": "a1e6e7f2e504",
    "category": "concerts",
    "venue": "LPO (Royal Festival Hall)",
@@ -3164,6 +3150,20 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "d3beb36e5f19",
+   "category": "concerts",
+   "venue": "LSO (Barbican)",
+   "venue_id": "lso",
+   "title": "12 Ensemble: Now It Is You Who Are Far Away",
+   "url": "https://www.lso.co.uk/whats-on/12-ensemble-now-it-is-you-who-are-far-away/",
+   "start": "2027-02-13",
+   "end": null,
+   "time": "19:30",
+   "image": "https://images.lso.co.uk/uploads/2026/12/file-2-scaled.png?resize=150%2C150&gravity",
+   "description": "The London Symphony Orchestra inspires hearts and minds through extraordinary music-making – with concerts at home in London at the Barbican Centre and LSO St Luke's, on tour around the world, and online.",
+   "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
    "id": "c15e01d89989",
