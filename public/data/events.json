@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:57:15+00:00",
+ "updated": "2026-12-22T12:40:44+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -674,76 +674,6 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
-   "id": "b9d937ba753d",
-   "category": "concerts",
-   "venue": "St Martin-in-the-Fields",
-   "venue_id": "smitf",
-   "title": "Festive Favourites",
-   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
-   "start": "2026-12-21",
-   "end": null,
-   "time": "13:00",
-   "image": "",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "97b78686eb5f",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "The Cardinall’s Musick",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612211300",
-   "start": "2026-12-21",
-   "end": null,
-   "time": "13:00",
-   "image": "https://admin.wigmore-hall.org.uk/images/aH46tdmgwbcLtTUgP5B552HLq-w=/6620/width-600/.phpref53127sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_CwWmarc",
-   "description": "The Cardinall’s Musick Heaven and Earth in Little Space – Christmas Choral Music",
-   "first_seen": "initial"
-  },
-  {
-   "id": "9fbe4d00feb5",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Estelle Gonzalez (viola)",
-   "url": "https://www.sjp.org.uk/whats-on/estelle-gonzalez-viola/",
-   "start": "2026-12-21",
-   "end": null,
-   "time": "13:10",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/11/IMG_1550.webp",
-   "description": "Monday 21 December 1.10pm In June 2026, Estelle was awarded the Rachel Godlee Viola Prize at the Royal Northern College of Music.",
-   "first_seen": "2026-12-21T12:57:15+00:00"
-  },
-  {
-   "id": "51111d55dcbc",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Christmas with King’s College Choir",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/christmas-with-kings-college-choir",
-   "start": "2026-12-21",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/BAR25%201500x800_KCC.jpg.avif?itok=qcnSx6Zb",
-   "description": "Step into the splendour of the season at Christmas with King’s College Choir, Cambridge, a sublime evening of music that captures the true spirit of Christmas.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "be2019422106",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Jean-Efflam Bavouzet piano",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612211930",
-   "start": "2026-12-21",
-   "end": null,
-   "time": "19:30",
-   "image": "https://admin.wigmore-hall.org.uk/images/e7aBsP__XK2Sc7NPEJLcQ0XCTu0=/6621/width-600/.phpref50639sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_8nayj3U",
-   "description": "Jean-Efflam Bavouzet piano Haydn",
-   "first_seen": "initial"
-  },
-  {
    "id": "d85fdfbcc412",
    "category": "concerts",
    "venue": "Sinfonia Smith Square",
@@ -856,6 +786,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "1d110a037c1f",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "Carols for All",
+   "url": "https://www.sjp.org.uk/whats-on/carols-for-all-gold-frankincense-and-myrrh-3/",
+   "start": "2026-12-23",
+   "end": null,
+   "time": "15:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/MG_0076-scaled-e1790159989451.jpg",
+   "description": "Come and celebrate the season with a programme of favourite Christmas carols, inspired by the gifts brought to the Christ child by the wise men. Expect beautiful singing, familiar favourites and a little festive fun along the way. A joyful 50-minute Christmas experience for all ages.",
+   "first_seen": "2026-12-22T12:40:44+00:00"
+  },
+  {
    "id": "9672ec90da65",
    "category": "concerts",
    "venue": "Barbican",
@@ -882,6 +826,20 @@
    "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2024/11/Polyphony6X8.jpg",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "866258d06be9",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "St James’s Christmas by Candlelight",
+   "url": "https://www.sjp.org.uk/whats-on/st-jamess-christmas-by-candlelight-3/",
+   "start": "2026-12-23",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/MG_0072-scaled-e1790162772512.jpg",
+   "description": "Come and celebrate the season with a programme of favourite Christmas carols, inspired by the gifts brought to the Christ child by the wise men. Expect beautiful singing, familiar favourites and a little festive fun along the way. A joyful 50-minute Christmas experience for all ages.",
+   "first_seen": "2026-12-22T12:40:44+00:00"
   },
   {
    "id": "ad5a5e503ca9",
@@ -1710,18 +1668,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "5d3b3b290f38",
+   "id": "6ce843b34371",
    "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "John Adams at 80",
-   "url": "https://www.lso.co.uk/whats-on/john-adams-at-80-13-jan-27/",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "London Symphony Orchestra/John Adams",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrajohn-adams",
    "start": "2027-01-13",
    "end": null,
    "time": "19:00",
-   "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-62.jpg?resize=150%2C150&gravity",
-   "description": "John Adams joins the LSO for an evening of his own music, including After the Fall with pianist Víkingur Ólafsson, plus Shaker Loops, Short Ride in a Fast Machine and The Chairman Dances.",
-   "first_seen": "initial"
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/John%20Adams%20%E2%94%AC%C2%AE%20Riccardo%20Musacchio..jpg.avif?itok=GGZQk3Ux",
+   "description": "A feast of John Adams including the fizzing Short Ride and a coruscating piano concerto composed for tonight’s soloist, Víkingur Ólafsson.",
+   "first_seen": "2026-12-22T12:40:44+00:00"
   },
   {
    "id": "f2d7e8297dae",
@@ -1806,6 +1764,20 @@
    "image": "https://cdn.royalacademy.org.uk/images/mt8pgtoqw5za5fymm.jpg?width=800&ratio=4:3&format=auto",
    "description": "Join us for a weekend art making course inspired by powerful modernist sculpture.",
    "first_seen": "initial"
+  },
+  {
+   "id": "d9a4e99fa901",
+   "category": "concerts",
+   "venue": "Sinfonia Smith Square",
+   "venue_id": "sjss",
+   "title": "Smith Square Hall Concert",
+   "url": "https://www.sinfoniasmithsq.org.uk/event/smith-square-hall-concert-2/",
+   "start": "2027-01-15",
+   "end": null,
+   "time": null,
+   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/10/Untitled-Design.png",
+   "description": "",
+   "first_seen": "2026-12-22T12:40:44+00:00"
   },
   {
    "id": "885f82b62388",
@@ -2154,7 +2126,7 @@
    "end": null,
    "time": "18:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270120_Martin-Frost_c-Sony-Music-Entertainment.jpg",
-   "description": "Martin Fröst conjures magic in a world premiere by Jacob Mühlrad, alongside Sibelius's lush First Symphony. Anja Bihlmaier conducts.",
+   "description": "Book tickets for Sibelius’s First in London with clarinettist Martin Fröst, Anja Bihlmaier and a vibrant programme of Nordic orchestral music.",
    "first_seen": "initial"
   },
   {
@@ -2210,7 +2182,7 @@
    "end": null,
    "time": "20:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/martin24_MB-1341cSony-Music.jpg",
-   "description": "Martin Fröst – a virtuoso clarinettist of rare imagination – joins vocalist Matilda Fröst and LPO strings for an intimate late-night mix of Bach, Mozart, jazz and contemporary works.",
+   "description": "Book tickets for After Dark: Martin & Matilda Fröst in London – an intimate late-night chamber concert blending Mozart, Bach, jazz and contemporary music.",
    "first_seen": "initial"
   },
   {
@@ -2392,7 +2364,7 @@
    "end": null,
    "time": "12:00",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/The-Big-Enigma_c-Karolina-Krogulecka.jpg",
-   "description": "Join the LPO and presenter Rachel Leach as we uncover some of classical music's secret codes, featuring music by Elgar, Beethoven, Bacewicz & Brahms.",
+   "description": "Book tickets for FUNharmonics: The Big Enigma in London – a lively family concert exploring Elgar’s Enigma Variations with music, mysteries and audience participation.",
    "first_seen": "initial"
   },
   {
@@ -2630,8 +2602,22 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270127_Hilary-Hahn_c-Chris-Lee-1.jpg",
-   "description": "Hilary Hahn – a true superstar among violinists – in Mozart's Fifth Violin Concerto, with Brahms's First Symphony. Canellakis conducts.",
+   "description": "Book tickets for Hilary Hahn in London as she performs Mozart’s Violin Concerto No. 5 with the London Philharmonic Orchestra at Royal Festival Hall, conducted by Karina Canellakis.",
    "first_seen": "initial"
+  },
+  {
+   "id": "b39361b288d9",
+   "category": "concerts",
+   "venue": "Wigmore Hall",
+   "venue_id": "wigmore",
+   "title": "Mark Steinberg violin; Jonathan Biss piano",
+   "url": "https://www.wigmore-hall.org.uk/whats-on/202701271930",
+   "start": "2027-01-27",
+   "end": null,
+   "time": "19:30",
+   "image": "https://admin.wigmore-hall.org.uk/images/OS5gEcJhKmpwlzSUkSLws-myFlQ=/6914/width-600/.phpref51427sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_5TzXJef",
+   "description": "Mark Steinberg violin; Jonathan Biss piano Mozart Violin Sonatas",
+   "first_seen": "2026-12-22T12:40:44+00:00"
   },
   {
    "id": "962ea842a2bd",
@@ -2660,6 +2646,20 @@
    "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/11/dsfgd.jpg",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "b256d5a41aa7",
+   "category": "concerts",
+   "venue": "Wigmore Hall",
+   "venue_id": "wigmore",
+   "title": "Roger Vignoles Masterclass",
+   "url": "https://www.wigmore-hall.org.uk/whats-on/202701281300",
+   "start": "2027-01-28",
+   "end": null,
+   "time": "13:00",
+   "image": "https://admin.wigmore-hall.org.uk/images/KG3hRlX50WWRvdVq5wJIoqru_PE=/6910/width-600/.phpref27877sizewb2extjpgpage1alternative-1watermarkedknoattachtruevaccess_k_SFKvYxf",
+   "description": "Roger Vignoles Masterclass",
+   "first_seen": "2026-12-22T12:40:44+00:00"
   },
   {
    "id": "016e45416599",
@@ -2816,6 +2816,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "be5380a2eb9f",
+   "category": "concerts",
+   "venue": "Philharmonia (Royal Festival Hall)",
+   "venue_id": "philharmonia",
+   "title": "Foundling Museum: Fellow Lunchtime Recital",
+   "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-14/",
+   "start": "2027-02-04",
+   "end": null,
+   "time": "13:00",
+   "image": null,
+   "description": "",
+   "first_seen": "2026-12-22T12:40:44+00:00"
+  },
+  {
    "id": "1643c734ee9d",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -2868,7 +2882,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/210725_1530-Minsoo-Sohn-©-Sofia-Lambrou.jpg",
-   "description": "",
+   "description": "Book tickets for Beethoven & Tchaikovsky in London as Minsoo Sohn plays Beethoven’s joyful First Piano Concerto and Nikolaj Szeps-Znaider conducts Tchaikovsky’s deeply emotional ‘Pathétique’ Symphony.",
    "first_seen": "initial"
   },
   {
@@ -2952,7 +2966,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270210_Kakchun-Wong_c-Angie-Kremer-1.jpg",
-   "description": "Strauss's Also sprach Zarathustra meets Saint-Saëns's roof-raising Organ Symphony. Kahchun Wong conducts the LPO.",
+   "description": "Book tickets for Strauss & Saint-Saëns in London with Kahchun Wong conducting Also sprach Zarathustra and Saint-Saëns’s thrilling ‘Organ’ Symphony.",
    "first_seen": "initial"
   },
   {
@@ -3190,7 +3204,7 @@
    "end": null,
    "time": "18:00",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/LPO-Junior-Artist-_c-Benjamin-Ealovega.jpg",
-   "description": "Junior Artists perform with the LPO, Foyle Future Firsts and alumni at the Royal Festival Hall in a free celebration of young musical talent.",
+   "description": "Discover the next generation of classical musicians in London as LPO Junior Artists, Future Firsts and LPO players perform in this inspiring free showcase.",
    "first_seen": "initial"
   },
   {
@@ -3204,7 +3218,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270217_Paavo-Jarvi_c-Kaupo-Kikkas-e1789748410428.jpg",
-   "description": "Paavo Järvi conducts Shostakovich's gripping Tenth Symphony with the LPO, alongside Benjamin Grosvenor in Beethoven's Emperor.",
+   "description": "Book tickets for Paavo Järvi conducts Shostakovich’s Tenth in London, also featuring Benjamin Grosvenor and Beethoven’s Emperor Piano Concerto.",
    "first_seen": "initial"
   },
   {
@@ -3302,7 +3316,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270206_Iwona-Sobotka_c-Lukasz-Rajchert.jpg",
-   "description": "Górecki's Symphony of Sorrowful Songs – a global phenomenon, touching hearts on every continent – with soprano Iwona Sobotka.",
+   "description": "Book tickets for Górecki's Third – the 'Symphony of Sorrowful Songs' – with soprano Iwona Sobotka and Andrey Boreyko, plus Prokofiev's Fifth, live in London.",
    "first_seen": "initial"
   },
   {
@@ -3362,6 +3376,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "59fe0d2d5424",
+   "category": "concerts",
+   "venue": "Philharmonia (Royal Festival Hall)",
+   "venue_id": "philharmonia",
+   "title": "St Pauls Bedford: Fellow Lunchtime Recital",
+   "url": "https://philharmonia.co.uk/whats-on/st-pauls-bedford-fellow-lunchtime-recital/",
+   "start": "2027-02-23",
+   "end": null,
+   "time": "12:00",
+   "image": null,
+   "description": "",
+   "first_seen": "2026-12-22T12:40:44+00:00"
+  },
+  {
    "id": "f17ce2d5ada1",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -3400,7 +3428,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270224_Pekka-Kuusisto_c-Bard-Gundersen.jpg",
-   "description": "Pekka Kuusisto in Sibelius's Violin Concerto – music at its most original and most vital. Edward Gardner conducts Tippett and George Benjamin.",
+   "description": "Book tickets for Pekka Kuusisto plays Sibelius in London with Edward Gardner conducting Sibelius’s Violin Concerto and Tippett’s powerful Fourth Symphony.",
    "first_seen": "initial"
   },
   {
@@ -3484,7 +3512,7 @@
    "end": null,
    "time": "18:00",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/LPO-Future-First-_c-Greg-Felton.jpg",
-   "description": "Future Firsts, Royal Academy students join LPO players for a vibrant performance inspired by this season’s 'In Search of Purpose' theme.",
+   "description": "Discover the future stars of classical music in London as LPO Future Firsts, Royal Academy students and LPO musicians unite for a vibrant free showcase.",
    "first_seen": "initial"
   },
   {
@@ -3526,7 +3554,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270227_Louise-Alder_c-Will-Alder.jpg",
-   "description": "The London Philharmonic Choir turns 80 – celebrating with Fauré's Requiem, Vaughan Williams's Dona Nobis Pacem and a Judith Weir premiere.",
+   "description": "Book tickets for Fauré’s Requiem in London as Edward Gardner and the London Philharmonic Choir celebrate 80 years with music of remembrance, hope and transcendence.",
    "first_seen": "initial"
   },
   {
@@ -3582,7 +3610,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270303_Javier-Perianes_c-Marco-Borggreve.jpg",
-   "description": "Javier Perianes in Schumann's love-filled Piano Concerto, with Webern's Im Sommerwind and Brahms's exuberant First Piano Quartet.",
+   "description": "Book tickets for Javier Perianes Plays Schumann in London featuring Schumann’s Piano Concerto and Brahms’s First Piano Quartet.",
    "first_seen": "initial"
   },
   {
@@ -3626,6 +3654,20 @@
    "image": "https://lpo.org.uk/wp-content/uploads/2024/01/Schools-concert-Autumn-2021-scaled.jpg",
    "description": "Come and watch the London Philharmonic Orchestra for our Key Stage 1 BrightSparks concerts!",
    "first_seen": "initial"
+  },
+  {
+   "id": "1b934826040c",
+   "category": "concerts",
+   "venue": "Philharmonia (Royal Festival Hall)",
+   "venue_id": "philharmonia",
+   "title": "Foundling Museum: Fellow Lunchtime Recital",
+   "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-15/",
+   "start": "2027-03-04",
+   "end": null,
+   "time": "13:00",
+   "image": null,
+   "description": "",
+   "first_seen": "2026-12-22T12:40:44+00:00"
   },
   {
    "id": "c55ad7e01bd1",
@@ -3764,7 +3806,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270310_Renee-Fleming_c-Andrew-Eccles.jpg",
-   "description": "Book tickets for Renée Fleming in London as the world-class soprano joins the London Philharmonic Orchestra at the Royal Festival Hall.",
+   "description": "Book tickets for Renée Fleming in London as the legendary soprano joins the London Philharmonic Orchestra at the Royal Festival Hall. Also featuring Dvořák’s New World Symphony.",
    "first_seen": "initial"
   },
   {
@@ -3876,7 +3918,7 @@
    "end": null,
    "time": "12:15",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270313_FUNharmonics-Beegu_-c-Alexis-Deacon-1.jpg",
-   "description": "Presenter Lucy Hollins joins the musicians of the LPO to tell the enchanting story of Beegu, based on Alexis Deacon’s much-loved children's book.",
+   "description": "Book tickets for FUNharmonics: Beegu in London – a magical family concert with the LPO, orchestral music, storytelling and interactive fun for children.",
    "first_seen": "initial"
   },
   {
@@ -3946,7 +3988,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270317_Rafael-Aguirre_c-Liz-Isles.jpg",
-   "description": "Rodrigo's Concierto de Aranjuez with Rafael Aguirre, and the Ballet Flamenco de Andalucía in Falla – passionate sights and sounds.",
+   "description": "Book tickets for Concierto de Aranjuez in London with guitarist Rafael Aguirre, conductor Jaime Martín and Ballet Flamenco de Andalucía performing music by Rodrigo and Falla.",
    "first_seen": "initial"
   },
   {
@@ -4058,7 +4100,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270320_-Zlatomir-Fung_c-Marco-Borggreve.jpg",
-   "description": "Bartók's Concerto for Orchestra and Shostakovich's First Cello Concerto with Zlatomir Fung – the LPO at full throttle.",
+   "description": "Book tickets for Shostakovich and Bartók: Roots and Revolutions in London with Zlatomir Fung playing Shostakovich’s First Cello Concerto. Also featuring Bartók’s electrifying Concerto for Orchestra.",
    "first_seen": "initial"
   },
   {
@@ -4100,7 +4142,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270324_Mitsuko-Uchida_c-Justin-Pumfrey.jpg",
-   "description": "Mitsuko Uchida plays Beethoven's darkest piano concerto, and Vladimir Jurowski conducts Bruckner's majestic Seventh Symphony.",
+   "description": "Book tickets for Mitsuko Uchida in London as she performs Beethoven’s Fourth Piano Concerto alongside Bruckner’s majestic Seventh Symphony with the London Philharmonic Orchestra.",
    "first_seen": "initial"
   },
   {
@@ -4202,6 +4244,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "386ef3479006",
+   "category": "concerts",
+   "venue": "Philharmonia (Royal Festival Hall)",
+   "venue_id": "philharmonia",
+   "title": "Foundling Museum: Fellow Lunchtime Recital",
+   "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-16/",
+   "start": "2027-04-01",
+   "end": null,
+   "time": "13:00",
+   "image": null,
+   "description": "",
+   "first_seen": "2026-12-22T12:40:44+00:00"
+  },
+  {
    "id": "f27caac1184f",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -4268,7 +4324,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270402_Kirill-Gerstein_c-Marco-Borggreve.jpg",
-   "description": "Kirill Gerstein plays the young Beethoven's Piano Concerto No. 2, with Strauss's Death and Transfiguration and Der Rosenkavalier Suite.",
+   "description": "Book tickets for Beethoven & Strauss in London as Kirill Gerstein performs Beethoven’s early piano concertos alongside Strauss’s sumptuous and sensual orchestral masterpieces.",
    "first_seen": "initial"
   },
   {
@@ -4338,7 +4394,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270407_Bomsori_c-Kyutai-Shim-2.jpg",
-   "description": "Mitsuko Uchida plays Beethoven's darkest piano concerto, and Vladimir Jurowski conducts Bruckner's majestic Seventh Symphony.",
+   "description": "Book tickets for Bomsori plays Korngold’s Violin Concerto in London as Edward Gardner explores the lush, emotionally charged world of Zemlinsky’s The Mermaid and Schreker’s Nachtstück.",
    "first_seen": "initial"
   },
   {
@@ -4450,7 +4506,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270410_Christiane-Karg_c-Gisela-Schenker.jpg",
-   "description": "Schumann's weird, wild and wonderful Das Paradies und die Peri – Edward Gardner leads an all-star cast and the LPO Choir.",
+   "description": "Book tickets for Schumann’s Das Paradies und die Peri in London with Edward Gardner, Christiane Karg and the London Philharmonic Choir.",
    "first_seen": "initial"
   },
   {
@@ -4465,20 +4521,6 @@
    "time": "15:00",
    "image": null,
    "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "da635e559581",
-   "category": "exhibitions",
-   "venue": "Barbican Art Gallery",
-   "venue_id": "barbican-art",
-   "title": "Characters of Fashion",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/characters-of-fashion",
-   "start": "2027-04-15",
-   "end": "2027-08-29",
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/02.%20Characters%20of%20Fashion_0.jpg.avif?itok=-7CocueT",
-   "description": "Explore the poetic and prolific dialogue between fashion and literature, as new facets of the intimate lives of authors and their characters come to light.",
    "first_seen": "initial"
   },
   {
@@ -4562,7 +4604,7 @@
    "end": null,
    "time": "18:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270421_Vladimir-Jurowski_c-Simon-Pauly.jpg",
-   "description": "Vladimir Jurowski conducts Tchaikovsky's complete Sleeping Beauty – a ballet score without equal, brimming with melody and drama.",
+   "description": "Book tickets for The Sleeping Beauty in London with the London Philharmonic Orchestra and Vladimir Jurowski this April.",
    "first_seen": "initial"
   },
   {
@@ -4660,8 +4702,22 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270424_Ed-Gardner_c-Jason-Bell.jpg",
-   "description": "Elgar's Dream of Gerontius – music of startling sincerity and breathtaking beauty. Edward Gardner conducting with choir & star soloists.",
+   "description": "Book tickets for The Dream of Gerontius in London with Edward Gardner, the London Philharmonic Choir and Elgar’s powerful choral masterpiece.",
    "first_seen": "initial"
+  },
+  {
+   "id": "9f7b32c283a3",
+   "category": "concerts",
+   "venue": "Philharmonia (Royal Festival Hall)",
+   "venue_id": "philharmonia",
+   "title": "Leicester Cathedral: Fellow Lunchtime Recital",
+   "url": "https://philharmonia.co.uk/whats-on/leicester-cathedral-fellow-lunchtime-recital-6/",
+   "start": "2027-04-26",
+   "end": null,
+   "time": "12:30",
+   "image": null,
+   "description": "",
+   "first_seen": "2026-12-22T12:40:44+00:00"
   },
   {
    "id": "94291ae6c5f8",
@@ -4758,7 +4814,7 @@
    "end": null,
    "time": "19:00",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270505_Rosa-Feola_cTodd-Rosenberg.jpg",
-   "description": "Mercadante's Il campo de' crociati – unheard for over 150 years. Rosa Feola stars in this electrifying rediscovery with the LPO.",
+   "description": "Book tickets for this opera concert in London featuring Mercadante’s Il campo de’ crociati with Rosa Feola, Carlo Rizzi and the London Philharmonic Orchestra.",
    "first_seen": "initial"
   },
   {
@@ -5178,7 +5234,7 @@
    "end": null,
    "time": "12:15",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270605_FUNharmonics-Purpose_-c-Talia-Lash.jpg",
-   "description": "Join the LPO and presenter Rachel Leach for an uplifting hour of music and lively participation that celebrates inspirational classical composers.",
+   "description": "Book tickets for FUNharmonics: Rule-breakers and Risk-takers in London – an uplifting family concert celebrating Beethoven, Tchaikovsky and musical trailblazers.",
    "first_seen": "initial"
   },
   {
@@ -5220,7 +5276,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/p.29-Debut-Sounds-event_c-Greg-Felton.jpg",
-   "description": "Discover five powerful new orchestral works by LPO Young Composers, in Debut Sounds at the Southbank Centre.",
+   "description": "Book tickets for Debut Sounds at Queen Elizabeth Hall with the London Philharmonic Orchestra and brand-new music by LPO Young Composers.",
    "first_seen": "initial"
   },
   {

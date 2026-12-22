@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-21T12:57:15+00:00",
+ "updated": "2026-12-22T12:40:44+00:00",
  "venues": [
   {
    "venue": "barbican-art",
-   "links": 12,
-   "pages_ok": 12,
+   "links": 11,
+   "pages_ok": 11,
    "no_date": 0,
-   "kept": 12,
+   "kept": 11,
    "error": null,
    "dropped": {},
    "samples": [
     "2026-10-09..2027-02-28  Robert Ryman",
-    "2026-10-01..2027-01-24  Yuko Mohri: In Concert",
-    "2027-04-15..2027-08-29  Characters of Fashion",
     "2025-02-10..2027-01-01  Concrete and Clay",
-    "2026-10-28..2027-01-30  Relaxed View of Robert Ryman: The Real Thing"
+    "2026-10-01..2027-01-24  Yuko Mohri: In Concert",
+    "2026-10-28..2027-01-30  Relaxed View of Robert Ryman: The Real Thing",
+    "2027-01-12..None 19:00 Peter Apps"
    ],
-   "seconds": 9
+   "seconds": 11
   },
   {
    "venue": "barbican-music",
@@ -29,11 +29,11 @@
    "samples": [
     "2026-12-27..None  Visit the Conservatory",
     "2027-01-15..None 19:30 Beatrice Rana in Recital",
-    "2026-12-21..None 19:30 Christmas with King\u2019s College Choir",
     "2026-12-22..None 19:30 Candlelit Carols",
-    "2026-12-23..None 15:00 Christmas with Sir Karl Jenkins"
+    "2026-12-23..None 15:00 Christmas with Sir Karl Jenkins",
+    "2026-12-27..None 15:00 The Planets"
    ],
-   "seconds": 13
+   "seconds": 14
   },
   {
    "venue": "bm-events",
@@ -54,7 +54,7 @@
    "samples": [
     "2026-10-30..2027-06-20  Conquest: The Making of Norman England"
    ],
-   "seconds": 22
+   "seconds": 24
   },
   {
    "venue": "british-museum",
@@ -78,7 +78,7 @@
     "2027-01-20..None 19:30 Royal Philharmonic Orchestra",
     "2027-01-23..None 19:30 The Pink Singers"
    ],
-   "seconds": 40
+   "seconds": 35
   },
   {
    "venue": "courtauld",
@@ -151,7 +151,7 @@
     "2027-01-27..None 19:30 Hilary Hahn plays Mozart",
     "2027-02-06..None 19:30 Beethoven & Tchaikovsky"
    ],
-   "seconds": 94
+   "seconds": 68
   },
   {
    "venue": "lso",
@@ -170,7 +170,7 @@
     "2027-01-10..None 19:00 John Adams at 80 (10 Jan 27)",
     "2027-01-13..None 19:00 John Adams at 80 (13 Jan 27)"
    ],
-   "seconds": 73
+   "seconds": 76
   },
   {
    "venue": "national-gallery",
@@ -209,27 +209,27 @@
     "2027-01-28..None 05:30 Cartographies of Repair: Fragmented and Inherited Archives",
     "2027-02-19..None 10:00 Drawing as Knowledge: Space and Place"
    ],
-   "seconds": 127
+   "seconds": 5
   },
   {
    "venue": "philharmonia",
-   "links": 51,
-   "pages_ok": 51,
+   "links": 60,
+   "pages_ok": 60,
    "no_date": 0,
-   "kept": 18,
+   "kept": 23,
    "error": null,
    "dropped": {
-    "location": 32,
+    "location": 36,
     "excluded title": 1
    },
    "samples": [
+    "2027-02-04..None 13:00 Foundling Museum: Fellow Lunchtime Recital",
     "2027-02-07..None 15:00 Elgar Symphony No. 1 with Alexander Soddy",
     "2027-02-10..None  Orchestra Unwrapped 2026/27",
     "2027-02-11..None 19:30 Beethoven 1 & Reich's Desert Music",
-    "2027-02-28..None 15:00 Beethoven 2 & Tavener's Protecting Veil",
-    "2027-03-04..None 19:30 Beethoven 3 & Lindberg's Violin Concerto"
+    "2027-02-23..None 12:00 St Pauls Bedford: Fellow Lunchtime Recital"
    ],
-   "seconds": 159
+   "seconds": 177
   },
   {
    "venue": "royal-academy",
@@ -248,7 +248,7 @@
     "2026-11-20..2027-01-10  SEQUENCE",
     "2027-03-02..2027-03-31  I Prefer Sunrises: Celebrating David Hockney at the RA"
    ],
-   "seconds": 19
+   "seconds": 22
   },
   {
    "venue": "royal-albert-hall",
@@ -272,51 +272,53 @@
     "2027-04-29..2027-08-22 11:00 Matt Copson",
     "2027-05-26..2027-09-05 11:00 Adrian Piper, I'm This Space: Selected Works 1967 - 2027"
    ],
-   "seconds": 17
+   "seconds": 18
   },
   {
    "venue": "sjp",
    "links": 9,
    "pages_ok": 8,
-   "no_date": 2,
-   "kept": 2,
+   "no_date": 3,
+   "kept": 3,
    "error": null,
    "dropped": {
     "excluded title": 1
    },
    "samples": [
-    "NODATE https://www.sjp.org.uk/whats-on/weekday-morning-prayer/",
     "NODATE https://www.sjp.org.uk/whats-on/sanctuary/",
-    "2026-12-21..None 13:10 Estelle Gonzalez (viola)",
-    "2026-12-22..None 19:45 'On Christmas Night' (Christmas with English Chamber Choir)"
+    "NODATE https://www.sjp.org.uk/whats-on/wednesday-morning-eucharist/",
+    "NODATE https://www.sjp.org.uk/whats-on/weekday-morning-prayer/",
+    "2026-12-22..None 19:45 'On Christmas Night' (Christmas with English Chamber Choir)",
+    "2026-12-23..None 15:00 Carols for All",
+    "2026-12-23..None 19:00 St James\u2019s Christmas by Candlelight"
    ],
-   "seconds": 9
+   "seconds": 10
   },
   {
    "venue": "sjss",
-   "links": 36,
-   "pages_ok": 36,
+   "links": 37,
+   "pages_ok": 37,
    "no_date": 0,
-   "kept": 11,
+   "kept": 12,
    "error": null,
    "dropped": {
     "past": 25
    },
    "samples": [
-    "2026-12-22..None  Angelus ad Virginem",
     "2026-12-23..None 19:00 Bach's Christmas Oratorio",
     "2026-12-22..None 19:30 Handel's Messiah",
     "2026-12-30..None 19:30 London Parade Concert Series",
+    "2027-01-15..None  Smith Square Hall Concert",
     "2027-01-28..None  Dvo\u0159\u00e1k's American Quartet"
    ],
-   "seconds": 32
+   "seconds": 38
   },
   {
    "venue": "smitf",
    "links": 0,
    "pages_ok": 289,
    "no_date": 0,
-   "kept": 129,
+   "kept": 128,
    "error": null,
    "dropped": {},
    "samples": [
@@ -326,7 +328,7 @@
     "2027-01-02..None 19:00 A Viennese New Year by Candlelight",
     "2027-05-25..None 19:30 Academy of St Martin in the Field and Eric Lu"
    ],
-   "seconds": 3
+   "seconds": 2
   },
   {
    "venue": "southbank",
@@ -352,7 +354,7 @@
     "2026-05-13..2027-01-17  Zineb Sedira",
     "2027-03-26..2027-08-22  Sonia Boyce"
    ],
-   "seconds": 13
+   "seconds": 11
   },
   {
    "venue": "tate-modern",
@@ -372,7 +374,7 @@
     "2026-07-14..2027-01-17  Ana Mendieta",
     "2026-10-13..2027-04-11  Tarek Atoui: Hold"
    ],
-   "seconds": 16
+   "seconds": 14
   },
   {
    "venue": "va",
@@ -411,7 +413,7 @@
     "2027-01-02..None  Collection in Focus: Sculpture",
     "2026-11-18..2027-03-21  The Medici Makeover: Cosimo\u2019s new court at Palazzo Vecchio"
    ],
-   "seconds": 26
+   "seconds": 30
   },
   {
    "venue": "warburg",
@@ -433,7 +435,7 @@
     "2026-10-07..2027-01-17  Screen Portraits: Whitechapel Gallery Artists - Part 2",
     "2027-03-17..2027-09-05  Through Holes in the Clouds"
    ],
-   "seconds": 17
+   "seconds": 18
   },
   {
    "venue": "wigmore",
@@ -444,13 +446,13 @@
    "error": null,
    "dropped": {},
    "samples": [
-    "2026-12-21..None 13:00 The Cardinall\u2019s Musick",
-    "2026-12-21..None 19:30 Jean-Efflam Bavouzet piano",
     "2026-12-22..None 11:00 Apartment House",
     "2026-12-22..None 21:00 Ian Bostridge tenor; Iestyn Davies countertenor; Peter Brathwaite bari",
-    "2026-12-23..None 19:30 Dunedin Consort; John Butt director; Zo\u00eb Brookshaw soprano; Joanna Son"
+    "2026-12-23..None 19:30 Dunedin Consort; John Butt director; Zo\u00eb Brookshaw soprano; Joanna Son",
+    "2026-12-27..None 11:30 Leon McCawley piano",
+    "2026-12-27..None 19:30 Leonore Piano Trio"
    ],
-   "seconds": 51
+   "seconds": 53
   }
  ]
 }
