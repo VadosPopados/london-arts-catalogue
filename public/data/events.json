@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:40:44+00:00",
+ "updated": "2026-12-23T12:18:00+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -674,90 +674,6 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
-   "id": "d85fdfbcc412",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "Angelus ad Virginem",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/angelus-ad-virginem/",
-   "start": "2026-12-22",
-   "end": null,
-   "time": null,
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/06/54869400880_8a0bf2d0b7_k.jpg",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "5b7ea7d9b452",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Apartment House",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612221100",
-   "start": "2026-12-22",
-   "end": null,
-   "time": "11:00",
-   "image": "https://admin.wigmore-hall.org.uk/images/coHC4JobCzHnu21xC062rzyAkfI=/6731/width-600/.phpref53777sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_8FJdt5B",
-   "description": "Apartment House Feldman String Quartet No. 2",
-   "first_seen": "initial"
-  },
-  {
-   "id": "cb1b678869c5",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Candlelit Carols",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/candlelit-carols",
-   "start": "2026-12-22",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/CL_2027_Raymond%20Gubbay_Candlelit.png.avif?itok=9xkiaFY3",
-   "description": "A timeless Christmas tradition bathed in candlelight.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "c84a3a987f98",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "Handel's Messiah",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/handels-messiah-2026/",
-   "start": "2026-12-22",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2024/06/0M2A8995_Polyphony_Anders-Lillebo-1.webp",
-   "description": "Stephen Layton conducts Polyphony and the OAE in a very special festive performance of Handel’s Messiah.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "9f23e4e69788",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "'On Christmas Night' (Christmas with English Chamber Choir)",
-   "url": "https://www.sjp.org.uk/whats-on/on-christmas-night-christmas-with-english-chamber-choir/",
-   "start": "2026-12-22",
-   "end": null,
-   "time": "19:45",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/08/Screenshot-2026-08-19-at-07.08.05-722x1024.png",
-   "description": "Tuesday 22 December 7.45pm A joyous and virtuosic concert of Glorious Christmas Choral Favourites given by the outstanding English Chamber Choir.",
-   "first_seen": "2026-12-21T12:57:15+00:00"
-  },
-  {
-   "id": "afc64ff350ea",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Ian Bostridge tenor; Iestyn Davies countertenor; Peter Brathwaite baritone; James Baillieu piano; Olivia Jageurs harp; Richard Watkins horn",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612222100",
-   "start": "2026-12-22",
-   "end": null,
-   "time": "21:00",
-   "image": "https://admin.wigmore-hall.org.uk/images/Ox8iZ4AFaNDE1ux2_-qm55OAStE=/7667/width-600/.phpref31148sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_2S4ovYS",
-   "description": "Ian Bostridge tenor; Iestyn Davies countertenor; Peter Brathwaite baritone; James Baillieu piano; Olivia Jageurs harp; Richard Watkins horn Britten's Canticles",
-   "first_seen": "initial"
-  },
-  {
    "id": "89f7a9378930",
    "category": "lectures",
    "venue": "The Wallace Collection",
@@ -854,6 +770,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/maTIPI3g5qdekKj4rBq6DAFBI_o=/6628/width-600/.phpref26891sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_H1bxHRs",
    "description": "Dunedin Consort; John Butt director; Zoë Brookshaw soprano; Joanna Songi soprano; Sarah Anne Champion alto; Guy Cutting tenor; Chris Webb bass An Early German Christmas",
    "first_seen": "initial"
+  },
+  {
+   "id": "2849173343d2",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "Carols for Christmas Eve",
+   "url": "https://www.sjp.org.uk/whats-on/carols-for-christmas-eve/",
+   "start": "2026-12-24",
+   "end": null,
+   "time": "16:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2024/08/MG_0006-scaled.jpg",
+   "description": "Hear the Christmas story and sing carols, accompanied by the St James’s Music Scholars and trumpet fanfares. Families and children are especially welcome at this service.",
+   "first_seen": "2026-12-23T12:18:00+00:00"
   },
   {
    "id": "ea1cf4da4bd2",
@@ -1878,6 +1808,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "ab7bbc57ef59",
+   "category": "concerts",
+   "venue": "Sinfonia Smith Square",
+   "venue_id": "sjss",
+   "title": "Recomposed by Max Richter: Vivaldi Four Seasons",
+   "url": "https://www.sinfoniasmithsq.org.uk/event/max-richter-vivaldi-four-seasons/",
+   "start": "2027-01-16",
+   "end": null,
+   "time": null,
+   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/10/Richter.png",
+   "description": "",
+   "first_seen": "2026-12-23T12:18:00+00:00"
+  },
+  {
    "id": "36b76c2e0a7b",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -2184,6 +2128,20 @@
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/martin24_MB-1341cSony-Music.jpg",
    "description": "Book tickets for After Dark: Martin & Matilda Fröst in London – an intimate late-night chamber concert blending Mozart, Bach, jazz and contemporary music.",
    "first_seen": "initial"
+  },
+  {
+   "id": "f418ff7ebf11",
+   "category": "concerts",
+   "venue": "Sinfonia Smith Square",
+   "venue_id": "sjss",
+   "title": "Trio Rossetti",
+   "url": "https://www.sinfoniasmithsq.org.uk/event/trio-rossetti/",
+   "start": "2027-01-21",
+   "end": null,
+   "time": null,
+   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/11/TR1.jpg",
+   "description": "",
+   "first_seen": "2026-12-23T12:18:00+00:00"
   },
   {
    "id": "3e9338fca055",
@@ -2674,6 +2632,20 @@
    "image": "https://www.paul-mellon-centre.ac.uk/media/w450/listings/eb_image_1097_3cd1a24f2b.jpg",
    "description": "This reception will celebrate the exhibition of work by Fathi Hassan, including historic work alongside work made in response to the Sunderland Collection of maps…",
    "first_seen": "initial"
+  },
+  {
+   "id": "1f9719497173",
+   "category": "concerts",
+   "venue": "Wigmore Hall",
+   "venue_id": "wigmore",
+   "title": "Brad Mehldau piano",
+   "url": "https://www.wigmore-hall.org.uk/whats-on/202701281930",
+   "start": "2027-01-28",
+   "end": null,
+   "time": "19:30",
+   "image": "https://admin.wigmore-hall.org.uk/images/3IcvUQ8t35oJfqw3I9_MpVD8kQc=/6916/width-600/.phpref54906sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_Ynrzv16",
+   "description": "Brad Mehldau piano",
+   "first_seen": "2026-12-23T12:18:00+00:00"
   },
   {
    "id": "2d930b36df52",
@@ -4356,6 +4328,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "11105c3013b6",
+   "category": "concerts",
+   "venue": "Sinfonia Smith Square",
+   "venue_id": "sjss",
+   "title": "Cherubini Requiem",
+   "url": "https://www.sinfoniasmithsq.org.uk/event/cherubini-requiem/",
+   "start": "2027-04-05",
+   "end": null,
+   "time": null,
+   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/10/Cherubini-for-Smith-Square-web-image.jpg",
+   "description": "",
+   "first_seen": "2026-12-23T12:18:00+00:00"
+  },
+  {
    "id": "57b44cfbb4b6",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -4524,6 +4510,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "da635e559581",
+   "category": "exhibitions",
+   "venue": "Barbican Art Gallery",
+   "venue_id": "barbican-art",
+   "title": "Characters of Fashion",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/characters-of-fashion",
+   "start": "2027-04-15",
+   "end": "2027-08-29",
+   "time": null,
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/02.%20Characters%20of%20Fashion_0.jpg.avif?itok=-7CocueT",
+   "description": "Explore the poetic and prolific dialogue between fashion and literature, as new facets of the intimate lives of authors and their characters come to light.",
+   "first_seen": "2026-12-23T12:18:00+00:00"
+  },
+  {
    "id": "c17b33726ebb",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -4578,6 +4578,20 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "3a334b7e75e9",
+   "category": "concerts",
+   "venue": "Sinfonia Smith Square",
+   "venue_id": "sjss",
+   "title": "Lunchtime Concert",
+   "url": "https://www.sinfoniasmithsq.org.uk/event/lunchtime-concert/",
+   "start": "2027-04-17",
+   "end": null,
+   "time": null,
+   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2024/02/image80-scaled.jpg",
+   "description": "",
+   "first_seen": "2026-12-23T12:18:00+00:00"
   },
   {
    "id": "402bd523175a",
@@ -5348,6 +5362,20 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "5771fa96d195",
+   "category": "concerts",
+   "venue": "Sinfonia Smith Square",
+   "venue_id": "sjss",
+   "title": "Chamber Spotlight",
+   "url": "https://www.sinfoniasmithsq.org.uk/event/chamber-spotlight/",
+   "start": "2027-06-18",
+   "end": null,
+   "time": null,
+   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/11/dsfgd.jpg",
+   "description": "",
+   "first_seen": "2026-12-23T12:18:00+00:00"
   },
   {
    "id": "b76467cc9be8",
