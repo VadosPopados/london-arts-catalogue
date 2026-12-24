@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:18:00+00:00",
+ "updated": "2026-12-24T12:26:20+00:00",
  "venues": [
   {
    "venue": "barbican-art",
@@ -16,7 +16,7 @@
     "2025-02-10..2027-01-01  Concrete and Clay",
     "2026-10-28..2027-01-30  Relaxed View of Robert Ryman: The Real Thing"
    ],
-   "seconds": 9
+   "seconds": 8
   },
   {
    "venue": "barbican-music",
@@ -29,11 +29,11 @@
    "samples": [
     "2026-12-27..None  Visit the Conservatory",
     "2027-01-15..None 19:30 Beatrice Rana in Recital",
-    "2026-12-23..None 15:00 Christmas with Sir Karl Jenkins",
     "2026-12-27..None 15:00 The Planets",
-    "2026-12-28..None 19:30 The Best of John Williams"
+    "2026-12-28..None 19:30 The Best of John Williams",
+    "2026-12-29..None 19:30 Beethoven\u2019s Ninth"
    ],
-   "seconds": 12
+   "seconds": 11
   },
   {
    "venue": "bm-events",
@@ -65,21 +65,21 @@
    "links": 25,
    "pages_ok": 25,
    "no_date": 0,
-   "kept": 12,
+   "kept": 11,
    "error": null,
    "dropped": {
-    "past": 1,
+    "past": 2,
     "no keyword": 11,
     "excluded title": 1
    },
    "samples": [
-    "2026-12-23..None 14:30 Candlelit Carols",
     "2026-12-28..None 17:00 Swing Into Christmas",
     "2027-01-17..None 19:00 Academy of St Martin in the Fields & Joshua Bell",
     "2027-01-20..None 19:30 Royal Philharmonic Orchestra",
-    "2027-01-23..None 19:30 The Pink Singers"
+    "2027-01-23..None 19:30 The Pink Singers",
+    "2027-01-24..None 15:00 The Benny Goodman Orchestra\u2019s famous 1938 Carnegie Hall Concert"
    ],
-   "seconds": 41
+   "seconds": 33
   },
   {
    "venue": "courtauld",
@@ -152,7 +152,7 @@
     "2027-01-27..None 19:30 Hilary Hahn plays Mozart",
     "2027-02-06..None 19:30 Beethoven & Tchaikovsky"
    ],
-   "seconds": 72
+   "seconds": 73
   },
   {
    "venue": "lso",
@@ -171,7 +171,7 @@
     "2027-01-10..None 19:00 John Adams at 80 (10 Jan 27)",
     "2027-01-13..None 19:00 John Adams at 80 (13 Jan 27)"
    ],
-   "seconds": 87
+   "seconds": 83
   },
   {
    "venue": "national-gallery",
@@ -224,13 +224,13 @@
     "excluded title": 1
    },
    "samples": [
-    "2027-02-04..None 13:00 Foundling Museum: Fellow Lunchtime Recital",
+    "2027-01-04..None 10:00 Foundling Museum: Fellow Lunchtime Recital",
     "2027-02-07..None 15:00 Elgar Symphony No. 1 with Alexander Soddy",
     "2027-02-10..None  Orchestra Unwrapped 2026/27",
     "2027-02-11..None 19:30 Beethoven 1 & Reich's Desert Music",
-    "2027-02-23..None 12:00 St Pauls Bedford: Fellow Lunchtime Recital"
+    "2027-01-04..None 10:00 St Pauls Bedford: Fellow Lunchtime Recital"
    ],
-   "seconds": 172
+   "seconds": 155
   },
   {
    "venue": "royal-academy",
@@ -249,7 +249,7 @@
     "2026-11-20..2027-01-10  SEQUENCE",
     "2027-03-02..2027-03-31  I Prefer Sunrises: Celebrating David Hockney at the RA"
    ],
-   "seconds": 15
+   "seconds": 16
   },
   {
    "venue": "royal-albert-hall",
@@ -273,43 +273,42 @@
     "2027-04-29..2027-08-22 11:00 Matt Copson",
     "2027-05-26..2027-09-05 11:00 Adrian Piper, I'm This Space: Selected Works 1967 - 2027"
    ],
-   "seconds": 17
+   "seconds": 15
   },
   {
    "venue": "sjp",
    "links": 9,
    "pages_ok": 8,
-   "no_date": 2,
-   "kept": 3,
+   "no_date": 4,
+   "kept": 1,
    "error": null,
    "dropped": {},
    "samples": [
-    "NODATE https://www.sjp.org.uk/whats-on/weekday-morning-prayer/",
     "NODATE https://www.sjp.org.uk/whats-on/thursday-afternoon-eucharist/",
-    "2026-12-23..None 15:00 Carols for All",
-    "2026-12-23..None 19:00 St James\u2019s Christmas by Candlelight",
+    "NODATE https://www.sjp.org.uk/whats-on/weekday-morning-prayer/",
+    "NODATE https://www.sjp.org.uk/whats-on/eco-contemplative-liturgy/",
     "2026-12-24..None 16:00 Carols for Christmas Eve"
    ],
    "seconds": 9
   },
   {
    "venue": "sjss",
-   "links": 34,
-   "pages_ok": 34,
+   "links": 35,
+   "pages_ok": 35,
    "no_date": 0,
    "kept": 15,
    "error": null,
    "dropped": {
-    "past": 19
+    "past": 20
    },
    "samples": [
     "2026-12-30..None 19:30 London Parade Concert Series",
     "2027-01-15..None  Smith Square Hall Concert",
     "2027-01-16..None  Recomposed by Max Richter: Vivaldi Four Seasons",
-    "2027-01-21..None  Trio Rossetti",
-    "2027-01-28..None  Dvo\u0159\u00e1k's American Quartet"
+    "2027-01-17..None  Epiphanies",
+    "2027-01-21..None  Trio Rossetti"
    ],
-   "seconds": 43
+   "seconds": 35
   },
   {
    "venue": "smitf",
@@ -372,7 +371,7 @@
     "2026-07-14..2027-01-17  Ana Mendieta",
     "2026-10-13..2027-04-11  Tarek Atoui: Hold"
    ],
-   "seconds": 12
+   "seconds": 13
   },
   {
    "venue": "va",
@@ -396,22 +395,22 @@
    "links": 30,
    "pages_ok": 30,
    "no_date": 1,
-   "kept": 15,
+   "kept": 14,
    "error": null,
    "dropped": {
     "past": 5,
     "excluded title": 6,
-    "no keyword": 3
+    "no keyword": 4
    },
    "samples": [
     "NODATE https://www.wallacecollection.org/whats-on/events/highlights-of-the-collection-tours/",
     "2026-09-23..2027-04-25  Metamorphoses: Porcelain Sculpture by Rachel Kneebone",
     "2026-11-18..2027-03-21  Cosimo I de\u2019 Medici: Art and Dynasty",
-    "2026-12-23..None  A Wallace Collection Christmas: A Skating Scene",
     "2027-01-02..None  Collection in Focus: Sculpture",
-    "2026-11-18..2027-03-21  The Medici Makeover: Cosimo\u2019s new court at Palazzo Vecchio"
+    "2026-11-18..2027-03-21  The Medici Makeover: Cosimo\u2019s new court at Palazzo Vecchio",
+    "2027-01-16..None  BSL Life Drawing: Movement"
    ],
-   "seconds": 29
+   "seconds": 27
   },
   {
    "venue": "warburg",
@@ -433,26 +432,26 @@
     "2026-10-07..2027-01-17  Screen Portraits: Whitechapel Gallery Artists - Part 2",
     "2027-03-17..2027-09-05  Through Holes in the Clouds"
    ],
-   "seconds": 18
+   "seconds": 16
   },
   {
    "venue": "wigmore",
    "links": 60,
    "pages_ok": 60,
    "no_date": 0,
-   "kept": 59,
+   "kept": 58,
    "error": null,
    "dropped": {
-    "excluded title": 1
+    "excluded title": 2
    },
    "samples": [
-    "2026-12-23..None 19:30 Dunedin Consort; John Butt director; Zo\u00eb Brookshaw soprano; Joanna Son",
     "2026-12-27..None 11:30 Leon McCawley piano",
     "2026-12-27..None 19:30 Leonore Piano Trio",
     "2026-12-28..None 19:30 Ed Lyon tenor; Iain Farrington piano",
-    "2026-12-29..None 19:30 Jonathan Leibovitz clarinet; Eylam Keshet piano"
+    "2026-12-29..None 19:30 Jonathan Leibovitz clarinet; Eylam Keshet piano",
+    "2026-12-30..None 19:30 Pavel Kolesnikov piano"
    ],
-   "seconds": 52
+   "seconds": 48
   }
  ]
 }

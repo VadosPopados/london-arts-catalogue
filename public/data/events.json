@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:18:00+00:00",
+ "updated": "2026-12-24T12:26:20+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -674,104 +674,6 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
-   "id": "89f7a9378930",
-   "category": "lectures",
-   "venue": "The Wallace Collection",
-   "venue_id": "wallace",
-   "title": "A Wallace Collection Christmas: A Skating Scene",
-   "url": "https://www.wallacecollection.org/whats-on/events/a-wallace-collection-christmas-a-winter-scene/",
-   "start": "2026-12-23",
-   "end": null,
-   "time": null,
-   "image": "https://www.wallacecollection.org/media/images/image-c8dc5db5-1785-49bc-83d9-0ecc_UuPmbZp.2e16d0ba.fill-720x720.jpg",
-   "description": "This December, celebrate the festive season with a special series of 15-minute talks led by members of our Gallery Team.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "c6cce145ff6a",
-   "category": "concerts",
-   "venue": "Cadogan Hall",
-   "venue_id": "cadogan",
-   "title": "Candlelit Carols",
-   "url": "https://cadoganhall.com/whats-on/candlelit-carols-2026/",
-   "start": "2026-12-23",
-   "end": null,
-   "time": "14:30",
-   "image": null,
-   "description": "Experience cherished carols and seasonal classics by candlelight at Cadogan Hall, London on 23 and 24 December 2026.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "1d110a037c1f",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Carols for All",
-   "url": "https://www.sjp.org.uk/whats-on/carols-for-all-gold-frankincense-and-myrrh-3/",
-   "start": "2026-12-23",
-   "end": null,
-   "time": "15:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/MG_0076-scaled-e1790159989451.jpg",
-   "description": "Come and celebrate the season with a programme of favourite Christmas carols, inspired by the gifts brought to the Christ child by the wise men. Expect beautiful singing, familiar favourites and a little festive fun along the way. A joyful 50-minute Christmas experience for all ages.",
-   "first_seen": "2026-12-22T12:40:44+00:00"
-  },
-  {
-   "id": "9672ec90da65",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Christmas with Sir Karl Jenkins",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/christmas-with-sir-karl-jenkins",
-   "start": "2026-12-23",
-   "end": null,
-   "time": "15:00",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2025-09/Karl%201500x800%20copy.jpg.avif?itok=qu7QP5w5",
-   "description": "Sir Karl Jenkins returns this holiday season with a nostalgic programme, featuring songs from his beloved festive albums; Joy to the World and Stella Natalis.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "bbbf6aa8bb84",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "Bach's Christmas Oratorio",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/bachs-christmas-oratorio-2026/",
-   "start": "2026-12-23",
-   "end": null,
-   "time": "19:00",
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2024/11/Polyphony6X8.jpg",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "866258d06be9",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "St James’s Christmas by Candlelight",
-   "url": "https://www.sjp.org.uk/whats-on/st-jamess-christmas-by-candlelight-3/",
-   "start": "2026-12-23",
-   "end": null,
-   "time": "19:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/MG_0072-scaled-e1790162772512.jpg",
-   "description": "Come and celebrate the season with a programme of favourite Christmas carols, inspired by the gifts brought to the Christ child by the wise men. Expect beautiful singing, familiar favourites and a little festive fun along the way. A joyful 50-minute Christmas experience for all ages.",
-   "first_seen": "2026-12-22T12:40:44+00:00"
-  },
-  {
-   "id": "ad5a5e503ca9",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Dunedin Consort; John Butt director; Zoë Brookshaw soprano; Joanna Songi soprano; Sarah Anne Champion alto; Guy Cutting tenor; Chris Webb bass",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612231930",
-   "start": "2026-12-23",
-   "end": null,
-   "time": "19:30",
-   "image": "https://admin.wigmore-hall.org.uk/images/maTIPI3g5qdekKj4rBq6DAFBI_o=/6628/width-600/.phpref26891sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_H1bxHRs",
-   "description": "Dunedin Consort; John Butt director; Zoë Brookshaw soprano; Joanna Songi soprano; Sarah Anne Champion alto; Guy Cutting tenor; Chris Webb bass An Early German Christmas",
-   "first_seen": "initial"
-  },
-  {
    "id": "2849173343d2",
    "category": "concerts",
    "venue": "St James's Piccadilly",
@@ -1204,6 +1106,76 @@
    "image": "https://admin.wigmore-hall.org.uk/images/7P7xkTFdPoQxZDIlnsTli_AKDlE=/7108/width-600/.phpref54927sizewb2extjpgpage1alternative-1watermarkedknoattachtruevaccess_k_5sJJSmY",
    "description": "Explore Ensemble; Lotte Betts-Dean mezzo-soprano Feldman, Laure M Hiendl, Lisa Illean and Sivan Eldar",
    "first_seen": "initial"
+  },
+  {
+   "id": "e0b23e194628",
+   "category": "concerts",
+   "venue": "Philharmonia (Royal Festival Hall)",
+   "venue_id": "philharmonia",
+   "title": "Foundling Museum: Fellow Lunchtime Recital",
+   "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-14/",
+   "start": "2027-01-04",
+   "end": null,
+   "time": "10:00",
+   "image": null,
+   "description": "",
+   "first_seen": "2026-12-24T12:26:20+00:00"
+  },
+  {
+   "id": "59b194321d80",
+   "category": "concerts",
+   "venue": "Philharmonia (Royal Festival Hall)",
+   "venue_id": "philharmonia",
+   "title": "Foundling Museum: Fellow Lunchtime Recital",
+   "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-15/",
+   "start": "2027-01-04",
+   "end": null,
+   "time": "10:00",
+   "image": null,
+   "description": "",
+   "first_seen": "2026-12-24T12:26:20+00:00"
+  },
+  {
+   "id": "617a747e28c1",
+   "category": "concerts",
+   "venue": "Philharmonia (Royal Festival Hall)",
+   "venue_id": "philharmonia",
+   "title": "Foundling Museum: Fellow Lunchtime Recital",
+   "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-16/",
+   "start": "2027-01-04",
+   "end": null,
+   "time": "10:00",
+   "image": null,
+   "description": "",
+   "first_seen": "2026-12-24T12:26:20+00:00"
+  },
+  {
+   "id": "7472df1a342b",
+   "category": "concerts",
+   "venue": "Philharmonia (Royal Festival Hall)",
+   "venue_id": "philharmonia",
+   "title": "Leicester Cathedral: Fellow Lunchtime Recital",
+   "url": "https://philharmonia.co.uk/whats-on/leicester-cathedral-fellow-lunchtime-recital-6/",
+   "start": "2027-01-04",
+   "end": null,
+   "time": "10:00",
+   "image": null,
+   "description": "",
+   "first_seen": "2026-12-24T12:26:20+00:00"
+  },
+  {
+   "id": "b6965875e0f3",
+   "category": "concerts",
+   "venue": "Philharmonia (Royal Festival Hall)",
+   "venue_id": "philharmonia",
+   "title": "St Pauls Bedford: Fellow Lunchtime Recital",
+   "url": "https://philharmonia.co.uk/whats-on/st-pauls-bedford-fellow-lunchtime-recital/",
+   "start": "2027-01-04",
+   "end": null,
+   "time": "10:00",
+   "image": null,
+   "description": "",
+   "first_seen": "2026-12-24T12:26:20+00:00"
   },
   {
    "id": "89d527dfe8a9",
@@ -1822,6 +1794,20 @@
    "first_seen": "2026-12-23T12:18:00+00:00"
   },
   {
+   "id": "ab67aae10caa",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "Total Immersion: Introduction to Music for Wellbeing",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/total-immersion-music-for-wellbeing-talk",
+   "start": "2027-01-16",
+   "end": null,
+   "time": "13:00",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-04/1_SO_Night_Tracks_YELLOW%20%281%29.png.avif?itok=-E1OWQ-e",
+   "description": "The benefits of music for mental and physical health and an introduction to events in Total Immersion: Music for Wellbeing, with special guests to be announced.",
+   "first_seen": "2026-12-24T12:26:20+00:00"
+  },
+  {
    "id": "36b76c2e0a7b",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -1876,6 +1862,20 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "c8b17a0e160c",
+   "category": "concerts",
+   "venue": "Sinfonia Smith Square",
+   "venue_id": "sjss",
+   "title": "Epiphanies",
+   "url": "https://www.sinfoniasmithsq.org.uk/event/epiphanies/",
+   "start": "2027-01-17",
+   "end": null,
+   "time": null,
+   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/10/Epiphanies-Image.png",
+   "description": "",
+   "first_seen": "2026-12-24T12:26:20+00:00"
   },
   {
    "id": "c29f39535832",
@@ -2788,20 +2788,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "be5380a2eb9f",
-   "category": "concerts",
-   "venue": "Philharmonia (Royal Festival Hall)",
-   "venue_id": "philharmonia",
-   "title": "Foundling Museum: Fellow Lunchtime Recital",
-   "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-14/",
-   "start": "2027-02-04",
-   "end": null,
-   "time": "13:00",
-   "image": null,
-   "description": "",
-   "first_seen": "2026-12-22T12:40:44+00:00"
-  },
-  {
    "id": "1643c734ee9d",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -3148,7 +3134,7 @@
    "end": null,
    "time": "19:30",
    "image": "https://images.lso.co.uk/uploads/2026/12/file-2-scaled.png?resize=150%2C150&gravity",
-   "description": "The London Symphony Orchestra inspires hearts and minds through extraordinary music-making – with concerts at home in London at the Barbican Centre and LSO St Luke's, on tour around the world, and online.",
+   "description": "Spanning almost two centuries of musical thought, this new programme from 12 Ensemble reflects on the shifting boundaries between old and new.",
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
@@ -3346,20 +3332,6 @@
    "image": "https://images.lso.co.uk/uploads/2026/03/270221-Vengerov-masthead.jpg?resize=150%2C150&gravity",
    "description": "Conductor Sir Antonio Pappano and soloist Maxim Vengerov share the elegance of Beethoven's Violin Concert, before the unrelenting power of Shostakovich's Eighth Symphony.",
    "first_seen": "initial"
-  },
-  {
-   "id": "59fe0d2d5424",
-   "category": "concerts",
-   "venue": "Philharmonia (Royal Festival Hall)",
-   "venue_id": "philharmonia",
-   "title": "St Pauls Bedford: Fellow Lunchtime Recital",
-   "url": "https://philharmonia.co.uk/whats-on/st-pauls-bedford-fellow-lunchtime-recital/",
-   "start": "2027-02-23",
-   "end": null,
-   "time": "12:00",
-   "image": null,
-   "description": "",
-   "first_seen": "2026-12-22T12:40:44+00:00"
   },
   {
    "id": "f17ce2d5ada1",
@@ -3626,20 +3598,6 @@
    "image": "https://lpo.org.uk/wp-content/uploads/2024/01/Schools-concert-Autumn-2021-scaled.jpg",
    "description": "Come and watch the London Philharmonic Orchestra for our Key Stage 1 BrightSparks concerts!",
    "first_seen": "initial"
-  },
-  {
-   "id": "1b934826040c",
-   "category": "concerts",
-   "venue": "Philharmonia (Royal Festival Hall)",
-   "venue_id": "philharmonia",
-   "title": "Foundling Museum: Fellow Lunchtime Recital",
-   "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-15/",
-   "start": "2027-03-04",
-   "end": null,
-   "time": "13:00",
-   "image": null,
-   "description": "",
-   "first_seen": "2026-12-22T12:40:44+00:00"
   },
   {
    "id": "c55ad7e01bd1",
@@ -4216,20 +4174,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "386ef3479006",
-   "category": "concerts",
-   "venue": "Philharmonia (Royal Festival Hall)",
-   "venue_id": "philharmonia",
-   "title": "Foundling Museum: Fellow Lunchtime Recital",
-   "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-16/",
-   "start": "2027-04-01",
-   "end": null,
-   "time": "13:00",
-   "image": null,
-   "description": "",
-   "first_seen": "2026-12-22T12:40:44+00:00"
-  },
-  {
    "id": "f27caac1184f",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -4718,20 +4662,6 @@
    "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270424_Ed-Gardner_c-Jason-Bell.jpg",
    "description": "Book tickets for The Dream of Gerontius in London with Edward Gardner, the London Philharmonic Choir and Elgar’s powerful choral masterpiece.",
    "first_seen": "initial"
-  },
-  {
-   "id": "9f7b32c283a3",
-   "category": "concerts",
-   "venue": "Philharmonia (Royal Festival Hall)",
-   "venue_id": "philharmonia",
-   "title": "Leicester Cathedral: Fellow Lunchtime Recital",
-   "url": "https://philharmonia.co.uk/whats-on/leicester-cathedral-fellow-lunchtime-recital-6/",
-   "start": "2027-04-26",
-   "end": null,
-   "time": "12:30",
-   "image": null,
-   "description": "",
-   "first_seen": "2026-12-22T12:40:44+00:00"
   },
   {
    "id": "94291ae6c5f8",
