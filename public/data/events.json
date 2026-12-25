@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:26:20+00:00",
+ "updated": "2026-12-25T12:11:27+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -674,20 +674,6 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
-   "id": "2849173343d2",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Carols for Christmas Eve",
-   "url": "https://www.sjp.org.uk/whats-on/carols-for-christmas-eve/",
-   "start": "2026-12-24",
-   "end": null,
-   "time": "16:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2024/08/MG_0006-scaled.jpg",
-   "description": "Hear the Christmas story and sing carols, accompanied by the St James’s Music Scholars and trumpet fanfares. Families and children are especially welcome at this service.",
-   "first_seen": "2026-12-23T12:18:00+00:00"
-  },
-  {
    "id": "ea1cf4da4bd2",
    "category": "concerts",
    "venue": "Barbican",
@@ -730,6 +716,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "218a9a05ad46",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "The Nutcracker Suite at Christmas by Candlelight",
+   "url": "https://www.sjp.org.uk/whats-on/the-nutcracker-suite-at-christmas-by-candlelight/",
+   "start": "2026-12-27",
+   "end": null,
+   "time": "18:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/xmas-tree-scaled.jpg",
+   "description": "Sunday 27 December 6pm Nothing captures the magic of Christmas quite like Tchaikovsky’s Nutcracker Suite, performed by the exceptional Piccadilly Sinfonietta.",
+   "first_seen": "2026-12-25T12:11:27+00:00"
+  },
+  {
    "id": "428518ccdbf5",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -756,6 +756,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/uSr3S02dmhiliOl8LFSBvSc2Pfc=/6636/width-600/.phpref52947sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_8DhKbE6",
    "description": "Leonore Piano Trio Brahms, Huw Watkins and R Schumann",
    "first_seen": "initial"
+  },
+  {
+   "id": "9a051c93d2c8",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "Rhapsody in Blue at Christmas",
+   "url": "https://www.sjp.org.uk/whats-on/rhapsody-in-blue-at-christmas-3/",
+   "start": "2026-12-27",
+   "end": null,
+   "time": "20:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/10/piano_candles1_square.png",
+   "description": "Sunday 27 December 8pm Join sensational concert pianist Martin Cousin in a breathtaking rendition of Rhapsody in Blue and other classics.",
+   "first_seen": "2026-12-25T12:11:27+00:00"
   },
   {
    "id": "5e8f3b53e7cf",
@@ -1304,18 +1318,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "ff7bf3bc5e9b",
+   "id": "180eec058b87",
    "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
+   "venue": "LSO (Barbican)",
+   "venue_id": "lso",
    "title": "Free Friday Lunchtime Concert",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/free-friday-lunchtime-concert",
+   "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-8-jan-27/",
    "start": "2027-01-08",
    "end": null,
    "time": "12:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/240112%20LSO%20FLTC%20-%20low%20res.%20Credit_Tom%20Lovatt-136.jpg.avif?itok=VQ-ZGCdn",
-   "description": "Curious about instrumental music? Looking to make lunchtime musical? Try a bite-size, informal concert, performed by a small group of musicians.",
-   "first_seen": "initial"
+   "image": "https://images.lso.co.uk/uploads/2026/03/Free_Friday_R8A5503.jpg?resize=150%2C150&gravity",
+   "description": "Make lunchtime musical with a free, bite-size concert with a small group of orchestral musicians.",
+   "first_seen": "2026-12-25T12:11:27+00:00"
   },
   {
    "id": "f1972e34d207",
@@ -1360,20 +1374,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "c086fa413aeb",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "The National Youth Orchestra: Voyage",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/the-national-youth-orchestra-zimmer-tchaikovsky",
-   "start": "2027-01-08",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Voyage%201920x1080.jpg.avif?itok=m6QGJcyH",
-   "description": "The National Youth Orchestra take you on an adventure through time, space and the human spirit.",
-   "first_seen": "2026-12-20T10:49:25+00:00"
-  },
-  {
    "id": "6f853b4a7060",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -1399,20 +1399,6 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/YLbAT7Zp0YQWGCokYJKzosvVNxc=/6865/width-600/.phpref36187sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_Bggc92j",
    "description": "Tamara Stefanovich piano Copland, Hartmann, Suk, Szymanowski and Webern",
-   "first_seen": "initial"
-  },
-  {
-   "id": "300251b398d8",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "London Symphony Orchestra/Sir Simon Rattle",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrasir-simon-rattle-1",
-   "start": "2027-01-10",
-   "end": null,
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Untitled%20design%20%2852%29.jpg.avif?itok=bhm1seJ0",
-   "description": "Experience the breadth of composer John Adams’ music, from relentless, pulsating minimalism to a powerful exploration of faith and social justice.",
    "first_seen": "initial"
   },
   {
@@ -1486,20 +1472,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "82ed747e5b8c",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "London Schools Symphony Orchestra",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-schools-symphony-orchestra-symphonic-fusion",
-   "start": "2027-01-11",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/25%20-%20%28c%29%20-%20David%20Monteith-Hodge%20-%20Photographise%20please%20credit%20-%20LSSO%20Rehearsal%20130926%20-%20%28DMH_1527%29.jpg.avif?itok=0ij6vRpN",
-   "description": "Symphonic Fusion offers a programme of striking creativity, where the city’s rich musical heritage and contemporary spirit are brought to life by the young musicians who define its future.",
-   "first_seen": "2026-12-21T12:57:15+00:00"
-  },
-  {
    "id": "c2c8c15f5b3c",
    "category": "exhibitions",
    "venue": "Barbican Art Gallery",
@@ -1570,18 +1542,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "6ce843b34371",
+   "id": "5d3b3b290f38",
    "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "London Symphony Orchestra/John Adams",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrajohn-adams",
+   "venue": "LSO (Barbican)",
+   "venue_id": "lso",
+   "title": "John Adams at 80",
+   "url": "https://www.lso.co.uk/whats-on/john-adams-at-80-13-jan-27/",
    "start": "2027-01-13",
    "end": null,
    "time": "19:00",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/John%20Adams%20%E2%94%AC%C2%AE%20Riccardo%20Musacchio..jpg.avif?itok=GGZQk3Ux",
-   "description": "A feast of John Adams including the fizzing Short Ride and a coruscating piano concerto composed for tonight’s soloist, Víkingur Ólafsson.",
-   "first_seen": "2026-12-22T12:40:44+00:00"
+   "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-62.jpg?resize=150%2C150&gravity",
+   "description": "John Adams joins the LSO for an evening of his own music, including After the Fall with pianist Víkingur Ólafsson, plus Shaker Loops, Short Ride in a Fast Machine and The Chairman Dances.",
+   "first_seen": "2026-12-25T12:11:27+00:00"
   },
   {
    "id": "f2d7e8297dae",
@@ -3136,6 +3108,20 @@
    "image": "https://images.lso.co.uk/uploads/2026/12/file-2-scaled.png?resize=150%2C150&gravity",
    "description": "Spanning almost two centuries of musical thought, this new programme from 12 Ensemble reflects on the shifting boundaries between old and new.",
    "first_seen": "2026-12-21T12:57:15+00:00"
+  },
+  {
+   "id": "99a72fa56413",
+   "category": "concerts",
+   "venue": "Cadogan Hall",
+   "venue_id": "cadogan",
+   "title": "’S Wonderful: Timeless Love Songs",
+   "url": "https://cadoganhall.com/whats-on/swonderful-timeless-love-songs-broadway-and-hollywood-classics-with-the-royal-philharmonic-orchestra/",
+   "start": "2027-02-14",
+   "end": null,
+   "time": "16:30",
+   "image": null,
+   "description": "The Royal Philharmonic Orchestra performs Broadway and Hollywood love songs at Cadogan Hall on 14 February 2027.",
+   "first_seen": "2026-12-25T12:11:27+00:00"
   },
   {
    "id": "c15e01d89989",
