@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:40:02+00:00",
+ "updated": "2026-12-26T21:47:35+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -254,6 +254,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "48b1315704b5",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Courtauld Commission 2026: Ella Walker",
+   "url": "https://courtauld.ac.uk/whats-on/courtauld-commission-2026-ella-walker/",
+   "start": "2026-10-02",
+   "end": "2027-01-10",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2026/09/PC_01_09_2026_07_C-scaled.jpeg",
+   "description": "Artist Ella Walker (b.1993) has created two new site-specific commissions for The John Browne Entrance Hall and the Ticketing Hall of the Courtauld Gallery, both free to visit.",
+   "first_seen": "initial"
+  },
+  {
    "id": "7bd88f4b6b1d",
    "category": "exhibitions",
    "venue": "Design Museum",
@@ -265,6 +279,34 @@
    "time": null,
    "image": "http://designmuseum.org//image/9f022611-7f0e-46be-a6fe-18e919d760e8?width=1920?width=240&height=240",
    "description": "Enter the imaginative world of British artist and designer Es Devlin in the first retrospective in Europe celebrating her 30-year creative practice across sculpture, stage design, music, language and light.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "2d066287b545",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Green: Salman Toor and South Asian Literary Production In Detail",
+   "url": "https://courtauld.ac.uk/whats-on/green-salman-toor-and-south-asian-literary-production-in-detail/",
+   "start": "2026-10-02",
+   "end": "2027-01-10",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "In the first lecture in our 2026-27 Frank Davis Memorial Lecture Series we are delighted to welcome Evan Moffitt and Aziz Sohail.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "c86f6f201dcc",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Modern Painting from the Courtauld and Reuben Collections",
+   "url": "https://courtauld.ac.uk/whats-on/exh-modern-painting-from-the-courtauld-and-reuben-collections/",
+   "start": "2026-10-02",
+   "end": "2027-01-10",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2026/06/Magritte_LAmi-Intime-scaled.jpg",
+   "description": "Explore radical new approaches to painting in the first half of the 20th century in our new display in the Katja and Nicolai Tangen 20th Century Gallery.",
    "first_seen": "initial"
   },
   {
@@ -363,6 +405,20 @@
    "time": null,
    "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/09/Gaby-Sahhar-Abstraction-scaled.jpg",
    "description": "The second instalment of a special screening series celebrating Whitechapel Gallery's 125th anniversary through artist films.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "917a8805e25e",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Robert Ryman: A New Way of Seeing symposium",
+   "url": "https://courtauld.ac.uk/whats-on/robert-ryman-a-new-way-of-seeing-symposium/",
+   "start": "2026-10-08",
+   "end": "2027-02-28",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join us for this half-day symposium marking the major retrospective of American painter Robert Ryman’s work at the Barbican Art Gallery.",
    "first_seen": "initial"
   },
   {
@@ -475,6 +531,20 @@
    "time": null,
    "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Fan_Ho_Smoky_World_ID_067_Light_and_Magic.width-600.jpg",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "c7c3477c3c9d",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Vanessa Bell: A Rediscovery",
+   "url": "https://courtauld.ac.uk/whats-on/exh-vanessa-bell-a-rediscovery/",
+   "start": "2026-10-14",
+   "end": "2027-01-20",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Encounter a major new acquisition from the Omega Workshops to the Courtauld's leading Bloomsbury Group collection.",
    "first_seen": "initial"
   },
   {
@@ -1080,6 +1150,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "75003ac5f083",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Surya Bowyer, How to Make a Collection Disappear: The Science Museum's Patent Portraits, 1855 to now",
+   "url": "https://courtauld.ac.uk/whats-on/surya-bowyer-how-to-make-a-collection-disappear-the-science-museums-patent-portraits-1855-to-now/",
+   "start": "2027-01-03",
+   "end": null,
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join us for a lecture presented by Surya Bowyer, Curator of Art and Visual Culture, Science Museum",
+   "first_seen": "initial"
+  },
+  {
    "id": "a6d214ef7201",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -1248,6 +1332,34 @@
    "first_seen": "initial"
   },
   {
+   "id": "84a78c51bc63",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Holbein at the Court of Henry VIII",
+   "url": "https://courtauld.ac.uk/whats-on/holbein-at-the-court-of-henry-viii-3/",
+   "start": "2027-01-06",
+   "end": "2027-02-03",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "1748b2be3efe",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "The art of time: Paintings as time machines",
+   "url": "https://www.nationalgallery.org.uk/events/the-art-of-time-paintings-as-time-machines-january-2027-0",
+   "start": "2027-01-06",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Discover how paintings can capture time, tell stories and connect past and present in this thought-provoking online course on art and time. From Wednesday, 6 January 2027, 3.30 - 5.30 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
    "id": "9f6e6f434624",
    "category": "concerts",
    "venue": "Barbican",
@@ -1273,6 +1385,34 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/ZLivxytnDCTBqojSUID404LOM_s=/7140/width-600/.phpref55993sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_A9Zyhv7",
    "description": "Luciana Mancini mezzo-soprano; Francisco Brito tenor; Bach Consort Wien; Rubén Dubrovsky colascione, charango, musical director Vidala: Traditional Music from South America",
+   "first_seen": "initial"
+  },
+  {
+   "id": "5bc9262eb531",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Van Eyck and fashion",
+   "url": "https://www.nationalgallery.org.uk/events/talk-van-eyck-and-fashion-cloth-clothing-character-07-01-2027",
+   "start": "2027-01-07",
+   "end": null,
+   "time": "17:00",
+   "image": null,
+   "description": "Dress historian Jacqui Ansell explores the rich fabrics, fashions and status symbols depicted in Jan van Eyck's detailed portraits. Thursday, 7 January 2027, 4 - 5 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "8e23742fe0b3",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "The Story of Painting taster session: Tintoretto",
+   "url": "https://www.nationalgallery.org.uk/events/the-story-of-painting-taster-session-tintoretto-07-01-2027-0",
+   "start": "2027-01-07",
+   "end": null,
+   "time": "18:00",
+   "image": null,
+   "description": "Join this free online taster lecture for The Story of Painting and discover Tintoretto's dramatic art and legacy in Renaissance Venice. Thursday, 7 January 2027, 5 - 6 pm. Available online only.",
    "first_seen": "initial"
   },
   {
@@ -1388,6 +1528,20 @@
    "first_seen": "2026-12-26T11:40:02+00:00"
   },
   {
+   "id": "6f780bce9cc2",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Members' early morning view",
+   "url": "https://www.nationalgallery.org.uk/events/special-event-members-early-morning-view-renoir-and-love-january-2027",
+   "start": "2027-01-09",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Members can enjoy an early morning viewing of 'Renoir and Love’, with exclusive access to Supporters’ House. From Saturday, 9 January 2027. Tickets from £10.",
+   "first_seen": "initial"
+  },
+  {
    "id": "6f853b4a7060",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -1500,6 +1654,34 @@
    "first_seen": "initial"
   },
   {
+   "id": "50ef339b8276",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Art and ambition: Power and patronage in early modern Europe",
+   "url": "https://www.nationalgallery.org.uk/events/art-and-ambition-power-and-patronage-in-early-modern-europe-winter-2027",
+   "start": "2027-01-12",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Discover how rulers, patrons and artists used painting to project power and prestige across Renaissance Europe in this five-week online course. From Tuesday, 12 January 2027, 5.30 - 7.30 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "335847316326",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Behind Closed Doors: Art and the Self from 1850 to the Present Day",
+   "url": "https://courtauld.ac.uk/whats-on/behind-closed-doors-art-and-the-self-from-1850-to-the-present-day/",
+   "start": "2027-01-12",
+   "end": "2027-03-16",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "",
+   "first_seen": "initial"
+  },
+  {
    "id": "c2c8c15f5b3c",
    "category": "exhibitions",
    "venue": "Barbican Art Gallery",
@@ -1556,6 +1738,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "48730f3bae86",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "The 14 Holy Helpers",
+   "url": "https://www.nationalgallery.org.uk/events/the-14-holy-helpers-discover-the-stories-behind-these-revered-figures-through-the-collection-13-01-2027",
+   "start": "2027-01-13",
+   "end": null,
+   "time": "14:30",
+   "image": null,
+   "description": "A special tour exploring the 14 Holy Helpers, a group of saints venerated in Christian tradition for their intercession and protection. Wednesday, 13 January 2027. Tickets from £20.",
+   "first_seen": "initial"
+  },
+  {
    "id": "e95431d113f0",
    "category": "lectures",
    "venue": "Royal Academy of Arts",
@@ -1567,6 +1763,20 @@
    "time": "17:00",
    "image": "https://cdn.royalacademy.org.uk/images/00tadbjvgegolhlu.jpg?width=800&ratio=4:3&format=auto",
    "description": "Enjoy an exclusive afternoon of life drawing for members and Friends of the RA.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "b298e7b41e44",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Singulariter afficitur … ad gloriosissimum lignum crucis: Jean duc de Berry and the Cross",
+   "url": "https://courtauld.ac.uk/whats-on/singulariter-afficitur-ad-gloriosissimum-lignum-crucis-jean-duc-de-berry-and-the-cross/",
+   "start": "2027-01-13",
+   "end": null,
+   "time": "17:30",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join Dr Susannah Kingwill as she discusses Jean duc de Berry and the Cross.",
    "first_seen": "initial"
   },
   {
@@ -1609,6 +1819,20 @@
    "time": "13:00",
    "image": "https://admin.wigmore-hall.org.uk/images/6LigtB_dxleMeaf8LomVv7KM60Q=/6879/width-600/.phpref54905sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_1BXyxq0",
    "description": "Armonico Consort; Christopher Monks director F Scarlatti and Vivaldi",
+   "first_seen": "initial"
+  },
+  {
+   "id": "980eca34d50a",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Framed",
+   "url": "https://www.nationalgallery.org.uk/events/framed-the-art-of-looking-from-the-national-gallery-to-hitchcock-14-01-2027",
+   "start": "2027-01-14",
+   "end": null,
+   "time": "18:45",
+   "image": null,
+   "description": "Explore voyeurism, suspense and visual storytelling as creator Sumi connects National Gallery paintings with iconic films. Thursday, 14 January 2027, 6 - 6.45 pm. Available online only.",
    "first_seen": "initial"
   },
   {
@@ -1738,6 +1962,20 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
+   "id": "731401e3c3cb",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Beyond the Brush: The Arnolfini Portrait",
+   "url": "https://www.nationalgallery.org.uk/events/film-beyond-the-brush-the-arnolfini-portrait-film-screening-15-01-2027",
+   "start": "2027-01-15",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "An exclusive advance screening of Beyond the Brush: The Arnolfini Portrait, the first episode of Series 2, followed by a Q&A. Friday, 15 January 2027, 6.30 - 7.30 pm, doors open at 6 pm. Tickets from £10.",
+   "first_seen": "initial"
+  },
+  {
    "id": "3f3cb3188b16",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -1749,6 +1987,20 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/ac-QDVitkmGxwwNyBxahTdQcOz4=/7111/width-600/.phpref53075sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_2NQqXm7",
    "description": "James Newby baritone; Apartment House Agnostic",
+   "first_seen": "initial"
+  },
+  {
+   "id": "c603caf5859e",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Supporters' House winter menu by Giorgio Locatelli:",
+   "url": "https://www.nationalgallery.org.uk/events/supporters-house-winter-menu-by-giorgio-locatelli-tasting-and-pairing-experience-15-01-2027",
+   "start": "2027-01-15",
+   "end": null,
+   "time": "20:00",
+   "image": null,
+   "description": "Discover the flavours of the season at this exclusive five-course winter tasting menu for House Members. Expertly paired wines, cocktails and non-alcoholic drinks accompany each course, while host Martin Dibben shares the inspiration behind the menu in an intimate private dining experience for just 14 guests. Friday, 15 January 2027, 6.30 - 8 pm. Tickets from £150.",
    "first_seen": "initial"
   },
   {
@@ -1792,6 +2044,20 @@
    "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/10/Richter.png",
    "description": "",
    "first_seen": "2026-12-23T12:18:00+00:00"
+  },
+  {
+   "id": "eabe71cc8db2",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Morning pages:",
+   "url": "https://www.nationalgallery.org.uk/events/morning-pages-the-invention-of-the-dog-with-tamsin-pickeral-16-01-2027",
+   "start": "2027-01-16",
+   "end": null,
+   "time": "11:30",
+   "image": null,
+   "description": "Join art historian and animal specialist Tamsin Pickeral for a morning pages event exploring the relationship between humans and dogs through paintings in the National Gallery's collection. Featuring readings from her new book The Invention of the Dog, this talk reveals the stories behind some of the world's most recognisable breeds and their appearances in art across the centuries. Followed by…",
+   "first_seen": "initial"
   },
   {
    "id": "ab67aae10caa",
@@ -1920,6 +2186,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "66f7818848d8",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Queer Art:",
+   "url": "https://www.nationalgallery.org.uk/events/queer-art-gemma-rolls-bentley-and-mollie-barnes-in-conversation-18-01-2027",
+   "start": "2027-01-18",
+   "end": null,
+   "time": "11:30",
+   "image": null,
+   "description": "Celebrate the publication of Queer Art (Art Essentials) with writer and curator Gemma Rolls-Bentley and cultural producer Mollie E. Barnes. In this lively conversation, they discuss the artists, stories and ideas behind the book, the importance of queer representation in cultural spaces, and the lasting influence of LGBTQ+ artists on art and contemporary culture. Audience Q&A follows. Monday, 18…",
+   "first_seen": "initial"
+  },
+  {
    "id": "a7fefca4dc6a",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -1931,6 +2211,20 @@
    "time": "13:00",
    "image": "https://admin.wigmore-hall.org.uk/images/cInmAbBfP4eaCGxVXrJmgnDEXTs=/6882/width-600/.phpref30317sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_r60iE7O",
    "description": "Matilda Lloyd trumpet; Barbican Quartet Bach, Eric Ewazen, Fauré and more",
+   "first_seen": "initial"
+  },
+  {
+   "id": "6b79dc6f2ec9",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "The art of power, the power of art",
+   "url": "https://www.nationalgallery.org.uk/events/the-art-of-power-the-power-of-art-the-house-of-medici-18-01-2027",
+   "start": "2027-01-18",
+   "end": null,
+   "time": "14:30",
+   "image": null,
+   "description": "Step into the fascinating world of the Medici, the extraordinary Florentine family whose wealth, ambition and patronage helped shape the Italian Renaissance. Monday, 18 January 2027. Tickets from £20.",
    "first_seen": "initial"
   },
   {
@@ -1976,6 +2270,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "1a6507908a1b",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Migrant Forms: Contemporary Art, Colonial Pasts",
+   "url": "https://courtauld.ac.uk/whats-on/migrant-forms-contemporary-art-colonial-pasts/",
+   "start": "2027-01-19",
+   "end": null,
+   "time": "18:00",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "In the third lecture in our 2026-27 Frank Davis Memorial Lecture Series we are delighted to welcome Professor Saloni Mathur.",
+   "first_seen": "initial"
+  },
+  {
    "id": "2aea585b8466",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -2018,6 +2326,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "0243de81a300",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Online Take One Picture CPD sessions",
+   "url": "https://www.nationalgallery.org.uk/events/take-one-picture-cpd-sessions",
+   "start": "2027-01-20",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Book a free ticket to our Take One Picture CPD sessions for primary school teachers.",
+   "first_seen": "initial"
+  },
+  {
    "id": "8c53389658b8",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -2029,6 +2351,20 @@
    "time": "13:00",
    "image": "https://admin.wigmore-hall.org.uk/images/aHOh-N-U-WDnXdHcLdxvbFkkqfc=/6896/width-600/.phpref54953sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_iAu3rpf",
    "description": "Houses by the Lakes – A Holocaust Memorial Day Concert Marking the 85th anniversary of the Wannsee Conference",
+   "first_seen": "initial"
+  },
+  {
+   "id": "53b687c424f4",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Online Take One Picture CPD",
+   "url": "https://www.nationalgallery.org.uk/events/online-take-one-picture-cpd-early-afternoon-sessions",
+   "start": "2027-01-20",
+   "end": null,
+   "time": "15:00",
+   "image": null,
+   "description": "Online CPD session for primary school teachers. From Monday, 19 October 2026, 1 - 3 pm. Available online only.",
    "first_seen": "initial"
   },
   {
@@ -2057,6 +2393,20 @@
    "time": "18:00",
    "image": "https://images.lso.co.uk/uploads/2026/03/230602-LSO-Discovery-FLTC.-Low-res.-Credit-Tom-Lovatt-1.jpg-50-scaled.jpg?resize=150%2C150&gravity",
    "description": "Milton Mermikides, Professor of Music at Gresham College, gives a free, one-hour lecture on music. Here he explores the interaction between technology and creativity, asking where our musical selves end and that of our machine collaborators begin.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "0d61fd39dc31",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "January Members Mixer:",
+   "url": "https://www.nationalgallery.org.uk/events/talk-january-members-mixer-the-year-ahead-20-01-2027",
+   "start": "2027-01-20",
+   "end": null,
+   "time": "18:00",
+   "image": null,
+   "description": "Start the new year with fellow Members at our January Members Mixer. Enjoy a welcome drink in the surroundings of Supporters' House whilst hearing about what's in store for Members across 2027. Hear highlights from our upcoming events programme and enjoy this evening of conversation and community, all whilst connecting with fellow art lovers. Drop in between 4.30pm and 6pm, with a short welcome…",
    "first_seen": "initial"
   },
   {
@@ -2186,6 +2536,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "9746501baf23",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Cacao Trade, Coconuts, and the Art of Drinking Chocolate",
+   "url": "https://courtauld.ac.uk/whats-on/cacao-trade-coconuts-and-the-art-of-drinking-chocolate/",
+   "start": "2027-01-21",
+   "end": null,
+   "time": "17:30",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "On the occasion of the launch of The Art of Drinking Chocolate: Coconut Cups and Other Marvels from the New World, Dr Juan de Lara (University of Oxford) invites us into the strange, intoxicating world of early and ancient chocolate.",
+   "first_seen": "initial"
+  },
+  {
    "id": "01f23fb7230d",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -2239,6 +2603,34 @@
    "time": null,
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/RW%20Woek%20In%20progress%20%282%29.jpg.avif?itok=ytCG7Y8o",
    "description": "Combining sculptural forms and intricate details with conceptual storytelling collections, designer Robert Wun joins us as the first speaker in our new live conversations series.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "9c186d256944",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Impressionism now:",
+   "url": "https://www.nationalgallery.org.uk/events/impressionism-now-new-directions-in-the-field-22-01-2027",
+   "start": "2027-01-22",
+   "end": null,
+   "time": "10:00",
+   "image": null,
+   "description": "Organised alongside the exhibition Renoir and Love (3 October 2026 – 31 January 2027), this international conference builds on recent research on Impressionism. Bringing together museum professionals, academics, conservators and independent scholars, Impressionism now: New directions in the field aims to highlight new lines of enquiry and ask where the most vital directions in the study of…",
+   "first_seen": "initial"
+  },
+  {
+   "id": "94be6ba135c0",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Impressionism now:",
+   "url": "https://www.nationalgallery.org.uk/events/impressionism-now-new-directions-in-the-field-online-access-22-01-2027",
+   "start": "2027-01-22",
+   "end": null,
+   "time": "10:00",
+   "image": null,
+   "description": "Organised alongside the exhibition Renoir and Love (3 October 2026 – 31 January 2027), this international conference builds on recent research on Impressionism. Bringing together museum professionals, academics, conservators and independent scholars, Impressionism now: New directions in the field aims to highlight new lines of enquiry and ask where the most vital directions in the study of…",
    "first_seen": "initial"
   },
   {
@@ -2309,6 +2701,20 @@
    "time": "11:00",
    "image": "https://admin.wigmore-hall.org.uk/images/BLtePKZjWicSV_pyHN_sCh740CU=/6901/width-600/.phpref54916sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_5vy6cQd",
    "description": "Masterclass with Johannes Meissl and Susato Trio ECMA Showcase 2027",
+   "first_seen": "initial"
+  },
+  {
+   "id": "4cee597e34d4",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Saturday sessions: Reflections on Renoir and Love",
+   "url": "https://www.nationalgallery.org.uk/events/saturday-sessions-reflections-on-renoir-and-love-january-2027",
+   "start": "2027-01-23",
+   "end": null,
+   "time": "11:30",
+   "image": null,
+   "description": "As Renoir and Love comes to a close, join guide Maurizio Patti for a special retrospective on one of the National Gallery’s most successful and talked-about exhibitions in recent years. Over tea and coffee, explore the life and legacy of Pierre-Auguste Renoir, his relationships with fellow Impressionists, and the journey that brought this landmark exhibition to the Gallery. This relaxed Saturday…",
    "first_seen": "initial"
   },
   {
@@ -2466,6 +2872,34 @@
    "first_seen": "initial"
   },
   {
+   "id": "444ace3e2fb7",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Moretto da Brescia and the World",
+   "url": "https://courtauld.ac.uk/whats-on/moretto-da-brescia-and-the-world/",
+   "start": "2027-01-25",
+   "end": null,
+   "time": "17:30",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join Dr. James Pilgrim as he unpacks the surprising cartography hidden inside Moretto da Brescia’s famous work.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "b7e3fbaaa16d",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Holbein and van Eyck: The paradox of naturalism",
+   "url": "https://www.nationalgallery.org.uk/events/holbein-and-van-eyck-the-paradox-of-naturalism-25-01-2027",
+   "start": "2027-01-25",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Holbein’s wit: Pictorial ingenuity in Renaissance art. Monday, 25 January 2027, 5 - 7 pm, doors open at 4.45 pm. Free.",
+   "first_seen": "initial"
+  },
+  {
    "id": "230f5067c851",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -2508,6 +2942,34 @@
    "first_seen": "2026-12-20T10:49:25+00:00"
   },
   {
+   "id": "befe8fd1be83",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "The art of the coffee house",
+   "url": "https://www.nationalgallery.org.uk/events/the-art-of-the-coffee-house-origin-coffee-and-nick-trend-in-conversation-26-01-2027",
+   "start": "2027-01-26",
+   "end": null,
+   "time": "17:00",
+   "image": null,
+   "description": "Art historian Nick Trend and Origin Coffee explore the rich history of café culture, coffee and conversation, with live brewing demonstrations. Tuesday, 26 January 2027, 4 - 5 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "14143ac2614d",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "The Life-Scale Revolution in European Painting",
+   "url": "https://courtauld.ac.uk/whats-on/the-life-scale-revolution-in-european-painting/",
+   "start": "2027-01-26",
+   "end": null,
+   "time": "17:30",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join Alexander Nagel as he discusses how European painting transformed around 1500 by bringing art into the viewer's own physical world through the \"life-scale revolution.\"",
+   "first_seen": "initial"
+  },
+  {
    "id": "7d2e50b35cd1",
    "category": "concerts",
    "venue": "Cadogan Hall",
@@ -2548,6 +3010,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/26yn4qoBVDkwS8JgiuTqFm4uc3o=/6912/width-600/.phpref51427sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_ty9rS8K",
    "description": "Mark Steinberg violin; Jonathan Biss piano Mozart Violin Sonatas",
    "first_seen": "2026-12-21T12:57:15+00:00"
+  },
+  {
+   "id": "6712cb63b2ab",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "The Suger Chalice: Time and Transformation",
+   "url": "https://courtauld.ac.uk/whats-on/the-suger-chalice-time-and-transformation/",
+   "start": "2027-01-27",
+   "end": null,
+   "time": "18:00",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Discover the 2,000-year journey of the Chalice of Abbot Suger, from ancient Egypt to Jazz Age New York, as new technical and archival research uncovers how this medieval masterpiece was made and reimagined over time.",
+   "first_seen": "initial"
   },
   {
    "id": "a1e6e7f2e504",
@@ -2618,6 +3094,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/KG3hRlX50WWRvdVq5wJIoqru_PE=/6910/width-600/.phpref27877sizewb2extjpgpage1alternative-1watermarkedknoattachtruevaccess_k_SFKvYxf",
    "description": "Roger Vignoles Masterclass",
    "first_seen": "2026-12-22T12:40:44+00:00"
+  },
+  {
+   "id": "b291111528ec",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Reflecting on Renoir and Love",
+   "url": "https://www.nationalgallery.org.uk/events/reflecting-on-renoir-and-love-28-01-2027",
+   "start": "2027-01-28",
+   "end": null,
+   "time": "17:00",
+   "image": null,
+   "description": "Join art historian and artist Aliki Braine for a reflective online discussion on 'Renoir and Love', exploring Renoir's innovative paintings and their legacy. Thursday, 28 January 2027, 4 - 5 pm. Available online only.",
+   "first_seen": "initial"
   },
   {
    "id": "016e45416599",
@@ -2704,6 +3194,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "1d0d7b6741bc",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Constructing a view",
+   "url": "https://www.nationalgallery.org.uk/events/constructing-a-view-contemporary-techniques-for-landscape-composition-30-01-2027",
+   "start": "2027-01-30",
+   "end": null,
+   "time": "11:00",
+   "image": null,
+   "description": "Explore the history of Western landscape painting through playful approaches to drawing and image making. Saturday, 30 January 2027, 11 am - 5 pm. Enrol from £135.",
+   "first_seen": "initial"
+  },
+  {
    "id": "57aa8059a3de",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -2746,6 +3250,34 @@
    "first_seen": "initial"
   },
   {
+   "id": "d0bcff021b77",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Back to basics: A practical guide to oil painting",
+   "url": "https://www.nationalgallery.org.uk/events/back-to-basics-a-practical-guide-to-oil-painting-01-02-2027",
+   "start": "2027-02-01",
+   "end": null,
+   "time": "11:00",
+   "image": null,
+   "description": "Learn the fundamentals of oil painting in this hands-on onsite studio workshop at the National Gallery. Monday, 1 February 2027, 11 am - 5 pm.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "f88f64b08464",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Close Writing: Kathy Acker, Cookie Mueller and Love-in-Pieces, Alice Butler",
+   "url": "https://courtauld.ac.uk/whats-on/close-writing-kathy-acker-cookie-mueller-and-love-in-pieces-alice-butler/",
+   "start": "2027-02-01",
+   "end": null,
+   "time": "17:30",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "This event marks the publication of Alice Butler’s book Close Writing, which reflects on the diaries, letters, publications, performances, lives, and afterlives of her most beloved queer feminist writers: Kathy Acker and Cookie Mueller.",
+   "first_seen": "initial"
+  },
+  {
    "id": "093c76f7fde2",
    "category": "concerts",
    "venue": "Cadogan Hall",
@@ -2774,6 +3306,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "17be201e0df9",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Jan van Eyck: A new vision of painting",
+   "url": "https://www.nationalgallery.org.uk/events/jan-van-eyck-a-new-vision-of-painting-february-2027-0",
+   "start": "2027-02-03",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Explore Jan van Eyck's groundbreaking portraits, the Ghent Altarpiece and his lasting influence in this three-week online art history course. From Wednesday, 3 February 2027, 3.30 - 5.30 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
    "id": "5c0d7009d2a7",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -2785,6 +3331,62 @@
    "time": "12:30",
    "image": "https://images.lso.co.uk/uploads/2026/03/270204-Mahan-Esfahani-event-masthead-photographer-credit-Alex-Kozobolis-1.jpg?resize=150%2C150&gravity",
    "description": "Harpsichordist Mahan Esfahani and violinist Tamsin Waley-Cohen perform together in the second of Mahan Esfahani's series of BBC Radio 3 concerts.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "f8d2215f2ad3",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Reflecting on Yinka Shonibare and Thomas Gainsborough: A Conversation",
+   "url": "https://www.nationalgallery.org.uk/events/reflecting-on-yinka-shonibare-and-thomas-gainsborough-a-conversation-04-02-2027",
+   "start": "2027-02-04",
+   "end": null,
+   "time": "17:00",
+   "image": null,
+   "description": "Art historian Melissa Baksh leads this interactive online session to pause and reflect on this exhibition. Thursday, 4 February 2027, 4 - 5 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "0bac81679313",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "New Discoveries: Drawing in the Age of Bruegel",
+   "url": "https://courtauld.ac.uk/whats-on/exh-new-discoveries-drawing-in-the-age-of-bruegel/",
+   "start": "2027-02-05",
+   "end": "2027-05-16",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2026/08/D.1978.PG_.11.jpg",
+   "description": "This display brings together an exceptional selection of drawings by Flemish artists of the 16th and early 17th centuries from the Courtauld's collection, that shaped one of Europe's most influential artistic periods.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "52c415bedb88",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Paula Rego: Dog Woman",
+   "url": "https://courtauld.ac.uk/whats-on/exh-paula-rego-dog-woman/",
+   "start": "2027-02-05",
+   "end": "2027-05-23",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2026/08/Rego_DogWoman-scaled.jpg",
+   "description": "A major exhibition of one of the most radical and influential artists of our time, Paula Rego.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "0f0064a77d10",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Paula Rego: Pendle Witches",
+   "url": "https://courtauld.ac.uk/whats-on/exh-paula-rego-pendle-witches/",
+   "start": "2027-02-05",
+   "end": "2027-05-23",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2026/08/PendleWitches_Flood_EXH.2027.PR_.028_Paula-Rego-Flood-1996-etching-and-aquatint-edition-of-30-26-1-4-x-20-3-4-in.-66.7-x-52.6-cm-scaled.jpg",
+   "description": "Experience the illuminating narratives of Paula Rego's Pendle Witch series.",
    "first_seen": "initial"
   },
   {
@@ -2869,6 +3471,34 @@
    "time": "19:00",
    "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-71.jpg?resize=150%2C150&gravity",
    "description": "A night of brilliance and choral splendour, with Mendelssohn's glowing 'Lobgesang', and Adámek's virtuosic Second Violin Concerto, joined by soloist Christian Tetzlaff.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "1d3c1cc39927",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Curator's introduction",
+   "url": "https://www.nationalgallery.org.uk/events/curators-introduction-van-eyck-the-portraits-08-02-2027",
+   "start": "2027-02-08",
+   "end": null,
+   "time": "14:00",
+   "image": null,
+   "description": "Curator Emma Capron explores our current exhibition, offering expert insights and an up-close view of these remarkable paintings. Monday, 8 February 2027, 1 - 2 pm. Free.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "33321baf93d2",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Enter the Imaginarium",
+   "url": "https://www.nationalgallery.org.uk/events/enter-the-imaginarium-08-02-2027",
+   "start": "2027-02-08",
+   "end": null,
+   "time": "17:00",
+   "image": null,
+   "description": "Step into the Imaginarium, a virtual world where beloved paintings come to life. Monday, 8 February 2027, 4 - 5 pm. Available online only.",
    "first_seen": "initial"
   },
   {
@@ -3068,6 +3698,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "98af78f39200",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "A lute and a soprano, inspired by Van Eyck: The Portraits",
+   "url": "https://www.nationalgallery.org.uk/events/a-lute-and-a-soprano-inspired-by-van-eyck-the-portraits-music-in-the-salon-12-02-2027",
+   "start": "2027-02-12",
+   "end": null,
+   "time": "20:00",
+   "image": null,
+   "description": "Step into the world of Jan van Eyck through a programme of music by Guillaume Dufay and his contemporaries. Performed by soprano Isabelle Haile and lute play Andrew Maginley, this intimate Salon concert explores the artistic culture of the Burgundian court, where music and portraiture flourished side by side. Inspired by van Eyck's remarkable portraits, the evening offers a glimpse into the…",
+   "first_seen": "initial"
+  },
+  {
    "id": "f5f8e9d8b75c",
    "category": "lectures",
    "venue": "The Wallace Collection",
@@ -3152,6 +3796,34 @@
    "first_seen": "2026-12-25T12:11:27+00:00"
   },
   {
+   "id": "f295f1eadb48",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "February half-term art studio",
+   "url": "https://www.nationalgallery.org.uk/events/february-half-term-art-studio-step-into-the-painting-and-become-part-of-our-art-february-2027",
+   "start": "2027-02-16",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Family Art Studio workshop for February Half term. Free, drop-in",
+   "first_seen": "initial"
+  },
+  {
+   "id": "335092ba8b00",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "February half-term",
+   "url": "https://www.nationalgallery.org.uk/events/february-half-term-stories-in-the-gallery-february-2027",
+   "start": "2027-02-16",
+   "end": null,
+   "time": "11:30",
+   "image": null,
+   "description": "Stories in the Gallery. Tuesday, 16 and Thursday 18 February 2027. Free.",
+   "first_seen": "initial"
+  },
+  {
    "id": "c15e01d89989",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -3163,6 +3835,20 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "9ec743eeb28e",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "February Members Mixer: creating connections at the Gallery",
+   "url": "https://www.nationalgallery.org.uk/events/february-members-mixer-creating-connections-at-the-gallery-17-02-2027",
+   "start": "2027-02-17",
+   "end": null,
+   "time": "18:00",
+   "image": null,
+   "description": "What keeps you coming back to the Gallery? Which paintings have stayed with you long after your visit? Join us for February’s Members Mixer, an afternoon of conversation and connection in Supporters’ House. Through a series of prompts, reflect on your relationship with the Gallery, share creative inspiration, and meet fellow members. The session begins with a short introduction from our Member…",
    "first_seen": "initial"
   },
   {
@@ -3264,6 +3950,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "edd1d0725577",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "The Toilet of Venus ('The Rokeby Venus')",
+   "url": "https://www.nationalgallery.org.uk/events/the-toilet-of-venus-the-rokeby-venus-a-talk-on-visions-of-love-and-beauty-19-02-2027",
+   "start": "2027-02-19",
+   "end": null,
+   "time": "15:00",
+   "image": null,
+   "description": "Join art historian Matthew Wilson for a closer look at Velázquez's The Toilet of Venus ('The Rokeby Venus'), the only surviving female nude by the Spanish artist. Discover the painting's innovations and inspirations as Matthew explores themes of beauty, desire, illusion and censorship in one of the National Gallery's most celebrated works. Friday, 19 February 2027, 2 - 3 pm. Tickets from £20.",
+   "first_seen": "initial"
+  },
+  {
    "id": "8153224d67ee",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -3306,6 +4006,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "748c59b3a689",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Morning Pages: Catherine McCormack on Women in the Picture",
+   "url": "https://www.nationalgallery.org.uk/events/morning-pages-catherine-mccormack-on-women-in-the-picture-women-art-and-the-power-of-looking-20-02-2027",
+   "start": "2027-02-20",
+   "end": null,
+   "time": "11:30",
+   "image": null,
+   "description": "Spend a Saturday morning with Catherine McCormack as she reads from Women in the Picture and explores the power of the female gaze in art. Followed by a live Q&A and signing in the Supporters' House Salon. Saturday, 20 February 2027, 10.30 - 11.30 am. Tickets from £20",
+   "first_seen": "initial"
+  },
+  {
    "id": "62384752a112",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -3345,6 +4059,34 @@
    "time": "19:00",
    "image": "https://images.lso.co.uk/uploads/2026/03/270221-Vengerov-masthead.jpg?resize=150%2C150&gravity",
    "description": "Conductor Sir Antonio Pappano and soloist Maxim Vengerov share the elegance of Beethoven's Violin Concert, before the unrelenting power of Shostakovich's Eighth Symphony.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "fb31742616cd",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "In Focus: El Greco",
+   "url": "https://www.nationalgallery.org.uk/events/in-focus-el-greco-from-crete-to-castile-22-02-2027",
+   "start": "2027-02-22",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Follow El Greco's artistic journey from Crete to Castile and discover the visionary paintings that continue to captivate audiences today in this online course. Monday, 22 February 2027, 5.30 - 7.30 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "faf79c2bcf3d",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Drama and devotion: Authority and splendour in Counter-Reformation Europe",
+   "url": "https://www.nationalgallery.org.uk/events/drama-and-devotion-authority-and-splendour-in-counter-reformation-europe-2027",
+   "start": "2027-02-23",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Part of The Story of Painting, this five-week online course explores the drama, splendour and spectacle of Baroque Europe. From Tuesday, 23 February 2027, 5.30 - 7.30 pm. Available online only.",
    "first_seen": "initial"
   },
   {
@@ -3432,6 +4174,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "0384c15e55c5",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Mudlarking through the National Gallery",
+   "url": "https://www.nationalgallery.org.uk/events/mudlarking-through-the-national-gallery-with-alessio-checconi-26-02-2027",
+   "start": "2027-02-26",
+   "end": null,
+   "time": "11:45",
+   "image": null,
+   "description": "A special guided tour exploring the National Gallery’s collection through the eyes of Thames mudlark, Alessio Checconi. Friday, 26 February 2027. Tickets from £25.",
+   "first_seen": "initial"
+  },
+  {
    "id": "880233e994c3",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -3457,6 +4213,20 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "45a2dcac9c57",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "A poetry and Negroni special with Danielle Wilde",
+   "url": "https://www.nationalgallery.org.uk/events/a-poetry-and-negroni-special-with-danielle-wilde-26-02-2027",
+   "start": "2027-02-26",
+   "end": null,
+   "time": "20:00",
+   "image": null,
+   "description": "Settle into the comfort of the Salon for this evening of poetry hosted by Danielle Wilde. With a Negroni or non-alcoholic alternative in hand, Danielle will from a selection of her work, renowned for its exploration of class, culture, desire and the queer hauntology of the North. Joined by a special guest poet, this Friday night gathering offers a chance to experience contemporary poetry up…",
    "first_seen": "initial"
   },
   {
@@ -3530,6 +4300,34 @@
    "first_seen": "initial"
   },
   {
+   "id": "5c8839eecccc",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Titian’s canvas and the transformation of painting",
+   "url": "https://www.nationalgallery.org.uk/events/titians-canvas-and-the-transformation-of-painting-01-03-2027",
+   "start": "2027-03-01",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Titian’s canvas and the transformation of painting. Monday, 1 March 2027, 5 - 7 pm, doors open at 4.45 pm. Free.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "0d85de7977c6",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Titian’s canvas and the transformation of painting (online access)",
+   "url": "https://www.nationalgallery.org.uk/events/titians-canvas-and-the-transformation-of-painting-online-access-01-03-2027",
+   "start": "2027-03-01",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Titian’s canvas and the transformation of painting. Monday, 1 March 2027, 5 - 7 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
    "id": "754ae6ccc932",
    "category": "exhibitions",
    "venue": "Royal Academy of Arts",
@@ -3555,6 +4353,34 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "6a2414afe1ab",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "A sacred vision",
+   "url": "https://www.nationalgallery.org.uk/events/a-sacred-vision-women-religious-art-and-spirituality-march-2027-0",
+   "start": "2027-03-03",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Over three weeks, Ayla Lepine, art historian, priest and author uncovers art by and about women, focusing on paintings from the National Gallery. From Wednesday, 3 March 2027, 3.30 - 5.30 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "0968334626f6",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Members' preview day",
+   "url": "https://www.nationalgallery.org.uk/events/members-preview-day-catharina-van-hemessen-signature-works-03-03-2027",
+   "start": "2027-03-03",
+   "end": null,
+   "time": "10:00",
+   "image": null,
+   "description": "Members' preview day Catharina van Hemessen: Signature Works. Wednesday, 3 March 2027, 10 am - 6 pm. Free for Members.",
    "first_seen": "initial"
   },
   {
@@ -3639,6 +4465,34 @@
    "time": "19:30",
    "image": "https://images.lso.co.uk/uploads/2026/12/B_12000-scaled.jpg?resize=150%2C150&gravity",
    "description": "Singer, cellist and composer Ayanna Witter-Johnson is back at LSO St Luke's, exploring her sophomore album New Roots.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "d74a07d76d9b",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Storytelling in Medieval Art",
+   "url": "https://courtauld.ac.uk/whats-on/storytelling-in-medieval-art/",
+   "start": "2027-03-05",
+   "end": null,
+   "time": "09:00",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join us for the Courtauld's Medieval postgraduate symposium which seeks to emphasise the significance of storytelling to art historical practice. Coinciding with the historic exhibition of the Bayeux Tapestry at the British Museum, it will show that narratives of the past inspire and inform the narratives of today.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "4d8b9a64dac4",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Painted precision",
+   "url": "https://www.nationalgallery.org.uk/events/painted-precision-jan-van-eyck-inspired-portraits-march-2027",
+   "start": "2027-03-05",
+   "end": null,
+   "time": "11:00",
+   "image": null,
+   "description": "Join artist Joanna Conybeare for a two-part oil painting course inspired by our exhibition 'Van Eyck: The Portraits' From Friday, 5 March 2027, 11am- 5pm, doors open at 10.45 am. Enrol from £324.",
    "first_seen": "initial"
   },
   {
@@ -3908,6 +4762,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "3bb5e408c51f",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "The Statue of St. Maurice in Magdeburg: Figuring Sanctity in a Thirteenth-Century German Cathedral",
+   "url": "https://courtauld.ac.uk/whats-on/the-statue-of-st-maurice-in-magdeburg-figuring-sanctity-in-a-thirteenth-century-german-cathedral/",
+   "start": "2027-03-17",
+   "end": null,
+   "time": "17:30",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join us for the 2027 International Center of Medieval Art annual lecture delivered by Professor Jacqueline E. Jung, Yale University.",
+   "first_seen": "initial"
+  },
+  {
    "id": "a728f756a8d0",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -3964,6 +4832,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "d104a4f7dfbd",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Meredith Gamer: City of the Gallows: Art and Execution in Eighteenth-Century London",
+   "url": "https://courtauld.ac.uk/whats-on/meredith-gamer-city-of-the-gallows-art-and-execution-in-eighteenth-century-london/",
+   "start": "2027-03-18",
+   "end": null,
+   "time": "18:00",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join us for a book talk on Meredith Gamer's City of the Gallows, with responses from a panel including Martin Myrone, Kate Tunstall, and Steve Edwards.",
+   "first_seen": "initial"
+  },
+  {
    "id": "34bbf343a68c",
    "category": "concerts",
    "venue": "Philharmonia (Royal Festival Hall)",
@@ -3989,6 +4871,34 @@
    "time": "19:30",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "96e9ffbbe84d",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Catharina and Jan Sanders van Hemessen",
+   "url": "https://www.nationalgallery.org.uk/events/catharina-and-jan-sanders-van-hemessen-painting-in-16th-century-antwerp-19-03-2027",
+   "start": "2027-03-19",
+   "end": null,
+   "time": "10:30",
+   "image": null,
+   "description": "A series of papers presenting new findings from the technical and material examination of Catharina van Hemessen's signed collection of works. Friday, 19 March 2027, 10.30 am - 6 pm, doors open at 10 am. Tickets from £10.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "93e319735ac4",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Catharina and Jan Sanders van Hemessen",
+   "url": "https://www.nationalgallery.org.uk/events/catharina-and-jan-sanders-van-hemessen-painting-in-16th-century-antwerp-online-access-19-03-2027",
+   "start": "2027-03-19",
+   "end": null,
+   "time": "10:30",
+   "image": null,
+   "description": "A series of papers presenting new findings from the technical and material examination of Catharina van Hemessen's signed collection of works. Friday, 19 March 2027, 10.30 am - 6 pm. Available online only. Tickets from £10.",
    "first_seen": "initial"
   },
   {
@@ -4045,6 +4955,20 @@
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270320_-Zlatomir-Fung_c-Marco-Borggreve.jpg",
    "description": "Book tickets for Shostakovich and Bartók: Roots and Revolutions in London with Zlatomir Fung playing Shostakovich’s First Cello Concerto. Also featuring Bartók’s electrifying Concerto for Orchestra.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "80170155e4fa",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Making Mary Magdalene",
+   "url": "https://www.nationalgallery.org.uk/events/making-mary-magdalene-22-03-2027",
+   "start": "2027-03-22",
+   "end": null,
+   "time": "17:30",
+   "image": null,
+   "description": "Explore how artists shaped the image of Mary Magdalene in this online art history session, from biblical witness to enduring cultural icon. Monday, 22 March 2027, 3.30 - 5.30 pm. Available online only.",
    "first_seen": "initial"
   },
   {
@@ -4300,6 +5224,20 @@
    "first_seen": "2026-12-23T12:18:00+00:00"
   },
   {
+   "id": "3b5309ccdfcd",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Painting and society in the Protestant North",
+   "url": "https://www.nationalgallery.org.uk/events/painting-and-society-in-the-protestant-north-spring-2027",
+   "start": "2027-04-06",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Uncover how war, religion and commerce shaped Dutch and Northern European painting in this fascinating five-week online course. From Tuesday, 6 April 2027, 5.30 - 7.30 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
    "id": "57b44cfbb4b6",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -4398,6 +5336,34 @@
    "first_seen": "initial"
   },
   {
+   "id": "0cfa63d07345",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Van Eyck: The Portraits conference",
+   "url": "https://www.nationalgallery.org.uk/events/van-eyck-the-portraits-conference-09-04-2027",
+   "start": "2027-04-09",
+   "end": null,
+   "time": "10:00",
+   "image": null,
+   "description": "Van Eyck: The Portraits conference. Friday, 9 April 2027, 10 am - 7 pm, doors open at 9.30 am. Tickets from £10.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "57c3c9a6b247",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "Van Eyck: The Portraits conference (online access)",
+   "url": "https://www.nationalgallery.org.uk/events/van-eyck-the-portraits-conference-online-access-09-04-2027",
+   "start": "2027-04-09",
+   "end": null,
+   "time": "10:00",
+   "image": null,
+   "description": "Van Eyck: The Portraits conference (online access) Friday, 9 April 2027, 10 am - 7 pm. Available online. Tickets from £10.",
+   "first_seen": "initial"
+  },
+  {
    "id": "091912cfac83",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -4465,6 +5431,20 @@
    "time": "15:00",
    "image": null,
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "5c55727b6f94",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "In focus: Caravaggio",
+   "url": "https://www.nationalgallery.org.uk/events/in-focus-caravaggio-14-04-2027-0",
+   "start": "2027-04-14",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "In this online course, uncover the dramatic life and groundbreaking art of Caravaggio, one of history's most influential painters. Wednesday, 14 April 2027, 5.30 - 7.30 pm. Available online only.",
    "first_seen": "initial"
   },
   {
@@ -4594,6 +5574,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "6027e3e47d36",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "German Expressionism",
+   "url": "https://www.nationalgallery.org.uk/events/german-expressionism-utopia-and-apocalypse-spring-2027",
+   "start": "2027-04-22",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Over five weeks art historians Niccola Shearman and Emily Christensen introduce us to the world of the German Expressionists. From Thursday, 22 April 2027, 3.30 - 5.30 pm. Enrol from £67.50.",
+   "first_seen": "initial"
+  },
+  {
    "id": "3cbb0439d06e",
    "category": "concerts",
    "venue": "Philharmonia (Royal Festival Hall)",
@@ -4675,6 +5669,20 @@
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270424_Ed-Gardner_c-Jason-Bell.jpg",
    "description": "Book tickets for The Dream of Gerontius in London with Edward Gardner, the London Philharmonic Choir and Elgar’s powerful choral masterpiece.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "8562563f186a",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Innovations and Continuities: Case studies of Japanese Art and Modernity",
+   "url": "https://courtauld.ac.uk/whats-on/innovations-and-continuities-case-studies-of-japanese-art-and-modernity/",
+   "start": "2027-04-27",
+   "end": "2027-05-25",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "",
    "first_seen": "initial"
   },
   {
@@ -4832,6 +5840,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "542a2786923e",
+   "category": "lectures",
+   "venue": "National Gallery",
+   "venue_id": "ng-talks",
+   "title": "In focus: Pieter de Hooch and Delft",
+   "url": "https://www.nationalgallery.org.uk/events/in-focus-pieter-de-hooch-and-delft-12-05-2027",
+   "start": "2027-05-12",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Discover the artists of 17th-century Delft in this online lecture, exploring the city, its culture and the paintings that defined an era. Wednesday, 12 May 2027, 5.30 - 7.30 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
    "id": "876ac8d8d3b2",
    "category": "concerts",
    "venue": "Philharmonia (Royal Festival Hall)",
@@ -4899,6 +5921,20 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "1617b1aa879a",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Living by the Rule: Contemporary Art meets the Medieval Monastery",
+   "url": "https://courtauld.ac.uk/whats-on/living-by-the-rule-contemporary-art-meets-the-medieval-monastery-2/",
+   "start": "2027-05-16",
+   "end": "2027-10-04",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join us for this book launch and panel discussion, celebrating Dr Jessica Barker and Dr Ed Krčma’s new book 'Living by the Rule: Contemporary Art meets the Medieval Monastery' (Lund Humphries, 2026), published to coincide with a major exhibition at the Sainsbury Centre in Norwich (May-Oct 2026).",
    "first_seen": "initial"
   },
   {
@@ -5011,6 +6047,20 @@
    "time": "19:30",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "c31fa480e1dc",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Rubens: The Master and his Circle",
+   "url": "https://courtauld.ac.uk/whats-on/exh-rubens-the-master-and-his-circle/",
+   "start": "2027-05-26",
+   "end": "2027-09-12",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2021/04/D.1978.PG_.64-871x1024.jpg",
+   "description": "Discover a new side to Peter Paul Rubens's practice, through the lens of his workshop — one of the most dynamic artistic workshops of 17th century Europe.",
    "first_seen": "initial"
   },
   {
@@ -5154,6 +6204,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "4eddf2cca79f",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Artistic mobility and multimedia practice: How residencies provide a home away from home for artists",
+   "url": "https://courtauld.ac.uk/whats-on/artistic-mobility-and-multimedia-practice-how-residencies-provide-a-home-away-from-home-for-artists/",
+   "start": "2027-06-04",
+   "end": "2027-06-20",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join us for a panel discussion with curator Giulia Civardi of the Nicoletta Fiorucci Foundation, Robert Leckie, Director of Gasworks, and artists Mar Kristoff and Tai Shani, on the occasion of the exhibition ‘The stairway that separates my room from my memory’ a collaborative project between MA Curating students with the Nicoletta Fiorucci Foundation in Chelsea",
+   "first_seen": "initial"
+  },
+  {
    "id": "24d380576d09",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -5210,6 +6274,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "fdc908df1ed3",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Substance and Surface at Strawberry Hill: The Heritage and Legacy of Walpole’s Gothic ‘Paper Castle’",
+   "url": "https://courtauld.ac.uk/whats-on/substance-and-surface-at-strawberry-hill/",
+   "start": "2027-06-06",
+   "end": "2027-06-21",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join us for a symposium accompanying Paper Castle, an exhibition of contemporary art at Strawberry Hill House exploring artifice and the architecture of visual deception. Bringing together scholars, curators and artists, the symposium will consider how contemporary interventions can unsettle and deconstruct historic spaces, alongside themes of Gothic Revival, material deception and the politics…",
+   "first_seen": "initial"
+  },
+  {
    "id": "2ea90c9ddbb7",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -5235,6 +6313,20 @@
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/p.29-Debut-Sounds-event_c-Greg-Felton.jpg",
    "description": "Book tickets for Debut Sounds at Queen Elizabeth Hall with the London Philharmonic Orchestra and brand-new music by LPO Young Composers.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "df65f4147968",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Art and Populism",
+   "url": "https://courtauld.ac.uk/whats-on/art-and-populism/",
+   "start": "2027-06-11",
+   "end": null,
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "Join us for day two of Art and Populism, in collaboration with the University of Oxford. For over a decade, populism has dominated headlines and ignited debate across the political spectrum; few words give a more enticing, and murky, indication of the current, politically turbulent moment. Yet despite extensive analysis from the social political sciences – and the rapid rise of 'populism…",
    "first_seen": "initial"
   },
   {
@@ -5320,6 +6412,20 @@
    "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/11/dsfgd.jpg",
    "description": "",
    "first_seen": "2026-12-23T12:18:00+00:00"
+  },
+  {
+   "id": "3d5f10040e90",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Turner and the Landscape Generation: Journeys in Watercolour",
+   "url": "https://courtauld.ac.uk/whats-on/exh-turner-and-the-landscape-generation-journeys-in-watercolour/",
+   "start": "2027-06-18",
+   "end": "2027-09-05",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2026/08/D.1974.STC_.11.jpg",
+   "description": "This exhibition will explore the works of these four ground-breaking British artists - Turner, Constable, Girtin, and Cotman - and trace their journeys across Britain and Europe.",
+   "first_seen": "initial"
   },
   {
    "id": "b76467cc9be8",
@@ -5658,6 +6764,34 @@
    "first_seen": "initial"
   },
   {
+   "id": "aae6676e564a",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Georgia O'Keeffe: Ghost Ranch",
+   "url": "https://courtauld.ac.uk/whats-on/georgia-okeeffe-ghost-ranch/",
+   "start": "2027-10-01",
+   "end": "2028-01-30",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2026/07/SC217551_web.png",
+   "description": "Opening in Autumn 2027, explore Georgia O'Keeffe's (1887–1986) landscape works produced at and around her home and studio at Ghost Ranch, New Mexico, most of which have never been shown in the UK.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "e613ea8eb87d",
+   "category": "exhibitions",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Georgia O'Keeffe: Photographs at Ghost Ranch",
+   "url": "https://courtauld.ac.uk/whats-on/exh-georgia-okeeffe-life-at-ghost-ranch/",
+   "start": "2027-10-01",
+   "end": "2028-01-30",
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2026/09/Georgia_Okeeffe_newcropA.png",
+   "description": "This display will present around 20 photographs of Georgia O’Keeffe at her New Mexico home, drawn from photoshoots commissioned by Life Magazine.",
+   "first_seen": "initial"
+  },
+  {
    "id": "8d609ca525d7",
    "category": "exhibitions",
    "venue": "National Gallery",
@@ -5683,6 +6817,20 @@
    "time": "11:00",
    "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/10/HQ29-LB22099P_TBC_2025_high_quality.jpeg",
    "description": "Discover Lisa Brice’s new exhibition at Serpentine, bringing together new and existing paintings that challenge traditional representations of women in art history.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "a9499b25b1fe",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "PhD Virtual Open Day",
+   "url": "https://courtauld.ac.uk/whats-on/phd-virtual-open-day/",
+   "start": "2027-10-21",
+   "end": null,
+   "time": "14:00",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
+   "description": "",
    "first_seen": "initial"
   }
  ]
