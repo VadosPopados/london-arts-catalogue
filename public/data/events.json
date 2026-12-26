@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:11:27+00:00",
+ "updated": "2026-12-26T11:40:02+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -1318,18 +1318,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "180eec058b87",
+   "id": "ff7bf3bc5e9b",
    "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
    "title": "Free Friday Lunchtime Concert",
-   "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-8-jan-27/",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/free-friday-lunchtime-concert",
    "start": "2027-01-08",
    "end": null,
    "time": "12:30",
-   "image": "https://images.lso.co.uk/uploads/2026/03/Free_Friday_R8A5503.jpg?resize=150%2C150&gravity",
-   "description": "Make lunchtime musical with a free, bite-size concert with a small group of orchestral musicians.",
-   "first_seen": "2026-12-25T12:11:27+00:00"
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/240112%20LSO%20FLTC%20-%20low%20res.%20Credit_Tom%20Lovatt-136.jpg.avif?itok=VQ-ZGCdn",
+   "description": "Curious about instrumental music? Looking to make lunchtime musical? Try a bite-size, informal concert, performed by a small group of musicians.",
+   "first_seen": "2026-12-26T11:40:02+00:00"
   },
   {
    "id": "f1972e34d207",
@@ -1374,6 +1374,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "c086fa413aeb",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "The National Youth Orchestra: Voyage",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/the-national-youth-orchestra-zimmer-tchaikovsky",
+   "start": "2027-01-08",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Voyage%201920x1080.jpg.avif?itok=m6QGJcyH",
+   "description": "The National Youth Orchestra take you on an adventure through time, space and the human spirit.",
+   "first_seen": "2026-12-26T11:40:02+00:00"
+  },
+  {
    "id": "6f853b4a7060",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -1400,6 +1414,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/YLbAT7Zp0YQWGCokYJKzosvVNxc=/6865/width-600/.phpref36187sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_Bggc92j",
    "description": "Tamara Stefanovich piano Copland, Hartmann, Suk, Szymanowski and Webern",
    "first_seen": "initial"
+  },
+  {
+   "id": "300251b398d8",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "London Symphony Orchestra/Sir Simon Rattle",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrasir-simon-rattle-1",
+   "start": "2027-01-10",
+   "end": null,
+   "time": null,
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Untitled%20design%20%2852%29.jpg.avif?itok=bhm1seJ0",
+   "description": "Experience the breadth of composer John Adams’ music, from relentless, pulsating minimalism to a powerful exploration of faith and social justice.",
+   "first_seen": "2026-12-26T11:40:02+00:00"
   },
   {
    "id": "1c71030af4e6",
@@ -1542,18 +1570,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "5d3b3b290f38",
+   "id": "6ce843b34371",
    "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "John Adams at 80",
-   "url": "https://www.lso.co.uk/whats-on/john-adams-at-80-13-jan-27/",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "London Symphony Orchestra/John Adams",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrajohn-adams",
    "start": "2027-01-13",
    "end": null,
    "time": "19:00",
-   "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-62.jpg?resize=150%2C150&gravity",
-   "description": "John Adams joins the LSO for an evening of his own music, including After the Fall with pianist Víkingur Ólafsson, plus Shaker Loops, Short Ride in a Fast Machine and The Chairman Dances.",
-   "first_seen": "2026-12-25T12:11:27+00:00"
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/John%20Adams%20%E2%94%AC%C2%AE%20Riccardo%20Musacchio..jpg.avif?itok=GGZQk3Ux",
+   "description": "A feast of John Adams including the fizzing Short Ride and a coruscating piano concerto composed for tonight’s soloist, Víkingur Ólafsson.",
+   "first_seen": "2026-12-26T11:40:02+00:00"
   },
   {
    "id": "f2d7e8297dae",
