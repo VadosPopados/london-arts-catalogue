@@ -1,0 +1,615 @@
+ï»¿(function (m, $, undefined) {
+
+    m.ShowLoader = function () {
+        ng.ui.ShowPageLoadingOverlay();
+    };
+
+    m.HideLoader = function () {
+        ng.ui.HidePageLoadingOverlay();
+    };
+
+    m.ListingPageCriteriaObject = function () {
+        const selectedAudiences = $('#elp-filter-audience input[type="checkbox"]:checked')
+            .map(function () { return $(this).val(); }).get();
+
+        const selectedCategories = $('#elp-filter-type input[type="checkbox"]:checked')
+            .map(function () { return $(this).val(); }).get();
+
+        let dtSelected = '';
+        const inpDtVal = $('#elp-dton').val();
+        if (ng.util.isValidDate_ddMMyyyy(inpDtVal)) {
+            var d = $.datepicker.parseDate("dd/mm/yy", inpDtVal);
+            dtSelected = $.format.date(d, 'yyyy-MM-dd');
+        }
+                
+        let retObj = {
+            peo: $('#elp-peo').val() == '1',
+            dom: $('#elp-dom').val(),
+            f: $('#elp-f').prop('checked'),
+            acc: $('#elp-acc').prop('checked'),
+            dton: dtSelected,
+            o: $('#elp-o').prop('checked'),
+            ng: $('#elp-ng').prop('checked'),
+            otv: $('#elp-otv').prop('checked'),
+            c: selectedCategories,
+            a: selectedAudiences,
+            q: $('#events-text-search').val()
+        };
+
+        return retObj;
+    };
+
+    m.GetListingPageParams = function () {
+        let criteria = m.ListingPageCriteriaObject();
+
+        // Filter out falsy values and empty arrays
+        criteria = Object.fromEntries(
+            Object.entries(criteria).filter(([_, value]) => {
+                if (Array.isArray(value)) {
+                    return value.length > 0; // keep non-empty arrays
+                }
+                return Boolean(value); // keep other truthy values
+            })
+        );
+
+        // Convert arrays to comma-separated strings
+        Object.keys(criteria).forEach(key => {
+            if (Array.isArray(criteria[key])) {
+                criteria[key] = criteria[key].join(',');
+            }
+        });
+
+        return new URLSearchParams(criteria).toString();
+    };
+
+    m.ApplyFilter = function (callCardLoad) {
+        if (callCardLoad) {
+            m.ShowLoader();
+        }
+
+        const criteria = m.GetListingPageParams();
+
+        // If l is empty string, it means we remain on the page as filtering is applied:
+        // this is the case when we have e.g. a domain-specific listing or events listing component.
+        // If l == '/events' it means when any filtering is applied we want to be taken to /events:
+        // this is the case for all "crumb" pages that sit under main events listing.
+        let l = $('#event-listing-page-criteria').data('url');
+        if (l !== '' && l !== document.location.pathname) {            
+            document.location = `${l}?${criteria}`;
+        }
+        else {
+            const newUrl = `${window.location.pathname}?${criteria}`;
+
+            // Update the URL without reloading the entire page
+            window.history.pushState({}, '', newUrl);
+
+            m.TailorFilterLine();
+
+            if (callCardLoad) {
+                m.LoadCardsAjaxCall();
+            }
+            else {
+                m.AdjustCardVisibility();
+            }
+        }
+    };
+
+    m.RemoveFilter = function (k, v) {
+        if (k === 'dton') {
+            var dtEl = $('#elp-dton').closest('.ng-date-picker').find('.datepicker');
+            dtEl.datepicker();
+            datepickerElementalScript.ClearSingleDatepickerNG(dtEl);
+            m.ApplyFilter(true);
+        }
+        else if (k === 'c') {
+            $('#elp-filter-type input[type="checkbox"][value="' + v + '"]').prop('checked', false).trigger('change');
+        }
+        else if (k === 'a') {
+            $('#elp-filter-audience input[type="checkbox"][value="' + v + '"]').prop('checked', false).trigger('change');
+        }
+        else if (k === 'q') {
+            $('#events-text-search').val('').trigger('change');
+            m.ApplyFilter(true);
+        }
+        else {
+            //the rest are individually named checkboxes
+            $('input[type="checkbox"][name="' + k + '"]').prop('checked', false).trigger('change');
+        }
+    };
+
+    function createFilterBadge(key, value, labelText) {
+        const $badge = $('<span class="filter-badge badge">')
+            .text(labelText + ' ')
+            .attr('data-filter-key', key);
+
+        if (value) {
+            $badge.attr('data-filter-value', value);
+        }
+
+        const $closeBtn = $('<button type="button" class="btn-close" aria-label="Remove this filter"></button>');
+
+        $closeBtn.on('click', function () {
+            const k = $badge.data('filter-key');
+            const v = $badge.data('filter-value');
+
+            m.RemoveFilter(k, v);
+
+            $badge.remove();
+        });
+
+        return $badge.append($closeBtn);
+    }
+    m.TailorFilterLine = function () {
+        let criteria = m.ListingPageCriteriaObject();
+        const $container = $('.event-filter-applied-criteria');
+        $container.children().not('.clear-all-badge').not('.events-filter-status-label').remove();
+        const $insertBeforeEl = $container.find('.clear-all-badge');
+
+        let bCount = 0;
+
+        for (let key in criteria) {
+            //Backoffice-only filters are not highlighted on the UI.
+            if (key === 'peo' || key === 'dom') {
+                continue;
+            }
+
+            const filterVal = criteria[key];
+
+            // Skip falsy or empty string filters
+            if (filterVal === "" || filterVal === false || filterVal == null) {
+                continue;
+            }
+
+            // For arrays (like "c", "a")
+            if (Array.isArray(filterVal)) {
+                filterVal.forEach(val => {
+                    const badge = createFilterBadge(key, val, val);
+                    badge.insertBefore($insertBeforeEl);
+                    bCount++;
+                });
+            }
+            // Special case for date filter (dton)
+            else if (key === 'dton') {
+                const labelText = $('#elp-dton').val() || filterVal;
+                const d = $.datepicker.parseDate("dd/mm/yy", labelText);
+                const badge = createFilterBadge(key, null, $.format.date(d, 'd MMMM yyyy'));
+                badge.insertBefore($insertBeforeEl);
+                bCount++;
+            }
+            // Special case for text search (dtqon)
+            else if (key === 'q') {
+                const badge = createFilterBadge(key, null, filterVal);
+                badge.insertBefore($insertBeforeEl);
+                bCount++;
+            }
+            else {
+                const labelText = $(`label[for="elp-${key}"]`).text().trim() || key;
+                const badge = createFilterBadge(key, null, labelText);
+                badge.insertBefore($insertBeforeEl);
+                bCount++;
+            }
+        }
+
+        if (bCount === 0) {
+            $('.events-filter-status-line').hide();
+            $('.if-criteria-applied').hide();
+            $('.clear-criteria').hide();
+        }
+        else {
+            $('.events-filter-status-line').show();
+            $('.if-criteria-applied').show();
+            $('.clear-criteria').show();
+        }
+    };
+
+    const pageSize = 12;
+    let filteredCards = [];
+    let currentPageIndex = 0;
+
+    function matchesFilter(card, filter) {
+        for (let key in filter) {
+            // Skip non-UI filters
+            if (key === 'dton' || key === 'q' || key === 'peo' || key === 'dom') {
+                continue;
+            }
+
+            const filterVal = filter[key];
+
+            // Skip values that mean no filtering should be applied
+            if (filterVal === "" || filterVal === false || filterVal == null) {
+                continue;
+            }
+            if (Array.isArray(filterVal) && filterVal.length === 0) {
+                continue;
+            }
+
+            const attrVal = card.attr(`data-elf-${key}`);
+
+            // For arrays (like "c", "a")
+            if (Array.isArray(filterVal))
+            {
+                const match = filterVal.some(val => attrVal.includes(`|${val}|`));
+                if (!match) return false;
+            }
+            // For booleans, compare as "1" or "0"
+            else if (typeof filterVal === "boolean") {
+                const expected = filterVal ? "1" : "0";
+                if (attrVal !== expected) return false;
+            }
+            // For other primitive types
+            else {
+                
+                if (attrVal != filterVal) return false;
+            }
+        }
+
+        return true;
+    }
+
+    // "All Members" behaves as a parent of the individual member-type checkboxes:
+    // ticking it ticks all member types; unticking any member type unticks it.
+    const allMembersSel = '#elp-aud-7';
+    const memberTypesSel = '#elp-aud-4, #elp-aud-5, #elp-aud-6';
+    function syncMemberCheckboxes(changedEl) {
+        const $changed = $(changedEl);
+
+        if ($changed.is(allMembersSel)) {
+            if ($changed.prop('checked')) {
+                $(memberTypesSel).prop('checked', true);
+            }
+        }
+        else if ($changed.is(memberTypesSel) && !$changed.prop('checked')) {
+            $(allMembersSel).prop('checked', false);
+        }
+    }
+
+    function showNextPageOfCards() {
+        const start = currentPageIndex * pageSize;
+        const end = start + pageSize;
+        const chunk = filteredCards.slice(start, end);
+
+        chunk.forEach(card => card.show());
+
+        currentPageIndex++;
+
+        // Update counts
+        let xCount = Math.min(currentPageIndex * pageSize, filteredCards.length);
+        $('.see-more-loader-form .x-count').text(xCount);
+        $('.filter-panel .y-count, .see-more-loader-form .y-count').text(filteredCards.length);
+
+        // Update "progress" bar
+        var newW = (xCount / filteredCards.length) * 100;
+        newW = Math.round(newW);
+        if (newW > 100) {
+            newW = 100;
+        }
+        $('.see-more-loader-form .x-count-line').attr("style", "width:" + newW + "%;");
+
+        if (currentPageIndex * pageSize >= filteredCards.length) {
+            $('#load-next-page button').hide();
+        }
+        else {
+            $('#load-next-page button').show();
+        }
+    }
+    m.AdjustCardVisibility = function () {
+        let criteria = m.ListingPageCriteriaObject();
+        filteredCards = [];
+        currentPageIndex = 0;
+
+        // 1. Show/hide cards - we will control data-in-current-pool="1" attribute
+        // so we can get final count of items and handle pagination easier
+        $('.ng-card-wrap').each(function () {
+            const card = $(this);            
+
+            if (card.attr('id') === 'holiday-season-card' ||
+                card.attr('id') === 'no-results-card') {
+                return; // skip them, they are special case
+            }
+
+            // Pre-process criteria to bundle location filters into list:
+            {
+                // Transform o, ng, otv to loc if any are true
+                const locationKeys = ['o', 'ng', 'otv'];
+                let locVals = [];
+
+                locationKeys.forEach(locKey => {
+                    if (criteria[locKey] === true) {
+                        locVals.push(locKey);
+                        delete criteria[locKey]; // Remove individual key
+                    }
+                });
+
+                if (locVals.length > 0) {
+                    criteria['loc'] = locVals;
+                }
+            }
+
+            if (matchesFilter(card, criteria)) {
+                card.attr('data-in-current-pool', '1');
+                card.hide(); // hide initially
+                filteredCards.push(card);
+            }
+            else {
+                card.attr('data-in-current-pool', '0');
+                card.hide();
+            }
+        });
+
+        // 2. Re-label result cards so that attribute value is correct
+        const total = filteredCards.length;
+        filteredCards.forEach((card, idx) => {
+            card.attr('aria-label', 'Card ' + (idx + 1) + ' of ' + total);
+        });
+
+        // 3. Show holidays message if filtered to set date
+        let holidayCardVisible = false;
+        $('#holiday-season-card').hide();
+        if (criteria['dton']) {
+            const dtf = criteria['dton'];
+            //must end with one of non-working days
+            if (dtf.indexOf('-12-24') > 0 || dtf.indexOf('-12-25') > 0 ||
+                dtf.indexOf('-12-26') > 0 || dtf.indexOf('-01-01') > 0) {
+                $('#holiday-season-card').show();
+                holidayCardVisible = true;
+            }            
+        }
+
+        // 4. Show no results card if that's the case
+        if (filteredCards.length === 0) {
+            if (holidayCardVisible) {
+                $('#no-results-card').hide();
+            }
+            else {
+                $('#no-results-card').show();
+            }
+            $('.see-more-loader-form').hide();
+            $('.y-count').text('0');
+        }
+        else {
+            $('#no-results-card').hide();
+            $('.see-more-loader-form').show();
+            // 3. Show first page of results, it will adjust counters and See more button
+            showNextPageOfCards();
+        }
+    };
+    m.ShowNextPage = function () {
+        showNextPageOfCards();
+    };
+
+    m.LoadCardsAjaxCall = function (changeHistory) {
+
+        const criteria = m.GetListingPageParams();
+
+        $('#event-listing-results')
+            .children()
+            .not('#no-results-card, #holiday-season-card')
+            .remove();
+
+        $.ajax({
+            url: "/umbraco/Surface/Events/EventsCards?" + criteria,
+            type: "GET",
+            timeout: 90000,
+            success: function (cards) {
+                $("#event-listing-results").append(cards);
+                m.AdjustCardVisibility();
+                m.HideLoader();
+            },
+            error: function (jqXHR, textStatus, errorThrown) {
+                console.log({ jqXHR, textStatus, errorThrown });
+            }
+        });
+    }
+
+    m.TrapFocusOnFilter = function () {
+        // Set up a trap to keep keyboard focus within the top bar and the open dialog.
+        var $firstItem = $(".event-filter-content :focusable").first();
+        var $lastItem = $(".event-filter-content :focusable").last();
+        ng.util.trapFocusOn($(".event-filter-content"), $firstItem, $lastItem);
+
+        //we focus on first input in the filter area
+        $('.event-filter-content input').first().trigger('focus');
+
+        // Set up the Escape key to close the menu.
+        $(".event-filter-content").on("keydown", function (e) {
+            var KEYCODE_ESC = 27;
+            if (e.keyCode === KEYCODE_ESC) {
+                m.ToggleFilterPanel();
+            }
+        });
+    };
+
+    m.FocusOffFilter = function () {
+        ng.util.trapFocusOff($(".event-filter-content"));
+        $('#event-listing-filter-btn').trigger('focus');
+    };
+
+    m.ToggleFilterPanel = function () {
+        // We are not using the class toggle in order to achieve a nicer transition
+        const $overlay = $('.event-filter-content');
+
+        if ($overlay.hasClass('show')) {
+            $overlay.removeClass('show');
+            // Wait for transition before hiding overlay completely
+            setTimeout(() => {
+                $overlay.css('display', 'none');
+                m.FocusOffFilter();
+            }, 300); // Matches CSS transition time
+        }
+        else {
+            $overlay.css('display', 'block');
+            // Small delay to allow display:block to kick in before adding class
+            setTimeout(() => {
+                $overlay.addClass('show');
+                m.TrapFocusOnFilter();
+            }, 10);
+        }
+    };
+
+    m.DateClearCallback = function () {
+        m.ApplyFilter(true);
+    };
+
+    m.DateSelectedCallback = function (el) {
+        m.ApplyFilter(true);
+    };
+
+    m.DateInputCallback = function (el) {
+        const inpDtVal = $('#elp-dton').val();
+        if (ng.util.isValidDate_ddMMyyyy(inpDtVal)) {
+            m.ApplyFilter(true);
+        }
+    };
+
+    m.ClearAllFilters = function () {
+        //clears all parameter filters, or takes us to /events if we were on crumb page
+
+        let l = $('#event-listing-page-criteria').data('url');
+        if (l === '') {
+            l = document.location.pathname;
+        }
+
+        /* if we are in component we want to scroll to top of it on clear, so we add it to hash */
+        ////if ($('.c-events-listing-component').length > 0) {
+        ////    l = l + '#' + $('.c-events-listing-component').attr('id');
+        ////}
+
+        document.location = l;
+    };
+
+    m.InitListingPage = function () {
+        // 1. Initialize NG date picker in filter
+        datepickerElementalScript.InitSingleDatepickerNG(
+            "elp-dton-date-picker-wrap",
+            function (el) { m.DateSelectedCallback(el); },
+            function (el) { m.DateInputCallback(el); },
+            function () { m.DateClearCallback(); },
+            $('#elp-peo').val() === '1'
+        );
+
+        // 2. Init controls interaction
+        $('.ui-filter input').on("change", function (e) {
+            // All UI filters are checkboxes
+            syncMemberCheckboxes(this);
+            m.ApplyFilter(false);
+        });
+
+        $('.srv-side-filter').on("click", function (e) {
+            m.ApplyFilter(true);
+        });
+
+        $('#events-text-search').on('keydown', function (e) {
+            if (e.key === 'Enter') {
+                m.ApplyFilter(true);
+            }
+        });
+
+        $('.clear-criteria').on("click", function (e) {
+            m.ClearAllFilters();
+        });
+
+        // Filter appears in overlay on sub-xl viewports, this is the interaction to show/hide it
+        $('#event-listing-filter-btn, .close-filter-content').on('click', function () {
+            m.ToggleFilterPanel();
+        });
+
+        // If background of overlay filter is clicked, hide the filter
+        $('.event-filter-content').on('click', function (e) {
+            if (window.innerWidth < 1200) {
+                // Check if the clicked target is not inside .event-filter-content-inner
+                // and is not the month shift button in calendar, as that one gets delegated 
+                if (!$(e.target).hasClass('ui-datepicker-next') &&
+                    !$(e.target).hasClass('ui-datepicker-prev') &&
+                    !$(e.target).closest('.event-filter-content-inner').length) {
+                    m.ToggleFilterPanel();
+                }                
+            }
+        });
+
+        // On xl+ viewports when filter dropdown is expanded, there's an overlay on results:
+        // show/hide it as required: controlled with presence of with-collapse-filter-expanded class
+        $('.expand-filter-item-content.collapse').on('show.bs.collapse hide.bs.collapse', function (e) {
+            if (window.innerWidth >= 1200) {
+                const isOpening = e.type === 'show';
+                if (isOpening) {
+                    $('.results-panel').addClass('with-collapse-filter-expanded');
+                } else {
+                    // Check if any others will remain open (ignoring the one that's closing)
+                    const stillOpen = $('.expand-filter-item-content.collapse.show').not(this).length > 0;
+
+                    if (!stillOpen) {
+                        $('.results-panel').removeClass('with-collapse-filter-expanded');
+                    }
+                }
+            }
+        });
+
+        // Close all dropdowns if background is clicked on xl+ (the with-collapse-filter-expanded
+        // will be removed thanks to hook into hide.bs.collapse event above).
+        $(document).on('click', function (e) {
+            if (window.innerWidth >= 1200) {
+                // If the click is outside any expanded .expand-filter-item
+                // and is not the month shift button in calendar, as that one gets delegated 
+                if (!$(e.target).hasClass('ui-datepicker-next') &&
+                    !$(e.target).hasClass('ui-datepicker-prev') &&
+                    !$(e.target).closest('.expand-filter-item').length) {
+                    // Collapse all expanded filter items
+                    $('.expand-filter-item-content.collapse.show').collapse('hide');
+                }
+            }            
+        });
+
+        // 3. Load results list
+        m.ShowLoader();
+        m.TailorFilterLine();
+        m.LoadCardsAjaxCall();
+    };
+
+    m.adjustEventsListingFilter = function () {
+        // Because of how m.ToggleFilterPanel is implemented,
+        // if we are in sub-xl view, and show and hide filter,
+        // it will append a css on element that we want to remove for xl+.
+        // Collapse all filter options if going from sub-xl to xl+.
+        // Remove overlay if filters were expanded and we are going from xl+ to sub-xl.
+
+        if (window.innerWidth) {
+            if (window.innerWidth >= 1200) {
+                $('.event-filter-content').removeAttr('style');
+
+                const $elDt = $('#elp-filter-date');
+                const bsCollapseDt = new bootstrap.Collapse($elDt[0], { toggle: false });
+                bsCollapseDt.hide();
+
+                const $elCat = $('#elp-filter-type');
+                const bsCollapseCat = new bootstrap.Collapse($elCat[0], { toggle: false });
+                bsCollapseCat.hide();
+
+                const $elAud = $('#elp-filter-audience');
+                const bsCollapseAud = new bootstrap.Collapse($elAud[0], { toggle: false });
+                bsCollapseAud.hide();
+
+                const $elLoc = $('#elp-filter-location');
+                const bsCollapseLoc = new bootstrap.Collapse($elLoc[0], { toggle: false });
+                bsCollapseLoc.hide();
+            }
+            else {
+                $('.event-filter-content').removeClass('show');
+                $('.event-filter-content').removeAttr('style');
+                $('.results-panel').removeClass('with-collapse-filter-expanded');
+                ng.util.trapFocusOff($(".event-filter-content"));
+            }
+        }
+    }
+
+}(window.EventPagesScript = window.EventPagesScript || {}, jQuery));
+
+$(function () {
+    //It is Event listing page:
+    if ($('main.event-listing').length > 0) {
+        EventPagesScript.InitListingPage();
+    }
+});
+
+function adjustEventsListingPageFilter() {
+    EventPagesScript.adjustEventsListingFilter();
+}
