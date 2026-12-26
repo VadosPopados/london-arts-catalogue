@@ -58,7 +58,7 @@ RE_UNTIL = re.compile(r"\b(?:until|ends?|closes?|runs? until|to)\s+" + WD + DAY 
 RE_DATE = re.compile(r"\b" + WD + DAY + r"\s+" + MON + r"(?:,?\s+" + YEAR + r")?\b", re.I)
 RE_TIME = re.compile(r"\b(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\b|\b([01]?\d|2[0-3]):([0-5]\d)\b", re.I)
 
-GLOBAL_EXCLUDE = re.compile(r"\b(tours?|rehearsal|members.? (view|event|evening)|workshop|relaxed|family|kids|toddler|study day|for my business|registered designs|self-publishing)\b", re.I)
+GLOBAL_EXCLUDE = re.compile(r"\b(tours?|rehearsal|members.? (view|event|evening)|early morning view|private view|workshop|relaxed|family|kids|toddler|study day|for my business|registered designs|self-publishing)\b", re.I)
 GENERIC_TITLES = {"what's on", "whats on", "exhibitions", "events", "main navigation", "menu", "home", ""}
 EVENT_TYPES = ("Event", "ExhibitionEvent", "MusicEvent", "TheaterEvent",
                "EducationEvent", "VisualArtsEvent", "SocialEvent", "LiteraryEvent")
