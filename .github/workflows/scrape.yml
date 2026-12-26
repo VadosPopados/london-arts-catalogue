@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: scrape
@@ -51,7 +52,24 @@ jobs:
           ARGS=""
           if [ -n "${{ inputs.only }}" ]; then ARGS="--only ${{ inputs.only }}"; fi
           if [ "${{ inputs.debug }}" != "false" ]; then ARGS="$ARGS --debug"; fi
+          cp public/data/report.json /tmp/prev-report.json 2>/dev/null || true
           python scraper/scrape.py $ARGS
+      - name: Alert on broken venues
+        if: ${{ (inputs.probe == '' || inputs.probe == null) && (inputs.only == '' || inputs.only == null) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create scraper-alert --color B60205 --description "A venue scraper stopped working" 2>/dev/null || true
+          open=$(gh issue list --label scraper-alert --state open --json number --jq '.[0].number')
+          if python scraper/health.py /tmp/prev-report.json public/data/report.json > /tmp/alert.md; then
+            if [ -n "$open" ]; then gh issue close "$open" --comment "All venues are working again."; fi
+          elif [ -n "$open" ]; then
+            # only comment (and email) when the list of broken venues changes
+            last=$(gh issue view "$open" --json body,comments --jq '([.body] + [.comments[].body]) | last')
+            if [ "$last" != "$(cat /tmp/alert.md)" ]; then gh issue comment "$open" --body-file /tmp/alert.md; fi
+          else
+            gh issue create --title "Scraper alert: some venues stopped working" --label scraper-alert --body-file /tmp/alert.md
+          fi
       - name: Commit data
         if: ${{ inputs.probe == '' || inputs.probe == null }}
         run: |

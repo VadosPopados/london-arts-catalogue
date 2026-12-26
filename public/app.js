@@ -84,7 +84,7 @@ async function loadState() {
     if (!r.ok) throw new Error(r.status);
     const st = await r.json();
     S.api = true; S.me = st.me; S.interests = st.interests || [];
-    $("#me").hidden = false; $("#goingwrap").hidden = false;
+    $("#me").hidden = false; $("#goingwrap").hidden = false; $("#tab-friends").hidden = false;
     $("#myname").value = S.me.username || "";
     $("#userbar").hidden = !!S.me.username;
   } catch { S.api = false; }
@@ -176,12 +176,17 @@ function render() {
     const c = $(`[data-tab="${t}"] .tabcount`);
     c.hidden = !n; c.textContent = n ? `${n} new` : "";
   }
+  const plans = new Set(S.interests.map((i) => i.event_id + i.date)).size;
+  const fc = $('[data-tab="friends"] .tabcount'); fc.hidden = !plans; fc.textContent = plans || "";
+  $("#filterbar").hidden = S.tab === "friends";
   fillAreas();
   writeHash();
 
   const panel = $("#panel");
   const frag = document.createDocumentFragment();
-  if (S.view === "calendar") {
+  if (S.tab === "friends") {
+    frag.append(renderFriends());
+  } else if (S.view === "calendar") {
     frag.append(renderCalendar(filtered({ ignoreWhen: true })));
   } else {
     const list = filtered();
@@ -581,6 +586,67 @@ function concertRow(e) {
   return row;
 }
 
+/* ------------------------------------------------------------------ friends going */
+const CATEGORY_LABEL = { exhibitions: "Exhibition", lectures: "Lecture", concerts: "Concert" };
+
+function renderFriends() {
+  const wrap = el("div", "friendsview");
+  if (!S.api) { wrap.append(el("p", "empty", "Sign in to see where friends are going.")); return wrap; }
+  const byId = new Map(S.events.map((e) => [e.id, e]));
+  // one entry per event + day, with everyone interested in it
+  const plans = new Map();
+  S.interests.forEach((i) => {
+    const k = i.date + "|" + i.event_id;
+    if (!plans.has(k)) plans.set(k, { date: i.date, id: i.event_id, title: i.title, people: [] });
+    plans.get(k).people.push(i);
+  });
+  const head = el("div", "listhead");
+  head.append(el("span", "count num", `${plans.size} plan${plans.size === 1 ? "" : "s"} from friends`));
+  wrap.append(head);
+  if (!plans.size) {
+    wrap.append(el("p", "empty", "No one has tagged anything yet. Press “I'm interested” on an event and it will appear here for everyone."));
+    return wrap;
+  }
+  const sorted = [...plans.values()].sort((a, b) => a.date.localeCompare(b.date) || (byId.get(a.id)?.time || "99").localeCompare(byId.get(b.id)?.time || "99"));
+  for (const [d, items] of groupBy(sorted, (p) => p.date)) {
+    const sec = el("section", "bill-day");
+    const h = el("h2", "bill-date num");
+    h.append(el("span", "bd-dow", fmt(d, { weekday: "long" })), document.createTextNode(" " + fmt(d, { day: "numeric", month: "long" })));
+    if (d === todayISO()) h.append(el("span", "bd-today", "Today"));
+    sec.append(h);
+    items.forEach((p) => sec.append(friendRow(p, byId.get(p.id))));
+    wrap.append(sec);
+  }
+  return wrap;
+}
+
+function friendRow(p, e) {
+  const row = el("article", "row fr-row");
+  const when = el("div", "row-when num");
+  when.append(el("span", "row-time", e && e.category !== "exhibitions" && e.time ? e.time : ""));
+  const main = el("div", "row-main");
+  const h = el("h3", "title");
+  h.append(e ? link(e.title, e.url) : el("span", null, p.title || "An event no longer listed"));
+  main.append(h);
+  if (e) main.append(el("p", "sub", [CATEGORY_LABEL[e.category], e.venue, e.area].filter(Boolean).join(" · ")));
+  const names = p.people.slice().sort((a, b) => b.mine - a.mine).map((x) => (x.mine ? "You" : x.name));
+  const who = el("p", "who");
+  who.append(el("strong", null, names.join(", ")), document.createTextNode(names.length === 1 && names[0] !== "You" ? " is interested" : " interested"));
+  main.append(who);
+  const side = el("div", "row-side");
+  if (e) {
+    const mine = p.people.some((x) => x.mine);
+    const btn = el("button", "btn-primary" + (mine ? " is-on" : ""), mine ? "✓ You're in" : "Join");
+    btn.setAttribute("aria-pressed", mine);
+    btn.addEventListener("click", () => toggleInterest(e, p.date, !mine));
+    const acts = el("div", "row-acts");
+    acts.append(btn, calMenu(e, () => p.date));
+    side.append(acts);
+  }
+  row.append(when, main, side);
+  return row;
+}
+
 /* ------------------------------------------------------------------ calendar view */
 function renderCalendar(list) {
   const wrap = el("div", "calendar");
@@ -709,7 +775,7 @@ function writeHash() {
 }
 function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
-  if (["exhibitions", "lectures", "concerts"].includes(p.get("tab"))) S.tab = p.get("tab");
+  if (["exhibitions", "lectures", "concerts", "friends"].includes(p.get("tab"))) S.tab = p.get("tab");
   if (["list", "calendar"].includes(p.get("view"))) S.view = p.get("view");
   if (/^\d{4}-\d\d$/.test(p.get("m") || "")) S.month = p.get("m");
 }

@@ -16,14 +16,14 @@ export async function state(env, email) {
   const [me, rows] = await Promise.all([
     env.DB.prepare("SELECT name FROM users WHERE email = ?").bind(email).first(),
     env.DB.prepare(
-      `SELECT i.event_id, i.date, i.email, u.name AS name
+      `SELECT i.event_id, i.date, i.email, i.title, u.name AS name
          FROM interests i LEFT JOIN users u ON u.email = i.email
         WHERE i.date >= ? ORDER BY i.date, i.created_at`).bind(today).all(),
   ]);
   return {
     me: { username: usernameOf(email, me?.name) },
     interests: rows.results.map((r) => ({
-      event_id: r.event_id, date: r.date, mine: r.email === email,
+      event_id: r.event_id, date: r.date, mine: r.email === email, title: r.title || null,
       name: usernameOf(r.email, r.name) || "A friend",
     })),
   };

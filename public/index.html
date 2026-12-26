@@ -22,6 +22,7 @@
         <button role="tab" id="tab-exhibitions" aria-controls="panel" data-tab="exhibitions" aria-selected="true">Exhibitions<span class="tabcount" hidden></span></button>
         <button role="tab" id="tab-lectures" aria-controls="panel" data-tab="lectures" aria-selected="false" tabindex="-1">Lectures<span class="tabcount" hidden></span></button>
         <button role="tab" id="tab-concerts" aria-controls="panel" data-tab="concerts" aria-selected="false" tabindex="-1">Concerts<span class="tabcount" hidden></span></button>
+        <button role="tab" id="tab-friends" aria-controls="panel" data-tab="friends" aria-selected="false" tabindex="-1" hidden>Friends going<span class="tabcount" hidden></span></button>
       </nav>
       <div class="me" id="me" hidden>
         <label for="myname">Username</label>
@@ -30,7 +31,7 @@
     </div>
   </header>
 
-  <section class="filterbar" aria-label="Filters">
+  <section class="filterbar" id="filterbar" aria-label="Filters">
     <div class="filterbar-inner">
       <button class="filters-toggle" id="filtersToggle" aria-expanded="false" aria-controls="filters">Filters</button>
       <div class="filters" id="filters">

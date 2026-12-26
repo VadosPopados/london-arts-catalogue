@@ -320,6 +320,17 @@ def discover(venue) -> list[str]:
                     if sub.search(u) and u not in listings:
                         listings.append(u)
         listings = listings[: venue.get("max_sublistings", 40)]
+    if venue.get("json_links"):  # e.g. WordPress REST API: [{"link": ...}, ...]
+        for jurl in venue["json_links"]:
+            try:
+                r = session.get(jurl, timeout=30)
+                r.raise_for_status()
+                for item in r.json():
+                    u = item.get("link") if isinstance(item, dict) else None
+                    if u and pat.search(u) and not (exc and exc.search(u)) and u not in links:
+                        links.append(u)
+            except (requests.RequestException, ValueError) as e:
+                log(f"  JSON ERR {e.__class__.__name__} {jurl}")
     for lurl in listings:
         html = fetch(lurl)
         if not html:

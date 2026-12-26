@@ -198,6 +198,13 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 1.2rem var(--pad) 4rem; 
 .con-row .people { margin-top: .3rem; }
 .con-row .calmenu-body { left: auto; right: 0; }
 
+/* ---------------------------------------------------------------- friends going */
+.fr-row { grid-template-columns: 6rem minmax(0, 1fr) 15rem; }
+.fr-row .row-time { font-size: .86rem; font-weight: 600; }
+.fr-row .who { margin: .35rem 0 0; font-size: .86rem; color: var(--brand-accent); }
+.fr-row .who strong { font-weight: 600; }
+.fr-row .calmenu-body { left: auto; right: 0; }
+
 /* ---------------------------------------------------------------- calendar */
 .calhead { display: flex; align-items: center; gap: 1rem; margin: .3rem 0 1rem; }
 .calhead h2 { margin: 0; min-width: 12rem; text-align: center; font: 500 1.5rem/1 var(--serif); }
@@ -251,7 +258,7 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 1.2rem var(--pad) 4rem; 
   .filters.is-open { display: flex; }
   .filters input[type=search] { max-width: none; flex-basis: 100%; }
   .exh-grid { grid-template-columns: 1fr; }
-  .row, .exh-list .exh-row, .lec-row, .con-row { grid-template-columns: 1fr; gap: .45rem; }
+  .row, .exh-list .exh-row, .lec-row, .con-row, .fr-row { grid-template-columns: 1fr; gap: .45rem; }
   .row-when { flex-direction: row; gap: .5rem; align-items: baseline; }
   .row-side, .con-row .row-side { grid-column: auto; align-items: flex-start; text-align: left; flex-direction: row; flex-wrap: wrap; gap: .4rem .9rem; }
   .row-venue-col { flex-direction: row; gap: .4rem; flex-wrap: wrap; }
