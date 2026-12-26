@@ -84,6 +84,13 @@ which is fine as long as step 3 covers every hostname.
   **Scrape events** → **Run workflow**.
 - **Per-venue health**: `public/data/report.json` lists links found, pages read
   and events kept for every venue after each run.
+- **Scraper alerts**: when a venue stops returning events (or drops by more than
+  70%), the daily job opens a GitHub issue labelled `scraper-alert`; GitHub emails
+  you about it if you watch the repo (the default for your own repos). It adds a
+  comment only when the list of broken venues changes, and closes itself once
+  every venue works again.
+- **Friends going**: a fourth tab (visible once signed in) gathers everyone's
+  "I'm interested" tags by date, with Join and Add-to-calendar buttons.
 - **Shortlist / Booked / Hide** are personal and saved in each browser
   (localStorage), so they don't sync between devices.
 - **Usernames**: friends still sign in with their email (Cloudflare's one-time
@@ -95,7 +102,10 @@ which is fine as long as step 3 covers every hostname.
 See `scraper/venues.py`. Some venues (British Museum, National Portrait Gallery,
 Southbank Centre/Hayward, Royal Albert Hall, Kings Place, Dulwich, The King's
 Gallery, Warburg Institute) sit behind a Cloudflare "are you human" check, so a
-scheduled scraper can't read them; they're marked `disabled`. Southbank's
+scheduled scraper can't read them; they're marked `disabled`. National Gallery talks come from the endpoint its
+events page loads with JavaScript, and Courtauld events from its WordPress API.
+Gresham College is paused: its listing is built in the browser from a source we
+haven't found, and its series pages only list past lectures. Southbank's
 classical programme is partly covered via the LPO and Philharmonia sites.
 
 ## Local development
