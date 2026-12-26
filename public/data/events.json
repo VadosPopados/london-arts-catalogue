@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:47:35+00:00",
+ "updated": "2026-12-26T21:50:41+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -1526,20 +1526,6 @@
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Voyage%201920x1080.jpg.avif?itok=m6QGJcyH",
    "description": "The National Youth Orchestra take you on an adventure through time, space and the human spirit.",
    "first_seen": "2026-12-26T11:40:02+00:00"
-  },
-  {
-   "id": "6f780bce9cc2",
-   "category": "lectures",
-   "venue": "National Gallery",
-   "venue_id": "ng-talks",
-   "title": "Members' early morning view",
-   "url": "https://www.nationalgallery.org.uk/events/special-event-members-early-morning-view-renoir-and-love-january-2027",
-   "start": "2027-01-09",
-   "end": null,
-   "time": null,
-   "image": null,
-   "description": "Members can enjoy an early morning viewing of 'Renoir and Love’, with exclusive access to Supporters’ House. From Saturday, 9 January 2027. Tickets from £10.",
-   "first_seen": "initial"
   },
   {
    "id": "6f853b4a7060",
