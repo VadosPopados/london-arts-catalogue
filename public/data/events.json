@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:50:41+00:00",
+ "updated": "2026-12-27T11:46:40+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -758,6 +758,34 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
+   "id": "14cd298f6d2b",
+   "category": "exhibitions",
+   "venue": "Design Museum",
+   "venue_id": "design-museum",
+   "title": "Dwellings, Rehomed",
+   "url": "https://designmuseum.org/exhibitions-and-displays/dwellings-rehomed",
+   "start": "2026-12-27",
+   "end": null,
+   "time": "10:00",
+   "image": "http://designmuseum.org//image/0954687d-0b48-4924-ae2d-db167c6a7dbb?width=1920?width=240&height=240",
+   "description": "Visit our garden and explore a vibrant collection of birdhouses by some of London’s most innovative designers. Responding to the challenge of reimagining the humble birdhouse, the display brings together a feast of materials, shapes and concepts. Each creates a space for our feathered friends to live in, and for humans to reflect upon.",
+   "first_seen": "2026-12-27T11:46:40+00:00"
+  },
+  {
+   "id": "2e0493ce4606",
+   "category": "exhibitions",
+   "venue": "Design Museum",
+   "venue_id": "design-museum",
+   "title": "Future Observatory: The Stone Demonstrator",
+   "url": "https://designmuseum.org/exhibitions-and-displays/future-observatory-the-stone-demonstrator",
+   "start": "2026-12-27",
+   "end": null,
+   "time": "10:00",
+   "image": "http://designmuseum.org//image/ce3a2b13-700e-4e12-b397-8ceabf17d234?width=1920?width=240&height=240",
+   "description": "An off-site installation from the Design Museum’s Future Observatory research programme. The Stone Demonstrator is a low-carbon construction prototype, which puts pre-tensioned stone building techniques to the test. Please note, this installation is not hosted at the Design Museum. It is located at Empress Place, at the Earls Court Development site.",
+   "first_seen": "2026-12-27T11:46:40+00:00"
+  },
+  {
    "id": "fc36f32bd528",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -840,6 +868,20 @@
    "image": "https://www.sjp.org.uk/wp-content/uploads/2026/10/piano_candles1_square.png",
    "description": "Sunday 27 December 8pm Join sensational concert pianist Martin Cousin in a breathtaking rendition of Rhapsody in Blue and other classics.",
    "first_seen": "2026-12-25T12:11:27+00:00"
+  },
+  {
+   "id": "01c41050c93c",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "Alexander Tristan Hermanto (piano) & Teresa Nonnato (cello)",
+   "url": "https://www.sjp.org.uk/whats-on/alexander-tristan-hermanto-piano-teresa-nonnato-cello/",
+   "start": "2026-12-28",
+   "end": null,
+   "time": "13:10",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/11/IMG_0349.png",
+   "description": "Monday 28 December 1.10pm Alexander Tristan Hermanto, born in Yogyakarta, Indonesia, in 2007, has studied piano since he was five years old.",
+   "first_seen": "2026-12-27T11:46:40+00:00"
   },
   {
    "id": "5e8f3b53e7cf",
@@ -1638,6 +1680,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/DvUDShVa5YFg0KKCOAVH2UcHWoI=/6874/width-600/.phpref33923sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_FTMWxhb",
    "description": "Llŷr Williams piano Bach, Brahms, Dukas and Liszt",
    "first_seen": "initial"
+  },
+  {
+   "id": "82ed747e5b8c",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "London Schools Symphony Orchestra",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-schools-symphony-orchestra-symphonic-fusion",
+   "start": "2027-01-11",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/25%20-%20%28c%29%20-%20David%20Monteith-Hodge%20-%20Photographise%20please%20credit%20-%20LSSO%20Rehearsal%20130926%20-%20%28DMH_1527%29.jpg.avif?itok=0ij6vRpN",
+   "description": "Symphonic Fusion offers a programme of striking creativity, where the city’s rich musical heritage and contemporary spirit are brought to life by the young musicians who define its future.",
+   "first_seen": "2026-12-27T11:46:40+00:00"
   },
   {
    "id": "50ef339b8276",
