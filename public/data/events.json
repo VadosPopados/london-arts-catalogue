@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:18:15+00:00",
+ "updated": "2026-12-28T09:24:35+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -974,6 +974,48 @@
    "first_seen": "initial"
   },
   {
+   "id": "b06ec940e049",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "John Etheridge and Vimala Rowe",
+   "url": "https://www.vortexjazz.co.uk/event/john-etheridge-and-vimala-rowe-7/",
+   "start": "2026-12-28",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2025/10/John-Etheridge-and-Vimala-Rowe.jpeg",
+   "description": "<p>The sensational vocalist Vimala Rowe joins guitar legend John Etheridge\\'s Blue Spirits (Pete Whittaker (organ) and Ian Thomas (drums) for a post Christmas treat of jazz, blues and global music.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
+   "id": "816f342217ca",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "Chopin and Champagne at Christmas",
+   "url": "https://www.sjp.org.uk/whats-on/chopin-and-champagne-at-christmas/",
+   "start": "2026-12-28",
+   "end": null,
+   "time": "20:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/JP-Ekins-Photo-scaled.jpg",
+   "description": "Monday 28 December 8pm Lose yourself in total immersion of Chopin’s glorious piano masterpieces by candlelight with a complimentary glass of pre-concert champagne reception.",
+   "first_seen": "2026-12-28T09:24:35+00:00"
+  },
+  {
+   "id": "fe74807f387a",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "A Night at The Opera at Christmas (feat. Nessun Dorma)",
+   "url": "https://www.sjp.org.uk/whats-on/a-night-at-the-opera-at-christmas-feat-nessun-dorma/",
+   "start": "2026-12-29",
+   "end": null,
+   "time": "18:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/PhotoRoom_20230704_173622.jpg",
+   "description": "Tuesday 29 December 6pm An evening of operatic indulgence, featuring the greatest arias of Mozart, Puccini, Bizet and more. With The Piccadilly Sinfonietta and guests.",
+   "first_seen": "2026-12-28T09:24:35+00:00"
+  },
+  {
    "id": "50ac2aa19e41",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -1013,6 +1055,20 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/7mNUSX239Bt0f7ujo7Otooc4fcE=/6733/width-600/.phpref53048sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_hpHJdl3",
    "description": "Jonathan Leibovitz clarinet; Eylam Keshet piano Ben-Haim, Debussy, Hindemith and Ravel",
+   "first_seen": "initial"
+  },
+  {
+   "id": "6af7276c8923",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "David Preston / Tom Cawley / Robin Mullarkey / Jeremy Stacey",
+   "url": "https://www.vortexjazz.co.uk/event/david-preston-tom-cawley-robin-mullarkey-jeremy-stacey/",
+   "start": "2026-12-29",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/DP--scaled-e1796129963699.jpeg",
+   "description": "<p>A finalist at the Montreux International Guitar competition, David is composer and co-leader for the acclaimed UK modern-jazz trio ‘Preston Glasgow Lowe’ releasing two albums (’16 & ’18) on UK/US label, Whirlwind Recordings. The trio has performed internationally in Japan and Europe as well as playing over 150 concerts throughout the UK.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -1086,6 +1142,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "9cbadce66aff",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Miles Mindlin and Friends",
+   "url": "https://www.vortexjazz.co.uk/event/miles-mindlin-and-friends/",
+   "start": "2026-12-30",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/11/Miles-Mindlin-and-Friends.jpeg",
+   "description": "<p>Miles Mindlin is an award-winning virtuoso jazz guitarist, composer and bandleader based in New York City. Born in London, he settled in the city after completing his master’s at the Manhattan School of Music on a scholarship.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "097cc9aa19c9",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -1128,6 +1198,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "de0bfd424a11",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Ian Shaw’s New Year’s Eve Bash",
+   "url": "https://www.vortexjazz.co.uk/event/ian-shaws-new-years-eve-bash-8/",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "time": "21:30",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2023/10/Ian-Shaw-NYE.jpg",
+   "description": "<p>We are delighted to welcome back the multi-award winning Ian Shaw (vocals, piano) for his traditional New Year’s Eve performance.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "de3ed106d21f",
    "category": "concerts",
    "venue": "Barbican",
@@ -1153,6 +1237,20 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "62e22c8afa9e",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "The Procrastinators NYE Party",
+   "url": "https://www.vortexjazz.co.uk/event/the-procrastinators-nye-party/",
+   "start": "2027-01-01",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/09/The-Procrastinators-NYE-Party.jpeg",
+   "description": "<p><b>Doors Open 19:45, Music Starts 20:30 | </b>Please join the Procrastinators as they celebrate the New Year - as per tradition - one day late. Gypsy and Hotclub jazz, tango, Klezmer and some jazz standards from some of the best musos in London!</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -1223,6 +1321,20 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/abCAd2-T8xDgXn8USNMNhq3BhEY=/6851/width-600/.phpref54927sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_yTqWdpU",
    "description": "Explore Ensemble Bryn Harrison and Jack Sheen",
+   "first_seen": "initial"
+  },
+  {
+   "id": "e11410013d03",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Tony Kofi and The Organisation Celebrates Lou Donaldson",
+   "url": "https://www.vortexjazz.co.uk/event/tony-kofi-and-the-organisation-celebrates-lou-donaldson-2/",
+   "start": "2027-01-02",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/11/Tony-Kofi-and-The-Organisation-Celebrates-Lou-Donaldson-.jpeg",
+   "description": "<p>Returning to his first instrument, the Alto Saxophone, Tony Kofi joins the Organisation for a celebration of alto saxophone legend Lou Donaldson.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -1464,6 +1576,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "44fb81a7cf49",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "George Johnson",
+   "url": "https://www.vortexjazz.co.uk/event/george-johnson/",
+   "start": "2027-01-06",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/IMG_7295-e1796132999823.jpeg",
+   "description": "<p>BBC Young Jazz Musician of the Year 2024 finalist George Johnson presents his quartet — one of the most exciting emerging acts in UK jazz. Leading on tenor saxophone and composing the music, Johnson steers the band through a wide range of musical territory whilst maintaining an unmistakable connection to the jazz canon</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "5bc9262eb531",
    "category": "lectures",
    "venue": "National Gallery",
@@ -1534,6 +1660,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "545960b56571",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Donovan Haffner Quartet",
+   "url": "https://www.vortexjazz.co.uk/event/donovan-haffner-quartet/",
+   "start": "2027-01-07",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Donovan-Haffner-Quartet.jpeg",
+   "description": "<p>This will be Donovan\\'s last gig before he moves to New York, make sure not to miss this.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "ff7bf3bc5e9b",
    "category": "concerts",
    "venue": "Barbican",
@@ -1559,6 +1699,20 @@
    "time": "18:00",
    "image": "https://admin.wigmore-hall.org.uk/images/3WLM1XeNL57VyfaXJT4Bx7xhQ0o=/7156/width-600/.phpref55822sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_KBk3z39",
    "description": "Pre-Concert Talk: An English Baroque Journey continues Professor Kirsten Gibson speaker; Professor Stephen Rose speaker; Nancy Kerr speaker",
+   "first_seen": "initial"
+  },
+  {
+   "id": "2d12a705f8c1",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Scott Stroman – Birth of the Cool (Two Shows)",
+   "url": "https://www.vortexjazz.co.uk/event/scott-stroman-birth-of-the-cool-two-shows/",
+   "start": "2027-01-08",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2014/10/scott1.jpg",
+   "description": "<p>Scott Stroman directs an all-star team to recreate Miles Davis\\' seminal 1949 album, featuring groundbreaking arrangements by Gil Evans, Gerry Mulligan, and John Lewis.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -1632,6 +1786,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "98946d557053",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Uphill Game (with special guest Ed Jones)",
+   "url": "https://www.vortexjazz.co.uk/event/uphill-game-with-special-guest-ed-jones/",
+   "start": "2027-01-09",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Uphill-Game-with-special-guest-Ed-Jones-.jpeg",
+   "description": "<p>Uphill Game are an acoustic contemporary jazz quartet based in Bristol, UK. They play open, dynamic, driving, delicate, exploratory, groove and melody-focused music.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "300251b398d8",
    "category": "concerts",
    "venue": "Barbican",
@@ -1657,6 +1825,20 @@
    "time": "11:30",
    "image": "https://admin.wigmore-hall.org.uk/images/n9NHxXcos9T1cpHL18bye1DFq4o=/7132/width-600/.phpref55461sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_N82HNoO",
    "description": "CAERUS Ensemble Britten, Enescu and Purcell",
+   "first_seen": "initial"
+  },
+  {
+   "id": "da9a9b90c24f",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "London Jazz Orchestra – Kenny Wheeler’s Long Suite 2005",
+   "url": "https://www.vortexjazz.co.uk/event/london-jazz-orchestra-kenny-wheelers-long-suite-2005/",
+   "start": "2027-01-10",
+   "end": null,
+   "time": "15:30",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2019/12/Kenny-Wheeler-photo-Scott-Stroman.jpg",
+   "description": "<p>Trumpeter and composer Kenny Wheeler was a founder member of the London Jazz Orchestra, and the LJO celebrates his birthday with a performance of his Long Suite 2005.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -1786,6 +1968,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "a3e99cb37884",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Ninanda",
+   "url": "https://www.vortexjazz.co.uk/event/ninanda/",
+   "start": "2027-01-12",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Ninanda-HD-Vertical-scaled-e1796133473280.jpg",
+   "description": "<p>Ninanda is a collaboration between promising young musicians of the Parisian jazz scene Nina Gat and Ananda Brandão, a bright, gentle, and modern musical universe.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "273cab9211eb",
    "category": "lectures",
    "venue": "Royal Academy of Arts",
@@ -1884,6 +2080,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "386fe2f964a5",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "John Butcher & Caius Williams",
+   "url": "https://www.vortexjazz.co.uk/event/john-butcher-caius-williams/",
+   "start": "2027-01-13",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Caius-Williams-and-John-Butcher.jpeg",
+   "description": "<p>Caius Williams is a musician from London who plays the double bass, guitar, and bass guitar. John Butcher is a saxophonist whose work ranges through improvisation, his own compositions, multitracked pieces and explorations with feedback, unusual acoustics and non-concert locations.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "2cfbc04afaef",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -1937,6 +2147,20 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/v-NH9CPWMf9V2mOvXyXEq7YIRxw=/6880/width-600/.phpref50469sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_Ay6ewoF",
    "description": "Julia Fischer Quartet Dvořák, Haydn and Herrmann",
+   "first_seen": "initial"
+  },
+  {
+   "id": "0075e05911c8",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Yarde / Brice / Ibbetson",
+   "url": "https://www.vortexjazz.co.uk/event/yarde-brice-ibbetson/",
+   "start": "2027-01-14",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/10/Yarde-Brice-Ibbetson.jpeg",
+   "description": "<p>The YARDE / BRICE / IBBETSON Trio is a powerhouse contemporary jazz and free improvisation group based in the UK. Bringing together three individuals of distinct musical voices</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -2066,6 +2290,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "29c76e651f79",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Pigfoot",
+   "url": "https://www.vortexjazz.co.uk/event/pigfoot-3/",
+   "start": "2027-01-15",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Pigfoot.jpeg",
+   "description": "<p>Pigfoot was formed by Chris Batchelor in 2013 to play classic 1920’s New Orleans themes with an open and original improvised approach to the material.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "c603caf5859e",
    "category": "lectures",
    "venue": "National Gallery",
@@ -2161,6 +2399,20 @@
    "time": "17:30",
    "image": "https://admin.wigmore-hall.org.uk/images/Mv9-gsvavN-P2IB5Y9D5bVRFb5Q=/6887/width-600/.phpref51454sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_urAxcNw",
    "description": "Nash Ensemble Side by Side with Students from the Royal Academy of Music Beethoven and Now",
+   "first_seen": "initial"
+  },
+  {
+   "id": "966682f07c58",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Emma Rawicz PAINTBOX",
+   "url": "https://www.vortexjazz.co.uk/event/emma-rawicz-paintbox/",
+   "start": "2027-01-16",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2025/11/Emma-Rawicz-Quartet.jpeg",
+   "description": "<p>JazzFM’s UK Artist of the Year brings her fresh new album to The Vortex with a classic quartet line-up.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -2263,6 +2515,20 @@
    "time": "11:30",
    "image": "https://admin.wigmore-hall.org.uk/images/JPJK7hy10NX0cATBR-NkN8URkPA=/6881/width-600/.phpref54979sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_CcPty5T",
    "description": "Vision String Quartet; Bryan Cheng cello Schubert String Quintet",
+   "first_seen": "initial"
+  },
+  {
+   "id": "b980eeb4191d",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "MOPOMOSO: International Free Improvised Music – January 2027",
+   "url": "https://www.vortexjazz.co.uk/event/mopomoso-international-free-improvised-music-january-2027/",
+   "start": "2027-01-17",
+   "end": null,
+   "time": "14:00",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Mopomoso17th-Jan-2027.jpg",
+   "description": "<p>Doors 2:00 PM, Music 2:30 PM About An exciting afternoon of music of freely improvised music from Germany, Switzerland, Ukraine and the UK Phil Durrant (electric mandolin, electronics), Colin Somervell </p>\\n",
    "first_seen": "initial"
   },
   {
@@ -2431,6 +2697,20 @@
    "time": "19:45",
    "image": "https://cdn.royalacademy.org.uk/images/mtre6f49m45qcpj2c.jpg?width=800&ratio=4:3&format=auto",
    "description": "Discover how Modernism took shape around the world in the 20th century.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "090dcc8cc634",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Amigos Del Groove: the shared grooves sessions",
+   "url": "https://www.vortexjazz.co.uk/event/amigos-del-groove-the-shared-grooves-sessions-2/",
+   "start": "2027-01-19",
+   "end": null,
+   "time": "20:00",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Untitled-17-November-2023-at-17.58.44-1.jpeg",
+   "description": "<p>amigos del groove presents the second edition of shared grooves sessions, a listening experience centered in musical presence and creating a sonic community</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -2686,6 +2966,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "08e07084b764",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Echoes of Brazil: Brazilian Roots, Jazz Dialogues",
+   "url": "https://www.vortexjazz.co.uk/event/echoes-of-brazil-brazilian-roots-jazz-dialogues/",
+   "start": "2027-01-21",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Echoes-of-Brazil-Brazilian-Roots-Jazz-Dialogues.jpeg",
+   "description": "<p>Echoes of Brazil is a concert series celebrating the rich dialogue between Brazilian music, jazz and musical traditions from across the world.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "98fe338fb5c7",
    "category": "lectures",
    "venue": "The Wallace Collection",
@@ -2781,6 +3075,20 @@
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/9neOtBeFryAFsDGvImLw0rmfuYs=/6903/width-600/.phpref51562sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_NTGx2Bc",
    "description": "Barbara Hannigan soprano; Bertrand Chamayou piano Cage and Satie",
+   "first_seen": "initial"
+  },
+  {
+   "id": "8e2d50c94d12",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Amena",
+   "url": "https://www.vortexjazz.co.uk/event/amena/",
+   "start": "2027-01-22",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Amena.jpeg",
+   "description": "<p>Amena, a talented singer and songwriter born and raised in the vibrant city of Cairo, Egypt. Growing up, she soaked up the intricate rhythmic and melodic patterns of traditional Arabic music. </p>\\n",
    "first_seen": "initial"
   },
   {
@@ -2928,6 +3236,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "e1e31bc25036",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Ineza & Women’s Words, Sisters’ Stories",
+   "url": "https://www.vortexjazz.co.uk/event/ineza-womens-words-sisters-stories-3/",
+   "start": "2027-01-23",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Ineza-Womens-Words-Sisters-Stories.jpeg",
+   "description": "<p>Rwandan-born but brought up in Belgium, Ineza has firmly established herself as a powerful and expressive artist on the UK Jazz scene.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "611af37fd74b",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -3023,6 +3345,20 @@
    "time": "17:30",
    "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
    "description": "Join Dr. James Pilgrim as he unpacks the surprising cartography hidden inside Moretto da Brescia’s famous work.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "fe41c989fdce",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Calum Gourlay Big Band: Celebrating Burns Night",
+   "url": "https://www.vortexjazz.co.uk/event/calum-gourlay-big-band-celebrating-burns-night/",
+   "start": "2027-01-25",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2025/10/Calum-Gourlay-Big-Band.jpeg",
+   "description": "<p>Join Calum Gourlay’s big band for an unforgettable Burn’s Night celebration - featuring a band comprised of London’s thriving Scottish jazz community.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -3294,6 +3630,34 @@
    "first_seen": "2026-12-23T12:18:00+00:00"
   },
   {
+   "id": "16d68fedb477",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-jazz",
+   "title": "Ronnie Scott's 100th Birthday",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/ronnie-scotts-100th-birthday",
+   "start": "2027-01-28",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Ronnie%20and%20Sonny%20img352%20credit%20Freddy%20Warren%20%281%29.jpg.avif?itok=2QwY28S6",
+   "description": "Marking 100 years since the birth of Ronnie Scott, this major concert celebrates the life and musical legacy of the legendary saxophonist, bandleader and co-founder of Ronnie Scott’s Jazz Club.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "b94a4e732132",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Sokkyo",
+   "url": "https://www.vortexjazz.co.uk/event/sokkyo-2/",
+   "start": "2027-01-28",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Sokkyo-–-Album-Launch.jpeg",
+   "description": "<p>Sokkyo are a London-based four-piece redefining contemporary jazz through fearless improvisation, deep grooves and explosive live energy.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "2d930b36df52",
    "category": "lectures",
    "venue": "The Wallace Collection",
@@ -3368,6 +3732,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "68fb8716e465",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Marlon The Pannist",
+   "url": "https://www.vortexjazz.co.uk/event/marlon-the-pannist/",
+   "start": "2027-01-29",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Marlon-Koko-1-e1796136108572.jpg",
+   "description": "<p>Marlon Hibbert is an award-winning steelpan musician, composer, arranger, musical director, conductor and educator from South East London. His practice brings together Caribbean musical heritage, jazz, calypso and contemporary fusion, exploring the steelpan as both a culturally rooted instrument and a distinctive voice within new music.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "2da5db4a89e9",
    "category": "lectures",
    "venue": "Royal Academy of Arts",
@@ -3423,6 +3801,20 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "dc62a34a2e63",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Orlando Le Fleming Trio",
+   "url": "https://www.vortexjazz.co.uk/event/orlando-le-fleming-trio-2/",
+   "start": "2027-01-30",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Orlando-Le-Fleming-Trio.jpeg",
+   "description": "<p>His new trio is a paring down of the Romantic Funk project, focusing on the softer acoustic side, performing original music and beautiful renditions of standards shrouded in subtle rhythmic shifts.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -3560,6 +3952,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "ac28932775d3",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Lior Solomons-Wise Quartet",
+   "url": "https://www.vortexjazz.co.uk/event/lior-solomons-wise-quartet-2/",
+   "start": "2027-02-02",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Lior-EFGBW-03-10.5mb.jpeg",
+   "description": "<p>Pianist and Dankworth prize-winning composer Lior Solomons-Wise brings his quartet to the Vortex for an evening of captivating original music inspired by the expansive beauty of the natural world</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "8f2b643b20a4",
    "category": "lectures",
    "venue": "The Wallace Collection",
@@ -3585,6 +3991,20 @@
    "time": null,
    "image": null,
    "description": "Explore Jan van Eyck's groundbreaking portraits, the Ghent Altarpiece and his lasting influence in this three-week online art history course. From Wednesday, 3 February 2027, 3.30 - 5.30 pm. Available online only.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "e110dec835b7",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Challenger/Downes/Taylor/Edwards/Lisle",
+   "url": "https://www.vortexjazz.co.uk/event/challenger-downes-taylor-edwards-lisle/",
+   "start": "2027-02-03",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/ChallengerDownesTaylorEdwardsLisle.jpeg",
+   "description": "<p>The gig is part of a series of improvised nights upstairs and downstairs at the Vortex, which brings together some of the most unique improvising voices in Europe.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -3672,6 +4092,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "84cc617fee2f",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Corrie Dick Impossible Things",
+   "url": "https://www.vortexjazz.co.uk/event/corrie-dick-impossible-things-2/",
+   "start": "2027-02-05",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2025/11/Corrie-Dick-Impossible-Things.jpeg",
+   "description": "<p>At the rhythmic epicentre of innovative British jazz is Corrie Dick, a musician and composer specialising in euphoric, sonically-inventive drumming.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "5eac5cba37fb",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -3713,6 +4147,20 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "a606409bfe31",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Pete Wareham – Silver Birch",
+   "url": "https://www.vortexjazz.co.uk/event/pete-wareham-silver-birch/",
+   "start": "2027-02-06",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Pete-Wareham-Silver-Birch.jpeg",
+   "description": "<p>Heavy grooves colliding with anthemic improvisation, mind-bending rhythmic virtuosity, extended song forms and euphoric saxophone lines from Pete Wareham and co.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -3878,6 +4326,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "08f84a20075e",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Miles Spilsbury",
+   "url": "https://www.vortexjazz.co.uk/event/miles-spilsbury-2/",
+   "start": "2027-02-09",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/10/Miles-Spilsbury-.jpeg",
+   "description": "<p>Miles Spilsbury makes warm & expansive music, inspired by great improvising ensembles and drawing from fusion & new age worlds. His collaborators include Carlos Niño, Puma Blue, Nate Mercereau, Surya Botofasina & Gorse Panshawe as well as playing in The Physics House Band & Spirit Level.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "2228c7a22abd",
    "category": "concerts",
    "venue": "Philharmonia (Royal Festival Hall)",
@@ -3892,6 +4354,34 @@
    "first_seen": "initial"
   },
   {
+   "id": "ca0fb1ea5cd7",
+   "category": "concerts",
+   "venue": "St Martin-in-the-Fields",
+   "venue_id": "smitf",
+   "title": "Crypt Live: Jazz Dynamos - 70's and '80s Re-Imagined",
+   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
+   "start": "2027-02-10",
+   "end": null,
+   "time": "19:00",
+   "image": "",
+   "description": "",
+   "first_seen": "2026-12-28T09:24:35+00:00"
+  },
+  {
+   "id": "82cd5af5aec1",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-jazz",
+   "title": "Guildhall Big Band: The Music of Allan Ganley",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/guildhall-big-band-with-elaine-delmar",
+   "start": "2027-02-10",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/Elaine%20Delmar%201%202023%20%28credit%20Stephen%20Boffey%29.jpg.avif?itok=RTAxbpGg",
+   "description": "Matt Skelton leads Guildhall Big Band in a dynamic programme of music by legendary British drummer Allan Ganley, featuring multi-award-winning vocalist Elaine Delmar.",
+   "first_seen": "initial"
+  },
+  {
    "id": "4c2cd610066a",
    "category": "concerts",
    "venue": "LPO (Royal Festival Hall)",
@@ -3903,6 +4393,20 @@
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270210_Kakchun-Wong_c-Angie-Kremer-1.jpg",
    "description": "Book tickets for Strauss & Saint-Saëns in London with Kahchun Wong conducting Also sprach Zarathustra and Saint-Saëns’s thrilling ‘Organ’ Symphony.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "d2b503d9bc2a",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Simon Woolf presents “Young Masters”",
+   "url": "https://www.vortexjazz.co.uk/event/simon-woolf-presents-young-masters/",
+   "start": "2027-02-10",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Simon-Woolf-presents-22Young-Masters22.jpeg",
+   "description": "<p>Bassist Simon Woolf reflects on a five decade career in the company of some of the exceptional younger players he has met in the 2020s.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -4036,6 +4540,20 @@
    "first_seen": "2026-12-20T10:49:25+00:00"
   },
   {
+   "id": "3da0c4717af1",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Lukas DeRungs Quintet",
+   "url": "https://www.vortexjazz.co.uk/event/lukas-derungs-quintet-3/",
+   "start": "2027-02-11",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/DeRungs-Quintet-1-c-Daniel-Wetzel-low-res-scaled.jpg",
+   "description": "<p>Lukas DeRungs is an award winning pianist-composer hailing from Mannheim, Germany, whose inspiration ranges from contemporary jazz to renaissance choral music</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "cca8ca5366cd",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -4076,6 +4594,34 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "fb4e6d63169e",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Jure Pukl – ANALOG AI (Two Shows)",
+   "url": "https://www.vortexjazz.co.uk/event/jure-pukl-analog-ai/",
+   "start": "2027-02-12",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/11/Jure-Pukl-ANALOG-AI.jpeg",
+   "description": "<p>After making his highly praised albums \\'Broken Circles’ and ‘Melt’ (Whirlwind Recordings), Jure Pukl, one of Slovenia\\'s most acclaimed musicians performs at the club with his project Analog AI.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
+   "id": "e0a22933c930",
+   "category": "concerts",
+   "venue": "Cadogan Hall",
+   "venue_id": "cadogan",
+   "title": "The Vintage Explosion",
+   "url": "https://cadoganhall.com/whats-on/the-vintage-explosion-2027/",
+   "start": "2027-02-12",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "The Vintage Explosion brings rock 'n' roll, soul and rhythm and blues to Cadogan Hall, London on 12 February 2027.",
+   "first_seen": "2026-12-28T09:24:35+00:00"
   },
   {
    "id": "98af78f39200",
@@ -4160,6 +4706,20 @@
    "image": "https://images.lso.co.uk/uploads/2026/12/file-2-scaled.png?resize=150%2C150&gravity",
    "description": "Spanning almost two centuries of musical thought, this new programme from 12 Ensemble reflects on the shifting boundaries between old and new.",
    "first_seen": "2026-12-21T12:57:15+00:00"
+  },
+  {
+   "id": "80d793b0990b",
+   "category": "concerts",
+   "venue": "Cadogan Hall",
+   "venue_id": "cadogan",
+   "title": "The Clare Teal Collective",
+   "url": "https://cadoganhall.com/whats-on/the-clare-teal-collective/",
+   "start": "2027-02-13",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Clare Teal and special guests celebrate great songs, stellar musicians and swing on 13 February 2027 at Cadogan Hall, London.",
+   "first_seen": "2026-12-28T09:24:35+00:00"
   },
   {
    "id": "99a72fa56413",
@@ -4262,6 +4822,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "55f0334bb63b",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Y-OTIS",
+   "url": "https://www.vortexjazz.co.uk/event/y-otis/",
+   "start": "2027-02-17",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/11/Y-OTIS.jpeg",
+   "description": "<p><b>Doors Open 19:00, Music Starts 19:30 | </b>A hypnotic weave of fragments, loops, and grooves, always shifting and unpredictable, from some of Europe\\'s most distinctive improvisers.</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "5a8d9c83cd3c",
    "category": "concerts",
    "venue": "LPO (Royal Festival Hall)",
@@ -4317,6 +4891,20 @@
    "description": "Vladimir Jurowski conductor Rimsky-Korsakov Mlada Suite; Stravinsky Funeral Song, Op.5; The Rite of Spring",
    "source": "manual",
    "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "241977e5d5ec",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Harry Diplock",
+   "url": "https://www.vortexjazz.co.uk/event/harry-diplock/",
+   "start": "2027-02-18",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Harry-Diplock-Trio-91.jpg",
+   "description": "<p>Harry Diplock brings a distinctive voice to the world of guitar-led jazz. Combining melodic writing and virtuosic playing with a deep appreciation for the instrument’s rich traditions, the trio draws inspiration from the masters while developing a unique sound</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -4457,6 +5045,20 @@
    "time": "19:30",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "34bcd0d92267",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Nikki Yeoh & Rachel Musson",
+   "url": "https://www.vortexjazz.co.uk/event/nikki-yeoh-rachel-musson/",
+   "start": "2027-02-20",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Nikki-Yeoh-Rachel-Musson-.jpeg",
+   "description": "<p>Saxophonist Rachel Musson and pianist Nikki Yeoh share a longstanding musical friendship rooted in free improvisation, creative exploration and playful spontaneity. Drawing inspiration from birdsong, poetry and diverse musical traditions, their music moves between rolling grooves, turbulent blues, contemporary classical textures and spacious lyricism.</p>\\n",
    "first_seen": "initial"
   },
   {
@@ -4842,6 +5444,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "4077556201a8",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Matt Carmichael",
+   "url": "https://www.vortexjazz.co.uk/event/matt-carmichael-2/",
+   "start": "2027-03-03",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Matt-Carmichael-v2.jpeg",
+   "description": "<p>Part of a UK tour supporting the release of Matt\\'s latest album \\'Held in the Dark.\\'</p>\\n",
+   "first_seen": "initial"
+  },
+  {
    "id": "518b562606be",
    "category": "exhibitions",
    "venue": "National Gallery",
@@ -5070,6 +5686,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "1e545272d881",
+   "category": "concerts",
+   "venue": "St Martin-in-the-Fields",
+   "venue_id": "smitf",
+   "title": "Crypt Live: The Filthy Six - Jazz, Funk and Boogaloo",
+   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
+   "start": "2027-03-10",
+   "end": null,
+   "time": "19:00",
+   "image": "",
+   "description": "",
+   "first_seen": "2026-12-28T09:24:35+00:00"
+  },
+  {
    "id": "ac0894e8e8ee",
    "category": "concerts",
    "venue": "Southbank Centre · Queen Elizabeth Hall",
@@ -5231,6 +5861,20 @@
    "description": "Jack Sheen conductor Ligeti Melodien; Laure M Hiendl Chronochromatic Variations IV (UK premiere); Grisey Talea; Lisa Illean New work (World premiere)",
    "source": "manual",
    "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "a60c88f24d8b",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Smiodair",
+   "url": "https://www.vortexjazz.co.uk/event/smiodair/",
+   "start": "2027-03-12",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/08/Smiodair-ft.-Laura-Jurd.jpeg",
+   "description": "<p>Smiodair is an international quartet with roots that go back over twenty years. Drummer Dave Smith and saxophonist Robin Fincker went on to co-found the Loop Collective in London in 2005.</p>\\n",
    "first_seen": "initial"
   },
   {

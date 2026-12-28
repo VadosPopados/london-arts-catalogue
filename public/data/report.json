@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-28T09:18:15+00:00",
+ "updated": "2026-12-28T09:24:35+00:00",
  "venues": [
+  {
+   "venue": "606",
+   "links": 2,
+   "pages_ok": 2,
+   "no_date": 2,
+   "kept": 0,
+   "error": null,
+   "dropped": {},
+   "samples": [
+    "NODATE https://www.606club.co.uk/events/606-club-50th-anniversary-festival/",
+    "NODATE https://www.606club.co.uk/events/a-taste-of-the-606-club/"
+   ],
+   "seconds": 2
+  },
+  {
+   "venue": "barbican-jazz",
+   "links": 16,
+   "pages_ok": 16,
+   "no_date": 0,
+   "kept": 2,
+   "error": null,
+   "dropped": {
+    "no keyword": 13,
+    "excluded title": 1
+   },
+   "samples": [
+    "2027-01-28..None 19:30 Ronnie Scott's 100th Birthday",
+    "2027-02-10..None 19:00 Guildhall Big Band: The Music of Allan Ganley"
+   ],
+   "seconds": 10
+  },
   {
    "venue": "bm-events",
    "disabled": "blocked by Cloudflare bot check"
@@ -8,6 +39,27 @@
   {
    "venue": "british-museum",
    "disabled": "blocked by Cloudflare bot check"
+  },
+  {
+   "venue": "cadogan",
+   "links": 25,
+   "pages_ok": 25,
+   "no_date": 0,
+   "kept": 14,
+   "error": null,
+   "dropped": {
+    "past": 1,
+    "no keyword": 9,
+    "excluded title": 1
+   },
+   "samples": [
+    "2026-12-28..None 17:00 Swing Into Christmas",
+    "2027-01-17..None 19:00 Academy of St Martin in the Fields & Joshua Bell",
+    "2027-01-20..None 19:30 Royal Philharmonic Orchestra",
+    "2027-01-23..None 19:30 The Pink Singers",
+    "2027-01-24..None 15:00 The Benny Goodman Orchestra\u2019s famous 1938 Carnegie Hall Concert"
+   ],
+   "seconds": 39
   },
   {
    "venue": "dulwich",
@@ -38,19 +90,82 @@
    "disabled": "blocked by Cloudflare bot check"
   },
   {
+   "venue": "sjp",
+   "links": 9,
+   "pages_ok": 8,
+   "no_date": 2,
+   "kept": 3,
+   "error": null,
+   "dropped": {
+    "no keyword": 2
+   },
+   "samples": [
+    "NODATE https://www.sjp.org.uk/whats-on/weekday-morning-prayer/",
+    "NODATE https://www.sjp.org.uk/whats-on/sanctuary/",
+    "2026-12-28..None 13:10 Alexander Tristan Hermanto (piano) & Teresa Nonnato (cello)",
+    "2026-12-28..None 20:00 Chopin and Champagne at Christmas",
+    "2026-12-29..None 18:00 A Night at The Opera at Christmas (feat. Nessun Dorma)"
+   ],
+   "seconds": 8
+  },
+  {
+   "venue": "sjss",
+   "links": 35,
+   "pages_ok": 35,
+   "no_date": 0,
+   "kept": 15,
+   "error": null,
+   "dropped": {
+    "past": 20
+   },
+   "samples": [
+    "2026-12-30..None 19:30 London Parade Concert Series",
+    "2027-01-15..None  Smith Square Hall Concert",
+    "2027-01-16..None  Recomposed by Max Richter: Vivaldi Four Seasons",
+    "2027-01-17..None  Epiphanies",
+    "2027-01-21..None  Trio Rossetti"
+   ],
+   "seconds": 30
+  },
+  {
+   "venue": "smitf",
+   "links": 0,
+   "pages_ok": 289,
+   "no_date": 0,
+   "kept": 129,
+   "error": null,
+   "dropped": {},
+   "samples": [
+    "2027-06-03..None 19:00 12 Ensemble: Max Richter\u2019s Vivaldi Recomposed",
+    "2027-01-15..None 19:00 A Choral Celebration with Will Todd",
+    "2026-12-29..None 19:00 A Christmas Baroque by Candlelight",
+    "2027-01-02..None 19:00 A Viennese New Year by Candlelight",
+    "2027-05-25..None 19:30 Academy of St Martin in the Field and Eric Lu"
+   ],
+   "seconds": 3
+  },
+  {
    "venue": "southbank",
    "disabled": "blocked by Cloudflare bot check"
   },
   {
-   "venue": "va",
-   "links": 5,
-   "pages_ok": 5,
+   "venue": "vortex",
+   "links": 40,
+   "pages_ok": 40,
    "no_date": 0,
-   "kept": 5,
+   "kept": 38,
    "error": null,
-   "dropped": {},
-   "samples": [],
-   "seconds": 6
+   "dropped": {
+    "excluded title": 2
+   },
+   "samples": [
+    "2026-12-28..None 19:45 John Etheridge and Vimala Rowe",
+    "2027-01-10..None 15:30 London Jazz Orchestra \u2013 Kenny Wheeler\u2019s Long Suite 2005",
+    "2027-01-19..None 20:00 Amigos Del Groove: the shared grooves sessions",
+    "2027-01-21..None 19:45 Echoes of Brazil: Brazilian Roots, Jazz Dialogues",
+    "2027-02-03..None 19:45 Challenger/Downes/Taylor/Edwards/Lisle"
+   ],
+   "seconds": 33
   },
   {
    "venue": "warburg",
