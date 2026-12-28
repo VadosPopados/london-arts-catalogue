@@ -483,6 +483,32 @@ def to_json(ev):
     }
 
 
+MANUAL = Path(__file__).parent / "manual_events.json"
+
+
+def apply_manual(merged, old_by_id, old_venues, now):
+    """Merge hand-curated / web-searched exhibitions for venues that block scrapers."""
+    if not MANUAL.exists():
+        return
+    data = json.loads(MANUAL.read_text())
+    manual_venues = {e["venue_id"] for e in data.get("events", [])}
+    for k in [k for k, e in merged.items() if e.get("source") == "manual"]:
+        del merged[k]  # the file is the source of truth for its entries
+    for m in data.get("events", []):
+        ev = dict(m, time=m.get("time"), image=m.get("image"), description=m.get("description") or "")
+        ev["start"] = dt.date.fromisoformat(m["start"]) if m.get("start") else None
+        ev["end"] = dt.date.fromisoformat(m["end"]) if m.get("end") else None
+        if not (ev["start"] or ev["end"]) or not keep(ev, {"category": ev["category"]}):
+            continue
+        j = to_json(ev)
+        j["source"] = "manual"
+        j["checked"] = data.get("checked")
+        fallback = now if ev["venue_id"] in old_venues else "initial"
+        j["first_seen"] = old_by_id.get(j["id"], {}).get("first_seen", fallback)
+        merged[j["id"]] = j
+    return manual_venues
+
+
 def _tokens(t):
     return set(re.findall(r"[a-z]{3,}", t.lower())) - {"the", "and", "with", "concert", "orchestra", "london"}
 
@@ -550,6 +576,8 @@ def main():
     for e in old:  # venues not scraped this run (--only)
         if e["venue_id"] not in scraped_ids and (e.get("end") or e.get("start") or "9") >= TODAY.isoformat():
             merged[e["id"]] = e
+
+    apply_manual(merged, old_by_id, old_venues, now)
 
     # first ever run: don't flag everything as new
     if not old:

@@ -139,6 +139,7 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 1.2rem var(--pad) 4rem; 
 .venue { margin: 0; font-size: .84rem; color: var(--text-muted); }
 .venue .area { color: var(--text-muted); font-style: italic; }
 .dates { margin: 0; font-size: .86rem; font-weight: 500; }
+.checked { margin: 0; font-size: .72rem; color: var(--text-muted); font-style: italic; }
 .hook { margin: 0; font-size: .86rem; color: var(--text-muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .run { display: flex; align-items: center; gap: .6rem; }
 .run-bar { flex: 1; height: 3px; background: var(--border-subtle); position: relative; }

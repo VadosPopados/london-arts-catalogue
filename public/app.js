@@ -420,6 +420,7 @@ function exhCard(e, day) {
   if (e.area) meta.append(el("span", "sep", " · "), el("span", "area", e.area));
   body.append(meta);
   body.append(el("p", "dates num", runDates(e)));
+  if (e.source === "manual") body.append(el("p", "checked", `From the venue's site, checked ${e.checked ? fmtShort(e.checked) : "weekly"}`));
   const pb = progressBar(e); if (pb) body.append(pb);
   if (e.description) body.append(el("p", "hook", firstSentence(e.description)));
   const state = { day: defaultDay(e, day) };
