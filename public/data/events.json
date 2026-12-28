@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:13:06+00:00",
+ "updated": "2026-12-28T09:18:15+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -2192,6 +2192,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "e263ec73526c",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Royal Philharmonic Orchestra: Stravinsky’s The Firebird",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-16",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Vasily Petrenko conductor Eric Lu piano Butterworth A Shropshire Lad; Grieg Piano Concerto; Stravinsky The Firebird, Suite (1945)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "132e4458f193",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -2218,6 +2234,22 @@
    "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2026/10/Epiphanies-Image.png",
    "description": "",
    "first_seen": "2026-12-24T12:26:20+00:00"
+  },
+  {
+   "id": "feda3363beae",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "OAE TOTS",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-17",
+   "end": null,
+   "time": "10:30",
+   "image": null,
+   "description": "Join the OAE for a fun, interactive performance. For ages 2 – 5 and their grown-ups.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
   },
   {
    "id": "c29f39535832",
@@ -2766,6 +2798,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "0f997ca9041c",
+   "category": "concerts",
+   "venue": "Southbank Centre · Festival Hall",
+   "venue_id": "southbank",
+   "title": "OAE TOTS at LPO FUNharmonics",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-23",
+   "end": null,
+   "time": "10:15",
+   "image": null,
+   "description": "Join the OAE for a fun, interactive performance. For ages 2 – 5 and their grown-ups. Level 5 Function Room, Green Side, Royal",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "4786bb9765fb",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -2819,6 +2867,22 @@
    "time": "13:00",
    "image": "https://admin.wigmore-hall.org.uk/images/vfhDbijiaLIhy-zumygqEVSDfmE=/7085/width-600/.phpref57405sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_FhHJZKq",
    "description": "ECMA Showcase: Osimun Quartet Let the music speak",
+   "first_seen": "initial"
+  },
+  {
+   "id": "e83c384fc0fd",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Isabelle Demers: Bach, Stravinsky & Brahms",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-23",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Isabelle Demers organ Bach Canonic Variations on Vom Himmel hoch, da komm’ ich her, BWV.769; Stravinsky Gavotte with 2 variations from Pulcinella Suite arr. Demers for organ; Alkan Grand prélude in G minor, Op.66 No.4; Laurin Sweelinck Variations, Op.96; Peeters Toccata, fugue et hymne sur Ave maris stella, Op.28; Brahms 25 Variations and fugue on a theme by Handel, Op.24 arr. Laurin for organ",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -3200,6 +3264,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "db8a62054f2d",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Orchestra of the Age of Enlightenment: A Viennese House Party",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-28",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Matthew Truscott director, violin Jane Gower bassoon Mozart Menuetto from String Quartet in B flat, K.458 (Hunt); Overture, The Marriage of Figaro; Dittersdorf Symphony in C (The 4 Ages of the World); Vanhal Bassoon Concerto in C; Mozart Serenade in D, K.239 (Serenata notturna); Haydn Symphony No.101 (The Clock)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "1f9719497173",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -3256,6 +3336,38 @@
    "first_seen": "initial"
   },
   {
+   "id": "fa6a9e64f70d",
+   "category": "concerts",
+   "venue": "Southbank Centre · Purcell Room at Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Pavel Kolesnikov: Feldman’s Triadic Memories",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-29",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Pianist Pavel Kolesnikov takes on Morton Feldman’s expansive, hypnotic Triadic Memories in honour of the late composer’s centenary year.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "0005ba926323",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Chineke! Orchestra: Romeo and Juliet",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-29",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Stephanie Childress conductor Coleridge-Taylor Othello Suite, Op.79; Richard Thompson The Shadow of Dawn; Prokofiev Romeo and Juliet Suite",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "2da5db4a89e9",
    "category": "lectures",
    "venue": "Royal Academy of Arts",
@@ -3284,6 +3396,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "9eabe49641b1",
+   "category": "concerts",
+   "venue": "Southbank Centre · Hall",
+   "venue_id": "southbank",
+   "title": "Music in 12 Parts",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-30",
+   "end": null,
+   "time": "17:00",
+   "image": null,
+   "description": "Riot Ensemble Philip Glass Music in 12 Parts The Clore Ballroom, Level 2, Royal Festival",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "57aa8059a3de",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -3295,6 +3423,54 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "3690d4669a2f",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Brooklyn Rider: Quartets",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-31",
+   "end": null,
+   "time": "11:00",
+   "image": null,
+   "description": "Brooklyn Rider string quartet Philip Glass String Quartets: No.7; No.2 (Company); No.4 (Buczak) & No.3 (Mishima)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "a8825e0dceb3",
+   "category": "concerts",
+   "venue": "Southbank Centre · Purcell Room at Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Manchester Collective",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-31",
+   "end": null,
+   "time": "13:30",
+   "image": null,
+   "description": "Rylan Gleave vocals Programme includes: Traditional Kyrie eleison arr. Rylan Gleave; Philip Glass Part 1 from String Quartet No.1; Edmund Finnis String Quartet No.3 (Devotions); Rylan Gleave New work (London premiere); Philip Glass String Quartet No.5",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "58f486b2baa5",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Symphony No.15",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-01-31",
+   "end": null,
+   "time": "17:00",
+   "image": null,
+   "description": "Hear the UK premiere of Philip Glass’ Lincoln Symphony in this grand finale of our Philip Glass at 90 celebrations. Its libretto draws on speeches and writings by Abraham Lincoln, and is sung by baritone Davóne Tines.",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -3510,6 +3686,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "09cbddfd25d6",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "London Sinfonietta: Across Generations – Birtwistle’s Silbury Air",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-02-05",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Geoffrey Paterson conducts the UK premiere of Zygmunt Krauze’s Concertino for piano and orchestra and the world premiere of a work by Andrzej Ojczenasz. Also hear two London Sinfonietta commissions: Charlotte Bray’s Reflections in Time and Birtwistle’s Silbury Air, inspired by Wiltshire’s ancient man-made hill.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "99b3eba809a8",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -3538,6 +3730,38 @@
    "first_seen": "initial"
   },
   {
+   "id": "486dfd7bd264",
+   "category": "concerts",
+   "venue": "Southbank Centre · Purcell Room at Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "The Hermes Experiment: The Migration of Birds",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-02-06",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Dive into the phenomenon of avian migration. This event pieces together narration and photography from ornithologist Peter Holden, animations by Andy Holden and a live score by The Hermes Experiment. Featuring music by Abel Selaocoe and Élisabeth Jacquet de La Guerre, along with the sounds of birdsong.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "7c9ae58d90f4",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Unclassified Live with the BBC Concert Orchestra",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-02-06",
+   "end": null,
+   "time": "20:00",
+   "image": null,
+   "description": "André de Ridder conducts the BBC Concert Orchestra in the latest edition of their genrebending concert series. Presented by BBC Radio 3’s Elizabeth Alker.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "5427cdaec2eb",
    "category": "concerts",
    "venue": "Philharmonia (Royal Festival Hall)",
@@ -3549,6 +3773,22 @@
    "time": "15:00",
    "image": null,
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "56e0a575f597",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Corinthian Orchestra: Mahler Symphony No.9",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-02-07",
+   "end": null,
+   "time": "18:00",
+   "image": null,
+   "description": "Michael Seal conductor Mahler Symphony No.9",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -3619,6 +3859,22 @@
    "time": "19:30",
    "image": null,
    "description": "The RPO begins its Beethoven 200 series with the Emperor Concerto, Elizabeth Sombart and Symphony No. 8 on 9 February 2027.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "d3edb8e734b2",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "John Williams at 95: Star Wars at 50",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-02-09",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "To mark legendary Hollywood composer John Williams’ 95th birthday, hear excerpts from films including Star Wars and Close Encounters of the Third Kind, plus the UK premiere of his Viola Concerto, performed by Antoine Tamestit. With the Philharmonia Orchestra, conducted by Caleb Young.",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -3705,6 +3961,22 @@
    "time": "12:30",
    "image": "https://images.lso.co.uk/uploads/2026/03/261126-Mahan-Esfahani-masthead-C-Alex-Kozobolis-3.jpg?resize=150%2C150&gravity",
    "description": "An opportunity to see world-class harpsichordist Mahan Esfahani in a solo recital at LSO St Luke's.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "91b72914c054",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Philharmonia Chamber Players: Steve Reich at 90",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-02-11",
+   "end": null,
+   "time": "18:00",
+   "image": null,
+   "description": "Paul Stoneman percussion Tom Edwards percussion Owen Gunnell percussion Adrian Spillett percussion David Meseguer Royo percussion Jacob Brown percussion Philip Moore piano Siwan Rhys piano Steve Reich 6 Marimbas; Dance patterns for 2 pianos, 2 vibraphones & 2 xylophones; Drumming – Part 1 for 4 pairs of tuned bongo drums",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -3946,6 +4218,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "88563e65273d",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Mitsuko Uchida: Haydn, Mozart & Schubert",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-02-16",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Mitsuko Uchida piano Haydn Variations in F minor, Hob. XVII/6 (Un piccolo divertimento); Schoenberg 6 Little pieces, Op.19; Mozart Rondo in A minor, K.511; György Kurtág Márta ligaturája; Schubert Piano Sonata in A, D.959",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "9ec743eeb28e",
    "category": "lectures",
    "venue": "National Gallery",
@@ -4013,6 +4301,22 @@
    "time": "19:00",
    "image": "https://images.lso.co.uk/uploads/2026/03/270218-Alisa-Weilerstein-masthead.jpg?resize=150%2C150&gravity",
    "description": "Elgar's intimate, introspective Cello Concerto and Tchaikovsky's intense, emotional Fifth Symphony with conductor Sir Antonio Pappano and soloist Alisa Weilerstein.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "17124ffa5e16",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Orchestra of the Age of Enlightenment: The Rite of Spring",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-02-18",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Vladimir Jurowski conductor Rimsky-Korsakov Mlada Suite; Stravinsky Funeral Song, Op.5; The Rite of Spring",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -4254,6 +4558,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "469c277bbe8c",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Nemanja Radulović & Devil’s Trills",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-02-25",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Violinist Nemanja Radulović leads Devil’s Trills, the ensemble he founded two decades ago, in a programme spanning virtuoso showpieces, lyrical favourites and cinematic melodies, from Bach, Brahms and Tchaikovsky to Prokofiev, Morricone, and Gardel’s irresistible tango, Por una cabeza.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "41679188b1d9",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -4391,6 +4711,22 @@
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270227_Louise-Alder_c-Will-Alder.jpg",
    "description": "Book tickets for Fauré’s Requiem in London as Edward Gardner and the London Philharmonic Choir celebrate 80 years with music of remembrance, hope and transcendence.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "d5c724020785",
+   "category": "concerts",
+   "venue": "Southbank Centre · Festival Hall",
+   "venue_id": "southbank",
+   "title": "Philharmonia Debates... What Makes a Classic? Part 1",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-02-28",
+   "end": null,
+   "time": "13:00",
+   "image": null,
+   "description": "Why does some music last for centuries while other works disappear from view? This debate explores how great music earns its place in history. Level 5 Function Room, Green Side, Royal",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -4688,6 +5024,38 @@
    "first_seen": "initial"
   },
   {
+   "id": "cb39422bd87b",
+   "category": "concerts",
+   "venue": "Southbank Centre · Purcell Room at Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Double Bill: Jean Rondeau Sisyphus",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-07",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Harpsichordist Jean Rondeau asks you to leave expectations behind and listen to what happens when centuries-old written music becomes the bedrock for an outpouring of improvisation. Through loops and ritornello, musical fragments emerge, repeat and transform as Rondeau moves freely between the written and the unexpected.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "3735f4dfb699",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall Foyer",
+   "venue_id": "southbank",
+   "title": "UNDR",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-07",
+   "end": null,
+   "time": "20:30",
+   "image": null,
+   "description": "Jean Rondeau and percussionist Tancrède D Kummer use Bach’s Goldberg Variations as a framework for improvisation, exploring how musical objects might inhabit a space, and the tensions and connections that emerge between them.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "2f998cb10a3f",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -4699,6 +5067,22 @@
    "time": "18:00",
    "image": "https://images.lso.co.uk/uploads/2026/03/230602-LSO-Discovery-FLTC.-Low-res.-Credit-Tom-Lovatt-1.jpg-50-scaled.jpg?resize=150%2C150&gravity",
    "description": "Milton Mermikides, Professor of Music at Gresham College, gives a free, one-hour lecture on music.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "ac0894e8e8ee",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Orchestra of the Age of Enlightenment: St John Passion",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-10",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "John Butt conductor Nick Pritchard Evangelist Raoul Steffani Christ Hilary Cronin soprano Helen Charlston mezzo-soprano Hugo Hymas tenor Florian Störtz bass-baritone Choir of the Age of Enlightenment Bach St John Passion (performed in German with English surtitles)",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -4743,6 +5127,22 @@
    "time": "12:30",
    "image": "https://images.lso.co.uk/uploads/2026/04/Kaleidoscope-11-March-scaled.jpg?resize=150%2C150&gravity",
    "description": "Kaleidoscope Chamber Collective play works by Suk and Taneyev in a BBC Radio 3 Concert at LSO St Luke's.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "9f4d07e3d805",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Royal Philharmonic Society Awards 2027",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-11",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Rub shoulders with the stars and discover inspiring artists at one of classical music’s biggest awards nights. Featuring live music from the BBC Concert Orchestra.",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -4802,6 +5202,38 @@
    "first_seen": "initial"
   },
   {
+   "id": "0dbbc2ba7bf6",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Víkingur Ólafsson: Debussy, Glass & Rameau",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-12",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Pianist Víkingur Ólafsson uncovers unexpected connections across three centuries of music. The programme sets Debussy’s shimmering soundscapes and Rameau’s elegant dances against the hypnotic patterns of Philip Glass.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "6b957231cb98",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "London Sinfonietta: Patterns in Time – Ligeti’s Melodien",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-12",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Jack Sheen conductor Ligeti Melodien; Laure M Hiendl Chronochromatic Variations IV (UK premiere); Grisey Talea; Lisa Illean New work (World premiere)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "9285db74feca",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -4830,6 +5262,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "6620ba1e207c",
+   "category": "concerts",
+   "venue": "Southbank Centre · Festival Hall",
+   "venue_id": "southbank",
+   "title": "OAE TOTS at LPO FUNharmonics: Storytime Tots",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-13",
+   "end": null,
+   "time": "10:15",
+   "image": null,
+   "description": "Build a musical story together with the musicians of the Orchestra of the Age of Enlightenment... one sound, tune and twist at a time! For ages 2 – 5. Level 5 Function Room, Green Side, Royal",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "d4288ce6832d",
    "category": "concerts",
    "venue": "LPO (Royal Festival Hall)",
@@ -4844,6 +5292,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "b664887768e6",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Chineke! Orchestra: Jupiter Symphony",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-13",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Anthony Parnther conductor Elena Urioste violin Martines Symphony in C; Bologne (Chevalier de Saint-Georges) Violin Concerto in D, Op.2 No.2; Nneka Cummins New work (World premiere); Mozart Symphony No.41 (Jupiter)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "793e5e242edf",
    "category": "concerts",
    "venue": "Philharmonia (Royal Festival Hall)",
@@ -4855,6 +5319,38 @@
    "time": "15:00",
    "image": null,
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "d1c70670a7ba",
+   "category": "concerts",
+   "venue": "Southbank Centre · Purcell Room at Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Ruby Hughes & United Strings of Europe",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-14",
+   "end": null,
+   "time": "16:00",
+   "image": null,
+   "description": "Singer Ruby Hughes and the United Strings of Europe perform works by women composers that celebrate natural beauty. The programme includes music by Lili and Nadia Boulanger, Alma Mahler, Deborah Pritchard, Joanna Marsh, Rhian Samuel and Errollyn Wallen, featuring newly commissioned arrangements.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "a08da8292938",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Julia Fischer & Yulianna Avdeeva: Beethoven",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-14",
+   "end": null,
+   "time": "18:00",
+   "image": null,
+   "description": "Julia Fischer violin Yulianna Avdeeva piano Handel Violin Sonata in F, Op.1 No.12; Respighi Violin Sonata in B minor; Beethoven Violin Sonata in A, Op.47 (Kreutzer)",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -5082,6 +5578,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "0537f66aeba6",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Royal Philharmonic Orchestra: Rachmaninov Symphonic Dances",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-21",
+   "end": null,
+   "time": "15:00",
+   "image": null,
+   "description": "Vasily Petrenko conductor Bertrand Chamayou piano Tchaikovsky Fantasy Overture, Romeo and Juliet; Saint-Saëns Piano Concerto No.2; Rachmaninov Symphonic Dances",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "80170155e4fa",
    "category": "lectures",
    "venue": "National Gallery",
@@ -5152,6 +5664,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "05cae756eb27",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Philharmonia Chamber Players: Two Octets",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-25",
+   "end": null,
+   "time": "18:00",
+   "image": null,
+   "description": "Philharmonia Chamber Players Fabrizio Falasca violin Rebecca Chan violin Joonas Pekonen violin Eunsley Park violin Scott Dickinson viola Ella Rundle cello Richard Birchall cello Shostakovich 2 Pieces (Prelude & Scherzo) for string octet, Op.11; Mendelssohn Octet in E flat, Op.20",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "d8c35469c272",
    "category": "concerts",
    "venue": "Philharmonia (Royal Festival Hall)",
@@ -5177,6 +5705,22 @@
    "time": null,
    "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Sonia_Boyce_2027_programme_lead_image.width-600.jpg",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "328e602a5604",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "The Bach Choir: St Matthew Passion",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-26",
+   "end": null,
+   "time": "14:30",
+   "image": null,
+   "description": "Florilegium David Hill conductor Ed Lyon Evangelist James Platt Christ Carolyn Sampson soprano Reginald Mobley countertenor Benjamin Hulett tenor Gareth Brynmor John bass London Youth Choir Bach St Matthew Passion (performed in English)",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -5233,6 +5777,22 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "825efad16a04",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Brahms’ Ein deutsches Requiem with Barts Choir",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-03-31",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Royal Philharmonic Orchestra Ivor Setterfield conductor Wagner Overture, Tannhäuser; Finzi Lo, the full, final sacrifice, Op.26; Brahms Ein deutsches Requiem",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -5362,6 +5922,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "7e574c58f83a",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "LPO Showcase: Crisis Creates",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-04-07",
+   "end": null,
+   "time": "18:00",
+   "image": null,
+   "description": "Celebrate music’s power as Crisis UK members – all adults who have experienced homelessness – perform music they have devised with London Philharmonic Orchestra musicians.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "57b44cfbb4b6",
    "category": "concerts",
    "venue": "LSO (Barbican)",
@@ -5415,6 +5991,22 @@
    "time": "12:30",
    "image": "https://images.lso.co.uk/uploads/2026/03/270408-Aris-Quartett-Oliver-Borchert-2.jpg?resize=150%2C150&gravity",
    "description": "Aris String Quartet plays Beethoven string quartets in a series of BBC Radio 3 Concerts at LSO St Luke's.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "5b01265947ce",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Philharmonia Chamber Players: Beethoven & Shaw",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-04-08",
+   "end": null,
+   "time": "18:00",
+   "image": null,
+   "description": "Rebecca Chan violin David López Ibáñez violin Cameron Campbell viola Silvestrs Kalniņš cello Beethoven String Quartet in A minor, Op.132; Caroline Shaw Valencia for string quartet",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -5516,6 +6108,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "b93bd793ebdf",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "The National Youth Orchestra with Carlos Miguel Prieto",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-04-09",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Carlos Miguel Prieto conductor Gabriela Ortiz Revolución diamantina – ballet for 8 voices & orchestra; Shostakovich Symphony No.11 in G minor (The Year 1905)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "37c2347d8807",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -5541,6 +6149,22 @@
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270410_Christiane-Karg_c-Gisela-Schenker.jpg",
    "description": "Book tickets for Schumann’s Das Paradies und die Peri in London with Edward Gardner, Christiane Karg and the London Philharmonic Choir.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "28a2850ea25b",
+   "category": "concerts",
+   "venue": "Southbank Centre · Festival Hall",
+   "venue_id": "southbank",
+   "title": "Philharmonia Debates... What Makes a Classic? Part 2",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-04-11",
+   "end": null,
+   "time": "13:00",
+   "image": null,
+   "description": "What transforms a great piece of music into a true classic? A panel explores the factors that influence how certain works become timeless. Level 5 Function Room, Green Side, Royal",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -5600,6 +6224,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "397f58d15820",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Kantorow, Petrova & Friends: MusikFest",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-04-15",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Alexandre Kantorow piano Liya Petrova violin Charlotte Saluste-Bridoux violin Lise Berthaud viola Paul Zientara viola Victor Julien-Laferrière cello Aurélien Pascal cello Liszt Variations on a theme of Bach ‘Weinen, Klagen’ for piano, S.180; Tchaikovsky Souvenir de Florence for string sextet, Op.70; Bach Siciliano from Flute Sonata, BWV.1031 arr. Kempff for piano; Debussy Sonata in G minor for vio",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "d6c6766b1e34",
    "category": "concerts",
    "venue": "Sinfonia Smith Square",
@@ -5625,6 +6265,22 @@
    "time": "13:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "90f78392bf0f",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Orchestra of the Age of Enlightenment: Vivaldi for Many",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-04-16",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Go beyond the Baroque composer’s most familiar works at this all-Vivaldi programme, where solo concertos and vibrant concerti con molti strumenti give wings to the collective virtuosity of the OAE. Directed by Steven Devine from the harpsichord.",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -5667,6 +6323,22 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "85ab963a95fa",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Lucas Debargue: Beethoven, Gershwin & Liszt",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-04-18",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Lucas Debargue piano Scarlatti Selection of sonatas; Beethoven Sonata in C sharp minor, Op.27 No.2 (Quasi una fantasia – Moonlight); Liszt Ballade No.2 in B minor, S.171; Lucas Debargue Etude No.12 (20 Concert Variations and Finale on Summertime from Gershwin’s Porgy and Bess)",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -5866,6 +6538,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "77cbb4e4fee5",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall Foyer",
+   "venue_id": "southbank",
+   "title": "Manchester Collective: Night Works",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-04-30",
+   "end": null,
+   "time": "20:00",
+   "image": null,
+   "description": "We’re plunged into 90s club life through the lens of Manchester film-maker Graham Hector, in a show featuring Steve Reich’s punchy Double Sextet alongside works by Hannah Peel and Jacob Samuel.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "28285ad416a9",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -5922,6 +6610,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "de722b780573",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Elisabeth Leonskaja Plays Schubert",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-05-07",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Elisabeth Leonskaja piano Schubert 3 Piano pieces, D.946; Fantasy in C, D.760 (Wandererfantasie); Sonata in B flat, D.960",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "841dabcc402f",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -5947,6 +6651,38 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "241233d48902",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Chineke! Orchestra: Florence Price Piano Concerto",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-05-08",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Thomas Wilkins conductor Michelle Cann piano Dvořák Suite in A, Op.98 (American) arr. for orchestra; Price Piano Concerto in D minor (in 1 movement); Still Symphony No.4 (Autochthonous)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "d0c83e2f7c8e",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "London Sinfonietta: Knussen & Hosokawa",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-05-09",
+   "end": null,
+   "time": "15:00",
+   "image": null,
+   "description": "The afternoon begins with young musicians joining the London Sinfonietta for a world premiere. After a discussion exploring the day’s music, hear Oliver Knussen’s O Hototogisu!, and the UK premiere of Toshio Hosokawa’s chamber opera The Maiden from the Sea. Christian Karlsen conducts.",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -6034,6 +6770,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "9c9777245ea1",
+   "category": "concerts",
+   "venue": "Southbank Centre · Purcell Room at Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Solem Quartet: Industry",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-05-14",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Solem Quartet traces Britain’s industrial story through music, from pastoral folk songs to Britten, Missy Mazzoli and Julia Wolfe. Interwoven with archive recordings and new works by William Marsey, the programme celebrates the labour, hardship and community at the heart of industry.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "25fd99ca5b31",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -6048,6 +6800,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "dc81c8263caf",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Sibelius 3 with the BBC Concert Orchestra",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-05-15",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Anna-Maria Helsing conductor Emil Jonason clarinet Arnold 4 Scottish Dances, Op.59; Sibelius Symphony No.3 in C; Emmy Lindström Clarinet Concerto (At the hills of Hampstead Heath); Jimmy López Umbra from Symphony No.4 (Eclipse) (UK premiere)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "1617b1aa879a",
    "category": "exhibitions",
    "venue": "The Courtauld",
@@ -6059,6 +6827,22 @@
    "time": null,
    "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
    "description": "Join us for this book launch and panel discussion, celebrating Dr Jessica Barker and Dr Ed Krčma’s new book 'Living by the Rule: Contemporary Art meets the Medieval Monastery' (Lund Humphries, 2026), published to coincide with a major exhibition at the Sainsbury Centre in Norwich (May-Oct 2026).",
+   "first_seen": "initial"
+  },
+  {
+   "id": "f7b7d319f7b5",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Orchestra of the Age of Enlightenment: Deeper and Deeper Still",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-05-16",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Tenor Mark Padmore and soprano Carolyn Sampson join the OAE for an evening of arias and duets by Handel from Alexander Balus; Esther; Jephtha; Joseph and his Brethren; L’Allegro; Rodelinda; Tamerlano and Teseo.",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -6190,6 +6974,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "91d8d5796d04",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Royal Philharmonic Orchestra: Ravel Daphnis et Chloé",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-05-25",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Vasily Petrenko conductor Abigail Fenna viola Johannes Moser cello Philharmonia Chorus Strauss Don Quixote; Ravel Daphnis et Chloé (complete ballet score)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "c31fa480e1dc",
    "category": "exhibitions",
    "venue": "The Courtauld",
@@ -6232,6 +7032,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "c90c5249c6f4",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "The Bach Choir: Celebration – Life, Love & London",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-05-27",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Philharmonia Orchestra David Hill conductor Elizabeth Watts soprano London Youth Choir Richard Blackford Birthday Ode: Villanelle of the chapel bells (World premiere); Elgar Overture, Cockaigne (In London Town); Vaughan Williams Fantasia on a theme by Thomas Tallis; Parry Blest pair of sirens; Vaughan Williams Overture, The Wasps; Jonathan Dove New work (World premiere)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "f6fada4d83b2",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -6243,6 +7059,22 @@
    "time": "13:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "f95a486da045",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Manchester Collective: WEATHER",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-05-28",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Manchester Collective takes you on a haunting journey through four threatened landscapes, from rainforest and desert to glacier and sunken town. Michael Gordon’s Weather for string orchestra and electronics, Chris Watson’s field recordings and Carlos Casas’ panoramic films reveal a world transformed by extreme weather.",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -6386,6 +7218,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "b6d851cf6cbb",
+   "category": "concerts",
+   "venue": "Southbank Centre · Festival Hall",
+   "venue_id": "southbank",
+   "title": "OAE TOTS at LPO FUNharmonics: Tots with No Rules!",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-05",
+   "end": null,
+   "time": "10:15",
+   "image": null,
+   "description": "What happens when musicians do things differently? Discover how breaking the rules can create amazing music with the Orchestra of the Age of Enlightenment. For ages 2 – 5. Level 5 Function Room, Green Side, Royal",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "de0b1e7f91e5",
    "category": "concerts",
    "venue": "LPO (Royal Festival Hall)",
@@ -6425,6 +7273,54 @@
    "time": null,
    "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
    "description": "Join us for a symposium accompanying Paper Castle, an exhibition of contemporary art at Strawberry Hill House exploring artifice and the architecture of visual deception. Bringing together scholars, curators and artists, the symposium will consider how contemporary interventions can unsettle and deconstruct historic spaces, alongside themes of Gothic Revival, material deception and the politics…",
+   "first_seen": "initial"
+  },
+  {
+   "id": "025996d40ea0",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Opera North: Wagner’s Tristan and Isolde",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-06",
+   "end": null,
+   "time": "16:00",
+   "image": null,
+   "description": "Orchestra of Opera North Antony Hermus conductor John Matthew Myers Tristan Wendy Bryn Harmer Isolde Chorus of Opera North Wagner Tristan und Isolde – opera in 3 acts (performed in German with English surtitles)",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "79cb3daad14f",
+   "category": "concerts",
+   "venue": "Southbank Centre · Purcell Room at Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Sean Shibe & Aidan O’Rourke: Lùban",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-09",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Traditional folk tunes, early music and works by John Cage meet the world premiere of violinist Aidan O’Rourke’s Rota Fortunae, which he performs with lutenist Sean Shibe at this concert.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "da4fa7cfc1b9",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Chineke! Orchestra: Farewell Symphony",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-09",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Julian Azkoul director, violin Programme includes: Adolphus Hailstork Sonata da chiesa; Haydn Symphony No.45 (Farewell)",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -6626,6 +7522,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "9a660aecb3cd",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Philip Glass at 90: James McVinnie & Maki Namekawa",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-24",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "James McVinnie organ Maki Namekawa piano Philip Glass Distant figure (Passacaglia) for piano; The Poet Acts for piano; Dance No.4 for organ; Etudes Nos.11 & 20 for piano; Mad rush for organ",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "0a0e3bfcc8b2",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -6670,6 +7582,70 @@
    "first_seen": "initial"
   },
   {
+   "id": "9cc30121e177",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Double Bill: Barokksolistene The Dancers’ Brew",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-25",
+   "end": null,
+   "time": "20:00",
+   "image": null,
+   "description": "Violinist Bjarte Eike and Barokksolistene join forces with Mamelukk Dance Company in a joyous blend of early music and dance, drawing on Nordic and British folk traditions. Choreographed by Silje Onstad Hålien.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "a3adbdfa60bf",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall Foyer",
+   "venue_id": "southbank",
+   "title": "Nordic Ceilidh",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-25",
+   "end": null,
+   "time": "21:45",
+   "image": null,
+   "description": "Come together for an evening of communal dancing as Bjarte Eike and Barokksolistene play Nordic and Celtic folk tunes, served with anecdotes and storytelling. In true ceilidh style, each dance is demonstrated and called, so everyone can join in.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "aa2a0fc67a12",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "OAE TOTS: Full of Surprises",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-26",
+   "end": null,
+   "time": "10:30",
+   "image": null,
+   "description": "Musicians from the Orchestra of the Age of Enlightenment reveal what Haydn has hidden in his symphonies. There’s everything from clocks to horses – with the odd surprise thrown in too. For ages 2 – 5.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "bef38ba831d2",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Brodsky Quartet: Beethoven – Now, Then & Forever",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-26",
+   "end": null,
+   "time": "15:00",
+   "image": null,
+   "description": "Marking 200 years since his death, the Brodsky Quartet performs early, middle and late string quartets by Beethoven, alongside companion pieces by Bach and Karen Tanaka.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "8ec0bd2a92b2",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -6681,6 +7657,38 @@
    "time": "19:00",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "7e80c7c0784f",
+   "category": "concerts",
+   "venue": "Southbank Centre · Royal Festival Hall",
+   "venue_id": "southbank",
+   "title": "Verdi Requiem: Royal Philharmonic Concert Orchestra",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-26",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "James Morgan conductor Elinor Rolfe Johnson soprano Kathryn Rudge mezzo-soprano Thomas Elwin tenor James Platt bass Ealing Choral Society Brighton Festival Chorus Verdi Requiem",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "dda14bf64205",
+   "category": "concerts",
+   "venue": "Southbank Centre · Queen Elizabeth Hall",
+   "venue_id": "southbank",
+   "title": "Jean Rondeau & OAE: Poulenc Concert Champêtre",
+   "url": "https://www.southbankcentre.co.uk/whats-on/classical-music",
+   "start": "2027-06-27",
+   "end": null,
+   "time": "19:00",
+   "image": null,
+   "description": "Orchestra of the Age of Enlightenment Corinna Niemeyer conductor Jean Rondeau harpsichord Programme includes: Poulenc Concert champêtre for harpsichord & orchestra",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
