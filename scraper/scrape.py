@@ -483,17 +483,20 @@ def to_json(ev):
     }
 
 
-MANUAL = Path(__file__).parent / "manual_events.json"
+MANUAL_FILES = [Path(__file__).parent / "manual_events.json",   # weekly web-searched exhibitions
+                Path(__file__).parent / "southbank_guide.json"]  # Southbank season guide import
 
 
 def apply_manual(merged, old_by_id, old_venues, now):
     """Merge hand-curated / web-searched exhibitions for venues that block scrapers."""
-    if not MANUAL.exists():
-        return
-    data = json.loads(MANUAL.read_text())
-    manual_venues = {e["venue_id"] for e in data.get("events", [])}
     for k in [k for k, e in merged.items() if e.get("source") == "manual"]:
-        del merged[k]  # the file is the source of truth for its entries
+        del merged[k]  # the files are the source of truth for their entries
+    for f in MANUAL_FILES:
+        if f.exists():
+            _apply_manual_file(json.loads(f.read_text()), merged, old_by_id, old_venues, now)
+
+
+def _apply_manual_file(data, merged, old_by_id, old_venues, now):
     for m in data.get("events", []):
         ev = dict(m, time=m.get("time"), image=m.get("image"), description=m.get("description") or "")
         ev["start"] = dt.date.fromisoformat(m["start"]) if m.get("start") else None
@@ -502,11 +505,10 @@ def apply_manual(merged, old_by_id, old_venues, now):
             continue
         j = to_json(ev)
         j["source"] = "manual"
-        j["checked"] = data.get("checked")
+        j["checked"] = data.get("checked") or data.get("imported")
         fallback = now if ev["venue_id"] in old_venues else "initial"
         j["first_seen"] = old_by_id.get(j["id"], {}).get("first_seen", fallback)
         merged[j["id"]] = j
-    return manual_venues
 
 
 def _tokens(t):
@@ -529,7 +531,11 @@ def dedupe_cross_venue(merged):
                     continue
                 ta, tb = _tokens(a["title"]), _tokens(b["title"])
                 if ta and tb and len(ta & tb) / min(len(ta), len(tb)) >= 0.5:
-                    drop.add(b["id"] if b["venue_id"] in ORCHESTRAS else a["id"])
+                    # keep the listing with a real event page: drop guide imports first, then orchestra copies
+                    if a.get("source") == "manual" or b.get("source") == "manual":
+                        drop.add(a["id"] if a.get("source") == "manual" else b["id"])
+                    else:
+                        drop.add(b["id"] if b["venue_id"] in ORCHESTRAS else a["id"])
     return {k: v for k, v in merged.items() if k not in drop}
 
 

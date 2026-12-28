@@ -108,7 +108,10 @@ venues' own pages (press coverage as a fallback); you can edit it by hand too. N
 events page loads with JavaScript, and Courtauld events from its WordPress API.
 Gresham College is paused: its listing is built in the browser from a source we
 haven't found, and its series pages only list past lectures. Southbank's
-classical programme is partly covered via the LPO and Philharmonia sites.
+classical programme comes from its season guide PDFs, imported with
+`scraper/import_southbank.py` into `scraper/southbank_guide.json` (re-run it when
+a new guide comes out); LPO and Philharmonia listings of the same concert win
+because they link to the real event page.
 
 ## Local development
 
