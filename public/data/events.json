@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:24:35+00:00",
+ "updated": "2026-12-28T14:14:25+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -904,20 +904,6 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
-   "id": "01c41050c93c",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Alexander Tristan Hermanto (piano) & Teresa Nonnato (cello)",
-   "url": "https://www.sjp.org.uk/whats-on/alexander-tristan-hermanto-piano-teresa-nonnato-cello/",
-   "start": "2026-12-28",
-   "end": null,
-   "time": "13:10",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/11/IMG_0349.png",
-   "description": "Monday 28 December 1.10pm Alexander Tristan Hermanto, born in Yogyakarta, Indonesia, in 2007, has studied piano since he was five years old.",
-   "first_seen": "2026-12-27T11:46:40+00:00"
-  },
-  {
    "id": "5e8f3b53e7cf",
    "category": "concerts",
    "venue": "Cadogan Hall",
@@ -950,13 +936,13 @@
    "category": "concerts",
    "venue": "Wigmore Hall",
    "venue_id": "wigmore",
-   "title": "Ed Lyon tenor; Iain Farrington piano",
+   "title": "Cancelled: Ed Lyon tenor; Iain Farrington piano",
    "url": "https://www.wigmore-hall.org.uk/whats-on/202612281930",
    "start": "2026-12-28",
    "end": null,
    "time": "19:30",
    "image": "https://admin.wigmore-hall.org.uk/images/30ACFmGeqW6R6Nuoy6qe1dA9MS0=/6637/width-600/.phpref58427sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_79fxwoV",
-   "description": "Ed Lyon tenor; Iain Farrington piano Bridge, Britten, Coward and more",
+   "description": "Cancelled: Ed Lyon tenor; Iain Farrington piano Bridge, Britten, Coward and more",
    "first_seen": "initial"
   },
   {
@@ -1000,6 +986,20 @@
    "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/JP-Ekins-Photo-scaled.jpg",
    "description": "Monday 28 December 8pm Lose yourself in total immersion of Chopin’s glorious piano masterpieces by candlelight with a complimentary glass of pre-concert champagne reception.",
    "first_seen": "2026-12-28T09:24:35+00:00"
+  },
+  {
+   "id": "3da1feac8b58",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "Visit the Conservatory",
+   "url": "https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory",
+   "start": "2026-12-29",
+   "end": null,
+   "time": null,
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2017-08/0955-HDR%20Conservatory%2C%20Barbican%20Centre%2C%20CREDIT%20Max%20Colson.jpg.avif?itok=Moh1pDbn",
+   "description": "Visit the second biggest Conservatory in London and explore our hidden tropical oasis.",
+   "first_seen": "2026-12-28T14:14:25+00:00"
   },
   {
    "id": "fe74807f387a",
@@ -1392,6 +1392,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/7P7xkTFdPoQxZDIlnsTli_AKDlE=/7108/width-600/.phpref54927sizewb2extjpgpage1alternative-1watermarkedknoattachtruevaccess_k_5sJJSmY",
    "description": "Explore Ensemble; Lotte Betts-Dean mezzo-soprano Feldman, Laure M Hiendl, Lisa Illean and Sivan Eldar",
    "first_seen": "initial"
+  },
+  {
+   "id": "0f1794031950",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Vortex Jam with Rick Simpson",
+   "url": "https://www.vortexjazz.co.uk/event/vortex-jam-with-rick-simpson-2/",
+   "start": "2027-01-03",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2024/12/vortex-jam.jpg",
+   "description": "<p><b>Doors Open 19:45, Music Starts 20:15 | </b> A weekly session on Sunday evenings, hosted by four of London’s finest: guitarist Nick Costley-White, Trumpeter Sean Gibbs, pianist Rick Simpson and tenor saxophonists and Riley Stone-Lonergan, each one hosting one session on rotation.</p>\\n",
+   "first_seen": "2026-12-28T14:14:25+00:00"
   },
   {
    "id": "e0b23e194628",
@@ -2386,6 +2400,20 @@
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-04/1_SO_Night_Tracks_YELLOW%20%281%29.png.avif?itok=-E1OWQ-e",
    "description": "The benefits of music for mental and physical health and an introduction to events in Total Immersion: Music for Wellbeing, with special guests to be announced.",
    "first_seen": "2026-12-24T12:26:20+00:00"
+  },
+  {
+   "id": "17b7c6b16c54",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "Total Immersion: Music for Wellbeing",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/total-immersion-music-for-wellbeing-words-and-music-live",
+   "start": "2027-01-16",
+   "end": null,
+   "time": "14:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Adjoa%20Andoh%201920x1080.jpg.avif?itok=6GUhZvzJ",
+   "description": "Words and Music Live – with Adjoa Andoh and musicians from the Guildhall School of Music & Drama.",
+   "first_seen": "2026-12-28T14:14:25+00:00"
   },
   {
    "id": "36b76c2e0a7b",
