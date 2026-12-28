@@ -31,6 +31,8 @@ CLASSICAL_KEYWORDS = [
     "rachmaninoff", "elgar", "debussy", "ravel", "strauss", "dvořák", "dvorak", "sibelius", "shostakovich",
     "prokofiev", "stravinsky", "verdi", "puccini", "monteverdi", "purcell", "britten", "vaughan williams",
     "holst", "planets", "four seasons", "candlelit", "carols", "lunchtime concert", "classical",
+    # jazz is included too
+    "jazz", "big band", "bebop", "swing", "saxophon", "trumpet", "blues",
 ]
 
 ART_KEYWORDS = [
@@ -138,13 +140,12 @@ VENUES = [
          listings=["https://www.stmartin-in-the-fields.org/whats-on/"],
          spektrix="https://tickets.stmartin-in-the-fields.org/stmartininthefields",
          spektrix_filter={"attribute_Category": "Music"},
-         exclude_title=r"\b(service|eucharist|evensong|worship|mass|tour|workshop|quiz|cafe|crypt club|jazz)\b"),
+         exclude_title=r"\b(service|eucharist|evensong|worship|mass|tour|workshop|quiz|cafe|crypt club)\b"),
     dict(id="sjss", name="Sinfonia Smith Square", category="concerts",
          listings=["https://www.sinfoniasmithsq.org.uk/", "https://www.sinfoniasmithsq.org.uk/whats-on/",
                    "https://www.sinfoniasmithsq.org.uk/whats-on/lunchtime-concerts/",
                    "https://www.sinfoniasmithsq.org.uk/whats-on/christmas-festival/"],
-         link=r"sinfoniasmithsq\.org\.uk/event/[a-z0-9-]+/?$",
-         exclude_title=r"jazz"),
+         link=r"sinfoniasmithsq\.org\.uk/event/[a-z0-9-]+/?$"),
     dict(id="sjp", name="St James's Piccadilly", category="concerts",
          listings=["https://www.sjp.org.uk/whats-on/", "https://www.sjp.org.uk/whats-on/?_filter=concerts"],
          link=r"sjp\.org\.uk/whats-on/[a-z0-9-]+/?$",
@@ -164,6 +165,20 @@ VENUES = [
          link=r"philharmonia\.co\.uk/whats-on/[a-z0-9-]+/?$",
          exclude=r"/whats-on/(page|category|20\d\d)",
          require_location=r"Royal Festival Hall|Queen Elizabeth Hall|Southbank Centre|Purcell Room", max_events=120),
+
+    # -------------------------------------------------------------- jazz (concerts tab)
+    dict(id="vortex", name="Vortex Jazz Club", category="concerts",
+         listings=["https://www.vortexjazz.co.uk/", "https://www.vortexjazz.co.uk/events/list/",
+                   "https://www.vortexjazz.co.uk/events/list/page/2/", "https://www.vortexjazz.co.uk/events/list/page/3/"],
+         link=r"vortexjazz\.co\.uk/event/[a-z0-9-]+/?$", max_events=120),
+    dict(id="606", name="606 Club", category="concerts",
+         listings=["https://www.606club.co.uk/whats-on/", "https://www.606club.co.uk/"],
+         link=r"606club\.co\.uk/(events|whats-on)/[a-z0-9-]+/?$",
+         exclude=r"/whats-on/(page|category)|fulham-palace", max_events=120),
+    dict(id="barbican-jazz", name="Barbican", category="concerts",
+         listings=["https://www.barbican.org.uk/whats-on/contemporary-music"],
+         link=r"barbican\.org\.uk/whats-on/20\d\d/event/[a-z0-9-]+/?$",
+         keywords=["jazz", "big band", "bebop", "saxophon", "trumpet"]),
 
     # ------------------------------------------------------------------ lectures
     dict(id="gresham", name="Gresham College", category="lectures",

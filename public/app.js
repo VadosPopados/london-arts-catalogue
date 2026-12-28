@@ -30,15 +30,17 @@ const AREA = {
   whitechapel: "Whitechapel", "barbican-art": "Barbican", "barbican-music": "Barbican", lso: "Barbican",
   wallace: "Marylebone", wigmore: "Marylebone", dulwich: "Dulwich", "kings-gallery": "Westminster",
   cadogan: "Chelsea", sjss: "Westminster", gresham: "Holborn",
+  vortex: "Dalston", "606": "Chelsea", "barbican-jazz": "Barbican", "ronnie-scotts": "Soho",
 };
 const GENRES = [
+  ["jazz", "Jazz", /\b(jazz|bebop|big band|swing|blues|ronnie scott|vortex jazz|606 club|pizza ?express)/i],
   ["orchestral", "Orchestral", /\b(orchestra|symphon|philharmon|concerto|sinfonia|lso|lpo|conductor)/i],
   ["opera", "Opera", /\b(opera|aria|libretto|semi-staged)/i],
   ["baroque", "Baroque", /\b(baroque|bach|handel|vivaldi|monteverdi|purcell|telemann|consort|harpsichord|messiah|corelli|rameau)/i],
   ["chamber", "Chamber", /\b(quartet|quintet|trio|sextet|octet|chamber|ensemble)\b/i],
   ["recital", "Recital", /\b(recital|piano|pianist|violin|cello|viola|guitar|soprano|mezzo|tenor|baritone|organ)\b/i],
 ];
-const genreOf = (e) => (GENRES.find(([, , re]) => re.test(`${e.title} ${e.description}`)) || [null])[0];
+const genreOf = (e) => (GENRES.find(([, , re]) => re.test(`${e.title} ${e.description} ${e.venue}`)) || [null])[0];
 const isFree = (e) => /\bfree\b(?![- ]?(standing|flow))/i.test(`${e.title} ${e.description}`);
 
 /* ------------------------------------------------------------------ dates */
