@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:46:40+00:00",
+ "updated": "2026-12-28T09:13:06+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -55,6 +55,22 @@
    "time": null,
    "image": "http://designmuseum.org//image/89fe1606-4291-492b-930e-042c71229a47?width=1920?width=240&height=240",
    "description": "PLATFORM is an annual display dedicated to showcasing contemporary design practice. Opening in February 2026, the second edition in the series will present the fascinating work of designer Simone Brewster.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "9fcf443da2a5",
+   "category": "exhibitions",
+   "venue": "The King's Gallery",
+   "venue_id": "kings-gallery",
+   "title": "Queen Elizabeth II: Her Life in Style",
+   "url": "https://www.rct.uk/event/queen-elizabeth-ii-her-life-in-style",
+   "start": "2026-04-10",
+   "end": "2027-04-18",
+   "time": null,
+   "image": null,
+   "description": "Extended to 18 April 2027.",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -184,6 +200,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "8680c5822af9",
+   "category": "exhibitions",
+   "venue": "British Museum",
+   "venue_id": "british-museum",
+   "title": "The Bayeux Tapestry",
+   "url": "https://www.britishmuseum.org/exhibitions/bayeux-tapestry",
+   "start": "2026-09-10",
+   "end": "2027-07-11",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "3bd167ddc42f",
    "category": "exhibitions",
    "venue": "The Wallace Collection",
@@ -237,6 +269,22 @@
    "time": null,
    "image": "https://cdn.royalacademy.org.uk/images/mspy1rdx22vb4tsyes.jpg?width=800&ratio=4:3&format=auto",
    "description": "Dame Barbara Rae DBE RA has travelled extensively across the globe, visiting places as far as the Arctic and Antarctica in search of inspiration.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "3878516cbbe2",
+   "category": "exhibitions",
+   "venue": "British Museum",
+   "venue_id": "british-museum",
+   "title": "Korea",
+   "url": "https://www.britishmuseum.org/exhibitions/korea",
+   "start": "2026-10-01",
+   "end": "2027-01-31",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -408,6 +456,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "9652dbcc90e4",
+   "category": "exhibitions",
+   "venue": "British Museum",
+   "venue_id": "british-museum",
+   "title": "Multiplied wonders: Italian Renaissance woodcuts",
+   "url": "https://www.britishmuseum.org/exhibitions/multiplied-wonders-italian-renaissance-woodcuts",
+   "start": "2026-10-08",
+   "end": "2027-03-21",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "917a8805e25e",
    "category": "exhibitions",
    "venue": "The Courtauld",
@@ -433,6 +497,22 @@
    "time": null,
    "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Juergen_Teller_Young_Pink_Kate_London_1998_Jue.width-600.jpg",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "5291d09aeeab",
+   "category": "exhibitions",
+   "venue": "National Portrait Gallery",
+   "venue_id": "npg",
+   "title": "Tim Walker's Fairyland: Love and Legends",
+   "url": "https://www.npg.org.uk/whats-on/exhibitions",
+   "start": "2026-10-08",
+   "end": "2027-01-31",
+   "time": null,
+   "image": null,
+   "description": "Closes in January 2027; exact closing day not yet confirmed.",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -576,6 +656,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "3b1b0882ba89",
+   "category": "exhibitions",
+   "venue": "Dulwich Picture Gallery",
+   "venue_id": "dulwich",
+   "title": "Hokusai: Thirty-six Views of Mount Fuji from the Iuchi Collection",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-thirty-six-views-of-mt-fuji-from-the-iuchi-collection/",
+   "start": "2026-10-20",
+   "end": "2027-01-17",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "712330b17561",
    "category": "exhibitions",
    "venue": "V&A South Kensington",
@@ -604,6 +700,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "130d0990cef9",
+   "category": "exhibitions",
+   "venue": "National Portrait Gallery",
+   "venue_id": "npg",
+   "title": "Taylor Wessing Photo Portrait Prize 2026",
+   "url": "https://www.npg.org.uk/whats-on/exhibitions",
+   "start": "2026-10-28",
+   "end": "2027-01-31",
+   "time": null,
+   "image": null,
+   "description": "Closes in January 2027; exact closing day not yet confirmed.",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "be18c48de24e",
    "category": "exhibitions",
    "venue": "British Library",
@@ -615,6 +727,22 @@
    "time": null,
    "image": "https://british-library.transforms.svdcdn.com/production/Exhibitions/conquest_normans_holding-webpage.jpg?w=1200&h=628&q=100&auto=format&fit=crop&dm=1782732293&s=d317e12f6b4cf80ca3fb2fc7db1660fd",
    "description": "Beyond the battlefield lies a story of ambition, upheaval and reinvention. Spanning the generations before and after 1066, this exhibition traces the impac",
+   "first_seen": "initial"
+  },
+  {
+   "id": "41196b03ae5a",
+   "category": "exhibitions",
+   "venue": "Dulwich Picture Gallery",
+   "venue_id": "dulwich",
+   "title": "Charlie Mackesy: The Boy, the Mole, the Fox, the Horse… and You",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
+   "start": "2026-11-03",
+   "end": "2027-02-07",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -730,6 +858,38 @@
    "first_seen": "initial"
   },
   {
+   "id": "132df5da46dd",
+   "category": "exhibitions",
+   "venue": "Hayward Gallery",
+   "venue_id": "hayward",
+   "title": "Andrius Arutiunian: They Tried to Count Us",
+   "url": "https://www.southbankcentre.co.uk/whats-on/andrius-arutiunian-they-tried-to-count-us/",
+   "start": "2026-11-24",
+   "end": "2027-03-07",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
+   "id": "24841e11711f",
+   "category": "exhibitions",
+   "venue": "Hayward Gallery",
+   "venue_id": "hayward",
+   "title": "Nan Goldin: You Never Did Anything Wrong",
+   "url": "https://www.southbankcentre.co.uk/whats-on/nan-goldin-you-never-did-anything-wrong/",
+   "start": "2026-11-24",
+   "end": "2027-03-14",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "12c88dc038ca",
    "category": "exhibitions",
    "venue": "Tate Britain",
@@ -742,132 +902,6 @@
    "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Art_Now_Clara_Hastrup_lead_image.width-600.jpg",
    "description": "",
    "first_seen": "2026-12-21T12:57:15+00:00"
-  },
-  {
-   "id": "ea1cf4da4bd2",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Visit the Conservatory",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory",
-   "start": "2026-12-27",
-   "end": null,
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2017-08/0955-HDR%20Conservatory%2C%20Barbican%20Centre%2C%20CREDIT%20Max%20Colson.jpg.avif?itok=Moh1pDbn",
-   "description": "Visit the second biggest Conservatory in London and explore our hidden tropical oasis.",
-   "first_seen": "2026-12-21T12:57:15+00:00"
-  },
-  {
-   "id": "14cd298f6d2b",
-   "category": "exhibitions",
-   "venue": "Design Museum",
-   "venue_id": "design-museum",
-   "title": "Dwellings, Rehomed",
-   "url": "https://designmuseum.org/exhibitions-and-displays/dwellings-rehomed",
-   "start": "2026-12-27",
-   "end": null,
-   "time": "10:00",
-   "image": "http://designmuseum.org//image/0954687d-0b48-4924-ae2d-db167c6a7dbb?width=1920?width=240&height=240",
-   "description": "Visit our garden and explore a vibrant collection of birdhouses by some of London’s most innovative designers. Responding to the challenge of reimagining the humble birdhouse, the display brings together a feast of materials, shapes and concepts. Each creates a space for our feathered friends to live in, and for humans to reflect upon.",
-   "first_seen": "2026-12-27T11:46:40+00:00"
-  },
-  {
-   "id": "2e0493ce4606",
-   "category": "exhibitions",
-   "venue": "Design Museum",
-   "venue_id": "design-museum",
-   "title": "Future Observatory: The Stone Demonstrator",
-   "url": "https://designmuseum.org/exhibitions-and-displays/future-observatory-the-stone-demonstrator",
-   "start": "2026-12-27",
-   "end": null,
-   "time": "10:00",
-   "image": "http://designmuseum.org//image/ce3a2b13-700e-4e12-b397-8ceabf17d234?width=1920?width=240&height=240",
-   "description": "An off-site installation from the Design Museum’s Future Observatory research programme. The Stone Demonstrator is a low-carbon construction prototype, which puts pre-tensioned stone building techniques to the test. Please note, this installation is not hosted at the Design Museum. It is located at Empress Place, at the Earls Court Development site.",
-   "first_seen": "2026-12-27T11:46:40+00:00"
-  },
-  {
-   "id": "fc36f32bd528",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Leon McCawley piano",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612271130",
-   "start": "2026-12-27",
-   "end": null,
-   "time": "11:30",
-   "image": "https://admin.wigmore-hall.org.uk/images/cq1s_J95M9BS6qemfct2vIwAObg=/7202/width-600/.phpref56364sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_WXUcXaf",
-   "description": "Leon McCawley piano Beethoven, Fanny Mendelssohn and Grieg",
-   "first_seen": "initial"
-  },
-  {
-   "id": "44126fb50515",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "The Planets",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/raymond-gubbay-the-planets",
-   "start": "2026-12-27",
-   "end": null,
-   "time": "15:00",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/BAR25%201500x800_PL.jpg.avif?itok=SO_uss3I",
-   "description": "A Celestial Journey Through Sound and Symphony",
-   "first_seen": "initial"
-  },
-  {
-   "id": "218a9a05ad46",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "The Nutcracker Suite at Christmas by Candlelight",
-   "url": "https://www.sjp.org.uk/whats-on/the-nutcracker-suite-at-christmas-by-candlelight/",
-   "start": "2026-12-27",
-   "end": null,
-   "time": "18:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/xmas-tree-scaled.jpg",
-   "description": "Sunday 27 December 6pm Nothing captures the magic of Christmas quite like Tchaikovsky’s Nutcracker Suite, performed by the exceptional Piccadilly Sinfonietta.",
-   "first_seen": "2026-12-25T12:11:27+00:00"
-  },
-  {
-   "id": "428518ccdbf5",
-   "category": "concerts",
-   "venue": "St Martin-in-the-Fields",
-   "venue_id": "smitf",
-   "title": "Christmas Classics by Candlelight",
-   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
-   "start": "2026-12-27",
-   "end": null,
-   "time": "19:00",
-   "image": "",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "b28f90bc9eac",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Leonore Piano Trio",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612271930",
-   "start": "2026-12-27",
-   "end": null,
-   "time": "19:30",
-   "image": "https://admin.wigmore-hall.org.uk/images/uSr3S02dmhiliOl8LFSBvSc2Pfc=/6636/width-600/.phpref52947sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_8DhKbE6",
-   "description": "Leonore Piano Trio Brahms, Huw Watkins and R Schumann",
-   "first_seen": "initial"
-  },
-  {
-   "id": "9a051c93d2c8",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Rhapsody in Blue at Christmas",
-   "url": "https://www.sjp.org.uk/whats-on/rhapsody-in-blue-at-christmas-3/",
-   "start": "2026-12-27",
-   "end": null,
-   "time": "20:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/10/piano_candles1_square.png",
-   "description": "Sunday 27 December 8pm Join sensational concert pianist Martin Cousin in a breathtaking rendition of Rhapsody in Blue and other classics.",
-   "first_seen": "2026-12-25T12:11:27+00:00"
   },
   {
    "id": "01c41050c93c",
@@ -3334,6 +3368,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "7ad8428be799",
+   "category": "exhibitions",
+   "venue": "Dulwich Picture Gallery",
+   "venue_id": "dulwich",
+   "title": "Jacqueline Marval: When in Paris",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/jacqueline-marval/",
+   "start": "2027-02-02",
+   "end": "2027-05-09",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "8f2b643b20a4",
    "category": "lectures",
    "venue": "The Wallace Collection",
@@ -3611,6 +3661,22 @@
    "time": null,
    "image": "https://www.wallacecollection.org/media/images/image-c50e20b7-b4f4-4cd7-8690-8d1a.2e16d0ba.fill-720x720.jpg",
    "description": "Join audio-describer Karly Allen for a guided exploration of the Wallace Collection's Great Gallery.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "fca698053105",
+   "category": "exhibitions",
+   "venue": "National Portrait Gallery",
+   "venue_id": "npg",
+   "title": "Peter Blake: Pop Art Life",
+   "url": "https://www.npg.org.uk/whats-on/exhibitions",
+   "start": "2027-02-11",
+   "end": "2027-05-23",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -4647,6 +4713,22 @@
    "time": "19:30",
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270310_Renee-Fleming_c-Andrew-Eccles.jpg",
    "description": "Book tickets for Renée Fleming in London as the legendary soprano joins the London Philharmonic Orchestra at the Royal Festival Hall. Also featuring Dvořák’s New World Symphony.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "d74798900c87",
+   "category": "exhibitions",
+   "venue": "National Portrait Gallery",
+   "venue_id": "npg",
+   "title": "Mary Cassatt: Radical Impressionist",
+   "url": "https://www.npg.org.uk/whats-on/exhibitions",
+   "start": "2027-03-11",
+   "end": "2027-06-13",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -6078,6 +6160,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "c682ba0b2b18",
+   "category": "exhibitions",
+   "venue": "Dulwich Picture Gallery",
+   "venue_id": "dulwich",
+   "title": "David Shrigley",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/david-shrigley/",
+   "start": "2027-05-25",
+   "end": "2027-09-05",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "6ccc186b2612",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -6512,6 +6610,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "64e38d2e613a",
+   "category": "exhibitions",
+   "venue": "National Portrait Gallery",
+   "venue_id": "npg",
+   "title": "Herbert Smith Freehills Kramer Portrait Award 2027",
+   "url": "https://www.npg.org.uk/whats-on/exhibitions",
+   "start": "2027-06-24",
+   "end": "2027-10-10",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "0a0e3bfcc8b2",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -6523,6 +6637,22 @@
    "time": "19:30",
    "image": "",
    "description": "",
+   "first_seen": "initial"
+  },
+  {
+   "id": "423b8773a8e0",
+   "category": "exhibitions",
+   "venue": "The King's Gallery",
+   "venue_id": "kings-gallery",
+   "title": "Royal Jewellery: From Coronations to Keepsakes",
+   "url": "https://www.rct.uk/collection/exhibitions/royal-jewellery-from-coronations-to-keepsakes",
+   "start": "2027-06-25",
+   "end": "2028-03-19",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
@@ -6666,6 +6796,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "1d78fb05d85c",
+   "category": "exhibitions",
+   "venue": "National Portrait Gallery",
+   "venue_id": "npg",
+   "title": "100 Writers",
+   "url": "https://www.npg.org.uk/whats-on/exhibitions",
+   "start": "2027-07-15",
+   "end": "2027-09-12",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "e3062f2ca2b6",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -6806,6 +6952,22 @@
    "first_seen": "initial"
   },
   {
+   "id": "6ec9eeb9b0fe",
+   "category": "exhibitions",
+   "venue": "Dulwich Picture Gallery",
+   "venue_id": "dulwich",
+   "title": "Anwar Jalal Shemza: A Circle, A Square, A Puzzle",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/anwar-shemza/",
+   "start": "2027-09-21",
+   "end": "2028-01-16",
+   "time": null,
+   "image": null,
+   "description": "",
+   "source": "manual",
+   "checked": "2026-12-28",
+   "first_seen": "initial"
+  },
+  {
    "id": "aae6676e564a",
    "category": "exhibitions",
    "venue": "The Courtauld",
@@ -6859,6 +7021,22 @@
    "time": "11:00",
    "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/10/HQ29-LB22099P_TBC_2025_high_quality.jpeg",
    "description": "Discover Lisa Brice’s new exhibition at Serpentine, bringing together new and existing paintings that challenge traditional representations of women in art history.",
+   "first_seen": "initial"
+  },
+  {
+   "id": "8e1bbd6c1340",
+   "category": "exhibitions",
+   "venue": "National Portrait Gallery",
+   "venue_id": "npg",
+   "title": "Frank Auerbach",
+   "url": "https://www.npg.org.uk/whats-on/exhibitions",
+   "start": "2027-10-14",
+   "end": null,
+   "time": null,
+   "image": null,
+   "description": "Closing date not yet announced.",
+   "source": "manual",
+   "checked": "2026-12-28",
    "first_seen": "initial"
   },
   {
