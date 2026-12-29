@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:14:25+00:00",
+ "updated": "2026-12-29T13:30:12+00:00",
  "venues": [
   {
    "venue": "606",
@@ -13,7 +13,7 @@
     "NODATE https://www.606club.co.uk/events/606-club-50th-anniversary-festival/",
     "NODATE https://www.606club.co.uk/events/a-taste-of-the-606-club/"
    ],
-   "seconds": 68
+   "seconds": 3
   },
   {
    "venue": "barbican-art",
@@ -30,22 +30,21 @@
     "2025-02-10..2027-01-01  Concrete and Clay",
     "2026-10-28..2027-01-30  Relaxed View of Robert Ryman: The Real Thing"
    ],
-   "seconds": 9
+   "seconds": 10
   },
   {
    "venue": "barbican-jazz",
-   "links": 16,
-   "pages_ok": 16,
+   "links": 14,
+   "pages_ok": 14,
    "no_date": 0,
-   "kept": 2,
+   "kept": 1,
    "error": null,
    "dropped": {
-    "no keyword": 13,
+    "no keyword": 12,
     "excluded title": 1
    },
    "samples": [
-    "2027-01-28..None 19:30 Ronnie Scott's 100th Birthday",
-    "2027-02-10..None 19:00 Guildhall Big Band: The Music of Allan Ganley"
+    "2027-01-28..None 19:30 Ronnie Scott's 100th Birthday"
    ],
    "seconds": 12
   },
@@ -60,11 +59,11 @@
    "samples": [
     "2026-12-29..None  Visit the Conservatory",
     "2027-01-15..None 19:30 Beatrice Rana in Recital",
-    "2026-12-28..None 19:30 The Best of John Williams",
     "2026-12-29..None 19:30 Beethoven\u2019s Ninth",
-    "2026-12-30..None 14:30 The Glenn Miller Orchestra"
+    "2026-12-30..None 14:30 The Glenn Miller Orchestra",
+    "2026-12-30..None 19:30 Rachmaninov\u2019s 2nd Piano Concerto"
    ],
-   "seconds": 12
+   "seconds": 13
   },
   {
    "venue": "bm-events",
@@ -85,7 +84,7 @@
    "samples": [
     "2026-10-30..2027-06-20  Conquest: The Making of Norman England"
    ],
-   "seconds": 33
+   "seconds": 23
   },
   {
    "venue": "british-museum",
@@ -96,21 +95,20 @@
    "links": 25,
    "pages_ok": 25,
    "no_date": 0,
-   "kept": 14,
+   "kept": 13,
    "error": null,
    "dropped": {
-    "past": 1,
-    "no keyword": 9,
-    "excluded title": 1
+    "past": 3,
+    "no keyword": 9
    },
    "samples": [
-    "2026-12-28..None 17:00 Swing Into Christmas",
     "2027-01-17..None 19:00 Academy of St Martin in the Fields & Joshua Bell",
     "2027-01-20..None 19:30 Royal Philharmonic Orchestra",
     "2027-01-23..None 19:30 The Pink Singers",
-    "2027-01-24..None 15:00 The Benny Goodman Orchestra\u2019s famous 1938 Carnegie Hall Concert"
+    "2027-01-24..None 15:00 The Benny Goodman Orchestra\u2019s famous 1938 Carnegie Hall Concert",
+    "2027-01-25..None 19:30 Odyssey Festival Orchestra"
    ],
-   "seconds": 42
+   "seconds": 40
   },
   {
    "venue": "courtauld",
@@ -134,8 +132,8 @@
    "kept": 31,
    "error": null,
    "dropped": {
-    "excluded title": 1,
-    "past": 60,
+    "excluded title": 2,
+    "past": 59,
     "multi-day talk": 2
    },
    "samples": [
@@ -145,7 +143,7 @@
     "2027-03-17..None 17:30 The Statue of St. Maurice in Magdeburg: Figuring Sanctity in a Thirtee",
     "2027-01-21..None 17:30 Cacao Trade, Coconuts, and the Art of Drinking Chocolate"
    ],
-   "seconds": 54
+   "seconds": 66
   },
   {
    "venue": "design-museum",
@@ -203,7 +201,7 @@
     "2027-01-27..None 19:30 Hilary Hahn plays Mozart",
     "2027-02-06..None 19:30 Beethoven & Tchaikovsky"
    ],
-   "seconds": 96
+   "seconds": 57
   },
   {
    "venue": "lso",
@@ -258,7 +256,7 @@
     "2027-01-12..None  Art and ambition: Power and patronage in early modern Europe",
     "2027-01-13..None 14:30 The 14 Holy Helpers"
    ],
-   "seconds": 38
+   "seconds": 39
   },
   {
    "venue": "npg",
@@ -280,7 +278,7 @@
     "2027-01-28..None 05:30 Cartographies of Repair: Fragmented and Inherited Archives",
     "2027-02-19..None 10:00 Drawing as Knowledge: Space and Place"
    ],
-   "seconds": 6
+   "seconds": 5
   },
   {
    "venue": "philharmonia",
@@ -300,7 +298,7 @@
     "2027-02-11..None 19:30 Beethoven 1 & Reich's Desert Music",
     "2027-01-04..None 10:00 St Pauls Bedford: Fellow Lunchtime Recital"
    ],
-   "seconds": 176
+   "seconds": 177
   },
   {
    "venue": "royal-academy",
@@ -319,7 +317,7 @@
     "2026-11-20..2027-01-10  SEQUENCE",
     "2027-03-02..2027-03-31  I Prefer Sunrises: Celebrating David Hockney at the RA"
    ],
-   "seconds": 19
+   "seconds": 20
   },
   {
    "venue": "royal-albert-hall",
@@ -343,24 +341,25 @@
     "2027-04-29..2027-08-22 11:00 Matt Copson",
     "2027-05-26..2027-09-05 11:00 Adrian Piper, I'm This Space: Selected Works 1967 - 2027"
    ],
-   "seconds": 16
+   "seconds": 22
   },
   {
    "venue": "sjp",
    "links": 9,
    "pages_ok": 8,
-   "no_date": 3,
-   "kept": 2,
+   "no_date": 2,
+   "kept": 4,
    "error": null,
    "dropped": {
-    "no keyword": 2
+    "no keyword": 1
    },
    "samples": [
-    "NODATE https://www.sjp.org.uk/whats-on/weekday-morning-prayer/",
     "NODATE https://www.sjp.org.uk/whats-on/sanctuary/",
     "NODATE https://www.sjp.org.uk/whats-on/wednesday-morning-eucharist/",
-    "2026-12-28..None 20:00 Chopin and Champagne at Christmas",
-    "2026-12-29..None 18:00 A Night at The Opera at Christmas (feat. Nessun Dorma)"
+    "2026-12-29..None 18:00 A Night at The Opera at Christmas (feat. Nessun Dorma)",
+    "2026-12-30..None 13:10 Musical Odyssey Talent Unlimited Prize Winner: Lucas Saraiva Cunha (pi",
+    "2026-12-30..None 18:00 Vivaldi Four Seasons at Christmas by Candlelight",
+    "2026-12-30..None 20:00 Bach Cello Suites by Candlelight"
    ],
    "seconds": 9
   },
@@ -381,14 +380,14 @@
     "2027-01-17..None  Epiphanies",
     "2027-01-21..None  Trio Rossetti"
    ],
-   "seconds": 53
+   "seconds": 41
   },
   {
    "venue": "smitf",
    "links": 0,
    "pages_ok": 289,
    "no_date": 0,
-   "kept": 129,
+   "kept": 128,
    "error": null,
    "dropped": {},
    "samples": [
@@ -407,8 +406,8 @@
   {
    "venue": "tate-britain",
    "links": 10,
-   "pages_ok": 9,
-   "no_date": 2,
+   "pages_ok": 10,
+   "no_date": 3,
    "kept": 5,
    "error": null,
    "dropped": {
@@ -416,6 +415,7 @@
    },
    "samples": [
     "NODATE https://www.tate.org.uk/whats-on/tate-britain/chris-ofili-requiem",
+    "NODATE https://www.tate.org.uk/whats-on/tate-britain/story-space",
     "NODATE https://www.tate.org.uk/whats-on/tate-britain/art-chit-chats",
     "2026-11-12..2027-04-11  Vanessa Bell & Duncan Grant",
     "2026-10-08..2027-02-14  The 90s: Art and Fashion",
@@ -423,7 +423,7 @@
     "2026-05-13..2027-01-17  Zineb Sedira",
     "2027-03-26..2027-08-22  Sonia Boyce"
    ],
-   "seconds": 100
+   "seconds": 19
   },
   {
    "venue": "tate-modern",
@@ -443,7 +443,7 @@
     "2026-07-14..2027-01-17  Ana Mendieta",
     "2026-10-13..2027-04-11  Tarek Atoui: Hold"
    ],
-   "seconds": 47
+   "seconds": 20
   },
   {
    "venue": "va",
@@ -460,26 +460,26 @@
     "2026-11-07..2027-05-09  Constantinople to Istanbul: One City, Two Empires",
     "2027-03-13..2028-01-30  Punk to Pop"
    ],
-   "seconds": 5
+   "seconds": 6
   },
   {
    "venue": "vortex",
-   "links": 41,
-   "pages_ok": 41,
+   "links": 40,
+   "pages_ok": 40,
    "no_date": 0,
-   "kept": 39,
+   "kept": 38,
    "error": null,
    "dropped": {
     "excluded title": 2
    },
    "samples": [
-    "2026-12-28..None 19:45 John Etheridge and Vimala Rowe",
+    "2026-12-29..None 19:45 David Preston / Tom Cawley / Robin Mullarkey / Jeremy Stacey",
     "2027-01-03..None 19:45 Vortex Jam with Rick Simpson",
     "2027-01-10..None 15:30 London Jazz Orchestra \u2013 Kenny Wheeler\u2019s Long Suite 2005",
     "2027-01-21..None 19:45 Echoes of Brazil: Brazilian Roots, Jazz Dialogues",
     "2027-02-03..None 19:45 Challenger/Downes/Taylor/Edwards/Lisle"
    ],
-   "seconds": 37
+   "seconds": 36
   },
   {
    "venue": "wallace",
@@ -501,7 +501,7 @@
     "2026-11-18..2027-03-21  The Medici Makeover: Cosimo\u2019s new court at Palazzo Vecchio",
     "2027-01-16..None  BSL Life Drawing: Movement"
    ],
-   "seconds": 27
+   "seconds": 30
   },
   {
    "venue": "warburg",
@@ -523,7 +523,7 @@
     "2026-10-07..2027-01-17  Screen Portraits: Whitechapel Gallery Artists - Part 2",
     "2027-03-17..2027-09-05  Through Holes in the Clouds"
    ],
-   "seconds": 17
+   "seconds": 16
   },
   {
    "venue": "wigmore",
@@ -536,13 +536,13 @@
     "excluded title": 4
    },
    "samples": [
-    "2026-12-28..None 19:30 Cancelled: Ed Lyon tenor; Iain Farrington piano",
     "2026-12-29..None 19:30 Jonathan Leibovitz clarinet; Eylam Keshet piano",
     "2026-12-30..None 19:30 Pavel Kolesnikov piano",
     "2026-12-31..None 19:00 VOCES8; Jonathan Dove piano",
-    "2027-01-02..None 11:00 Explore Ensemble"
+    "2027-01-02..None 11:00 Explore Ensemble",
+    "2027-01-02..None 15:00 GBSR Duo; Taylor MacLennan flutes"
    ],
-   "seconds": 49
+   "seconds": 51
   }
  ]
 }
