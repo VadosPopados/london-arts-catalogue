@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:30:12+00:00",
+ "updated": "2026-12-30T12:49:34+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -904,90 +904,6 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
-   "id": "3da1feac8b58",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Visit the Conservatory",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory",
-   "start": "2026-12-29",
-   "end": null,
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2017-08/0955-HDR%20Conservatory%2C%20Barbican%20Centre%2C%20CREDIT%20Max%20Colson.jpg.avif?itok=Moh1pDbn",
-   "description": "Visit the second biggest Conservatory in London and explore our hidden tropical oasis.",
-   "first_seen": "2026-12-28T14:14:25+00:00"
-  },
-  {
-   "id": "fe74807f387a",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "A Night at The Opera at Christmas (feat. Nessun Dorma)",
-   "url": "https://www.sjp.org.uk/whats-on/a-night-at-the-opera-at-christmas-feat-nessun-dorma/",
-   "start": "2026-12-29",
-   "end": null,
-   "time": "18:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/PhotoRoom_20230704_173622.jpg",
-   "description": "Tuesday 29 December 6pm An evening of operatic indulgence, featuring the greatest arias of Mozart, Puccini, Bizet and more. With The Piccadilly Sinfonietta and guests.",
-   "first_seen": "2026-12-28T09:24:35+00:00"
-  },
-  {
-   "id": "50ac2aa19e41",
-   "category": "concerts",
-   "venue": "St Martin-in-the-Fields",
-   "venue_id": "smitf",
-   "title": "A Christmas Baroque by Candlelight",
-   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
-   "start": "2026-12-29",
-   "end": null,
-   "time": "19:00",
-   "image": "",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "b5454458bb78",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Beethoven’s Ninth",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/beethovens-ninth",
-   "start": "2026-12-29",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/CL_2027_Raymond%20Gubbay_Beethoven%20Ninth.png.avif?itok=yijK_Am4",
-   "description": "Celebrate the power and passion of Beethoven’s greatest works in an unforgettable and monumental evening of music and majesty.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "332015f80d78",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Jonathan Leibovitz clarinet; Eylam Keshet piano",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612291930",
-   "start": "2026-12-29",
-   "end": null,
-   "time": "19:30",
-   "image": "https://admin.wigmore-hall.org.uk/images/7mNUSX239Bt0f7ujo7Otooc4fcE=/6733/width-600/.phpref53048sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_hpHJdl3",
-   "description": "Jonathan Leibovitz clarinet; Eylam Keshet piano Ben-Haim, Debussy, Hindemith and Ravel",
-   "first_seen": "initial"
-  },
-  {
-   "id": "6af7276c8923",
-   "category": "concerts",
-   "venue": "Vortex Jazz Club",
-   "venue_id": "vortex",
-   "title": "David Preston / Tom Cawley / Robin Mullarkey / Jeremy Stacey",
-   "url": "https://www.vortexjazz.co.uk/event/david-preston-tom-cawley-robin-mullarkey-jeremy-stacey/",
-   "start": "2026-12-29",
-   "end": null,
-   "time": "19:45",
-   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/DP--scaled-e1796129963699.jpeg",
-   "description": "<p>A finalist at the Montreux International Guitar competition, David is composer and co-leader for the acclaimed UK modern-jazz trio ‘Preston Glasgow Lowe’ releasing two albums (’16 & ’18) on UK/US label, Whirlwind Recordings. The trio has performed internationally in Japan and Europe as well as playing over 150 concerts throughout the UK.</p>\\n",
-   "first_seen": "initial"
-  },
-  {
    "id": "318008567d3e",
    "category": "concerts",
    "venue": "St James's Piccadilly",
@@ -1140,6 +1056,34 @@
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2025-09/RGL.ZimmerVsWilliams_1500x800px.jpg.avif?itok=_U5hNezi",
    "description": "Prepare for an unforgettable evening as two of the greatest film composers of all time go head-to-head.",
    "first_seen": "initial"
+  },
+  {
+   "id": "8beffa3767f7",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "New Year's Eve Moonlight Sonata by Candlelight",
+   "url": "https://www.sjp.org.uk/whats-on/new-years-eve-moonlight-sonata-by-candlelight-2/",
+   "start": "2026-12-31",
+   "end": null,
+   "time": "16:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Warren-Mailley-Smith-scaled-e1788439460446.jpg",
+   "description": "Thursday 31 December 4pm Celebrate New Year's Eve on Piccadilly with a spectacular piano concert featuring the Moonlight Sonata and a selection of stunning classics.",
+   "first_seen": "2026-12-30T12:49:34+00:00"
+  },
+  {
+   "id": "58e7ba25a6e0",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "New Year's Eve Vivaldi Four Seasons by Candlelight",
+   "url": "https://www.sjp.org.uk/whats-on/new-years-eve-vivaldi-four-seasons-by-candlelight-4/",
+   "start": "2026-12-31",
+   "end": null,
+   "time": "18:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Piccadilly-Sinfonietta_WMS-Hrpsd-_-STRINGS_180825_by-Suzi-Corker-61-1-scaled.jpg",
+   "description": "Thursday 31 December 6pm Kick off your New Year’s Eve celebrations with The Piccadilly Sinfonietta and a performance of Vivaldi’s Four Seasons and Handel’s Firework Music.",
+   "first_seen": "2026-12-30T12:49:34+00:00"
   },
   {
    "id": "9ea676e37d26",
@@ -2474,6 +2418,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "5faccc85fb90",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "Total Immersion: Music for Wellbeing",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/total-immersion-music-for-wellbeing-night-tracks-live",
+   "start": "2027-01-16",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Olivia%20Chaney%201920x1080.jpg.avif?itok=gAgAvKyC",
+   "description": "Night Tracks, live in concert: Olivia Chaney, Passepartout Duo and the BBC Symphony Orchestra present a programme for adventurous minds, inspired by the popular BBC Radio 3 and Radio 3 Unwind show.",
+   "first_seen": "2026-12-30T12:49:34+00:00"
+  },
+  {
    "id": "c8b17a0e160c",
    "category": "concerts",
    "venue": "Sinfonia Smith Square",
@@ -2558,6 +2516,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/pFJ1BWYCsw6BxDdAn1YXsdObnOY=/7671/width-600/.phpref2991sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_ke_D5s8Ig2",
    "description": "Robin Tritschler tenor; Brett Dean viola; James Baillieu piano Britten, Maconchy, Purcell, Vaughan Williams and Weldon",
    "first_seen": "initial"
+  },
+  {
+   "id": "975fced5258b",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Vortex Jam with Riley Stone-Lonergan",
+   "url": "https://www.vortexjazz.co.uk/event/vortex-jam-with-sean-gibbs-2-2027-01-17/",
+   "start": "2027-01-17",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2024/12/vortex-jam.jpg",
+   "description": "<p><b>Doors Open 19:45, Music Starts 20:15 | </b> A weekly session on Sunday evenings, hosted by four of London’s finest: guitarist Nick Costley-White, Trumpeter Sean Gibbs, pianist Rick Simpson and tenor saxophonists and Riley Stone-Lonergan, each one hosting one session on rotation.</p>\\n",
+   "first_seen": "2026-12-30T12:49:34+00:00"
   },
   {
    "id": "66f7818848d8",
@@ -3306,6 +3278,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "670941440fc4",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Vortex Jam with Riley Stone-Lonergan",
+   "url": "https://www.vortexjazz.co.uk/event/vortex-jam-with-sean-gibbs-2-2027-01-24/",
+   "start": "2027-01-24",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2024/12/vortex-jam.jpg",
+   "description": "<p><b>Doors Open 19:45, Music Starts 20:15 | </b> A weekly session on Sunday evenings, hosted by four of London’s finest: guitarist Nick Costley-White, Trumpeter Sean Gibbs, pianist Rick Simpson and tenor saxophonists and Riley Stone-Lonergan, each one hosting one session on rotation.</p>\\n",
+   "first_seen": "2026-12-30T12:49:34+00:00"
+  },
+  {
    "id": "b6c70849b274",
    "category": "exhibitions",
    "venue": "Barbican Art Gallery",
@@ -3786,6 +3772,20 @@
    "image": null,
    "description": "Explore the history of Western landscape painting through playful approaches to drawing and image making. Saturday, 30 January 2027, 11 am - 5 pm. Enrol from £135.",
    "first_seen": "initial"
+  },
+  {
+   "id": "8213e6814fd5",
+   "category": "concerts",
+   "venue": "Wigmore Hall",
+   "venue_id": "wigmore",
+   "title": "Hebrides Ensemble",
+   "url": "https://www.wigmore-hall.org.uk/whats-on/202701301130",
+   "start": "2027-01-30",
+   "end": null,
+   "time": "11:30",
+   "image": "https://admin.wigmore-hall.org.uk/images/vnLDxoHYgMv8SXkwyLruCWQ6JZ4=/6920/width-600/.phpref54938sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_ec1NUmR",
+   "description": "Hebrides Ensemble Helen Grime, Judith Weir, Stuart MacRae and Thea Musgrave",
+   "first_seen": "2026-12-30T12:49:34+00:00"
   },
   {
    "id": "9eabe49641b1",
@@ -4380,6 +4380,20 @@
    "image": "",
    "description": "",
    "first_seen": "2026-12-28T09:24:35+00:00"
+  },
+  {
+   "id": "82cd5af5aec1",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-jazz",
+   "title": "Guildhall Big Band: The Music of Allan Ganley",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/guildhall-big-band-with-elaine-delmar",
+   "start": "2027-02-10",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/Elaine%20Delmar%201%202023%20%28credit%20Stephen%20Boffey%29.jpg.avif?itok=RTAxbpGg",
+   "description": "Matt Skelton leads Guildhall Big Band in a dynamic programme of music by legendary British drummer Allan Ganley, featuring multi-award-winning vocalist Elaine Delmar.",
+   "first_seen": "2026-12-30T12:49:34+00:00"
   },
   {
    "id": "4c2cd610066a",
@@ -8464,6 +8478,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "2d5ed181777f",
+   "category": "exhibitions",
+   "venue": "Whitechapel Gallery",
+   "venue_id": "whitechapel",
+   "title": "Backyard Biennial: East",
+   "url": "https://www.whitechapelgallery.org/exhibitions/backyard-biennial-east/",
+   "start": "2027-07-15",
+   "end": "2027-09-06",
+   "time": null,
+   "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/04/BB-Map-Logo-Image.png",
+   "description": "Backyard Biennial: East is a free summer arts festival initiated by Whitechapel Gallery in collaboration with more than 40 local partners across East London.",
+   "first_seen": "2026-12-30T12:49:34+00:00"
+  },
+  {
    "id": "e3062f2ca2b6",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -8704,6 +8732,20 @@
    "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "f995e3de4dc7",
+   "category": "lectures",
+   "venue": "The Courtauld",
+   "venue_id": "courtauld-talks",
+   "title": "Big Draw",
+   "url": "https://courtauld.ac.uk/whats-on/big-draw/",
+   "start": "2027-10-30",
+   "end": null,
+   "time": null,
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2026/10/BDF26-Square-Logo-scaled.jpg",
+   "description": "Join us to celebrate The Big Draw Festival at the Courtauld on Friday 30 October. We'll be drawing colourful patterns and designs inspired by architectural details, artworks and cultural objects in our collection.",
+   "first_seen": "2026-12-30T12:49:34+00:00"
   }
  ]
 }
