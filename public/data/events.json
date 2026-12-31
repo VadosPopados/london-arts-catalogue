@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:49:34+00:00",
+ "updated": "2026-12-31T13:04:44+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -904,130 +904,18 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
-   "id": "318008567d3e",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Musical Odyssey Talent Unlimited Prize Winner: Lucas Saraiva Cunha (piano)",
-   "url": "https://www.sjp.org.uk/whats-on/musical-odyssey-talent-unlimited-prize-winner-lucas-saraiva-cunha-piano/",
-   "start": "2026-12-30",
-   "end": null,
-   "time": "13:10",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/11/IMG_0350.png",
-   "description": "Wednesday 30 December 1.10pm Lucas Saraiva Cunha, is a London-based pianist in his First year of MMus at Trinity Laban Conservatoire of Music and Dance.",
-   "first_seen": "2026-12-29T13:30:12+00:00"
-  },
-  {
-   "id": "9b97fb8d50a1",
+   "id": "26bfd657ca5b",
    "category": "concerts",
    "venue": "Barbican",
    "venue_id": "barbican-music",
-   "title": "The Glenn Miller Orchestra",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/the-glenn-miller-orchestra",
-   "start": "2026-12-30",
+   "title": "Visit the Conservatory",
+   "url": "https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory",
+   "start": "2026-12-31",
    "end": null,
-   "time": "14:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2023-06/GlennMillerBarbican.jpg.avif?itok=_-xoWbvW",
-   "description": "The iconic ensemble brings the spirit of the 1940s to life, celebrating the unforgettable golden age of swing.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "bbb20ca12ca3",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Vivaldi Four Seasons at Christmas by Candlelight",
-   "url": "https://www.sjp.org.uk/whats-on/vivaldi-four-seasons-at-christmas-by-candlelight-3/",
-   "start": "2026-12-30",
-   "end": null,
-   "time": "18:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Piccadilly_Sinfonietta_XMAS_by_Suzi_Corker_2-1024x675.jpg",
-   "description": "Wednesday 30 December 6pm Join us for an uplifting performance of Vivaldi’s evergreen Four Seasons and Corelli’s Christmas Concerto with The Piccadilly Sinfonietta.",
-   "first_seen": "2026-12-29T13:30:12+00:00"
-  },
-  {
-   "id": "4b7ecc4bbbf7",
-   "category": "concerts",
-   "venue": "St Martin-in-the-Fields",
-   "venue_id": "smitf",
-   "title": "Four Seasons by Candlelight",
-   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
-   "start": "2026-12-30",
-   "end": null,
-   "time": "19:00",
-   "image": "",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "2c30315567ac",
-   "category": "concerts",
-   "venue": "Sinfonia Smith Square",
-   "venue_id": "sjss",
-   "title": "London Parade Concert Series",
-   "url": "https://www.sinfoniasmithsq.org.uk/event/london-parade-concert-series/",
-   "start": "2026-12-30",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.sinfoniasmithsq.org.uk/wp-content/uploads/2025/11/Generic-Concert-image.jpg",
-   "description": "",
-   "first_seen": "2026-12-21T12:57:15+00:00"
-  },
-  {
-   "id": "fafc9e990fa1",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "Pavel Kolesnikov piano",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612301930",
-   "start": "2026-12-30",
-   "end": null,
-   "time": "19:30",
-   "image": "https://admin.wigmore-hall.org.uk/images/4zGJtk6YLVR5O5PuZsiBD-xmCrI=/6638/width-600/.phpref52973sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_xSc5A7z",
-   "description": "Pavel Kolesnikov piano Brahms, Leonid Desyatnikov and Tchaikovsky",
-   "first_seen": "initial"
-  },
-  {
-   "id": "b91b916a62f3",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Rachmaninov’s 2nd Piano Concerto",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/rachmaninovs-2nd-piano-concerto",
-   "start": "2026-12-30",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/470A2888%20.jpg.avif?itok=HUtRE2Ci",
-   "description": "Enjoy an evening of classical music's most beloved compositions including Elgar’s Enigma Variations and Rachmaninov’s sublime Piano Concerto No.2",
-   "first_seen": "initial"
-  },
-  {
-   "id": "9cbadce66aff",
-   "category": "concerts",
-   "venue": "Vortex Jazz Club",
-   "venue_id": "vortex",
-   "title": "Miles Mindlin and Friends",
-   "url": "https://www.vortexjazz.co.uk/event/miles-mindlin-and-friends/",
-   "start": "2026-12-30",
-   "end": null,
-   "time": "19:45",
-   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/11/Miles-Mindlin-and-Friends.jpeg",
-   "description": "<p>Miles Mindlin is an award-winning virtuoso jazz guitarist, composer and bandleader based in New York City. Born in London, he settled in the city after completing his master’s at the Manhattan School of Music on a scholarship.</p>\\n",
-   "first_seen": "initial"
-  },
-  {
-   "id": "56122c0eec27",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "Bach Cello Suites by Candlelight",
-   "url": "https://www.sjp.org.uk/whats-on/bach-cello-suites-by-candlelight-2/",
-   "start": "2026-12-30",
-   "end": null,
-   "time": "20:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Tabitha-Selley.jpg",
-   "description": "Wednesday 30 December 8pm Experience one of the miracles of the Baroque Period, with a selection of Bach's Cellos Suites performed by sensational cellist, Tabitha Selley",
-   "first_seen": "2026-12-29T13:30:12+00:00"
+   "time": null,
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2017-08/0955-HDR%20Conservatory%2C%20Barbican%20Centre%2C%20CREDIT%20Max%20Colson.jpg.avif?itok=Moh1pDbn",
+   "description": "Visit the second biggest Conservatory in London and explore our hidden tropical oasis.",
+   "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
    "id": "097cc9aa19c9",
@@ -1100,6 +988,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "3d21c0cbe064",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "New Year's Eve Vivaldi Four Seasons by Candlelight",
+   "url": "https://www.sjp.org.uk/whats-on/new-years-eve-vivaldi-four-seasons-by-candlelight-3/",
+   "start": "2026-12-31",
+   "end": null,
+   "time": "20:00",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Elizaveta-Saul-headshot-UPDATED-2-scaled.jpg",
+   "description": "Thursday 31 December 8pm Kick off your New Year’s Eve celebrations with The Piccadilly Sinfonietta and a performance of Vivaldi’s Four Seasons and Handel’s Firework Music.",
+   "first_seen": "2026-12-31T13:04:44+00:00"
+  },
+  {
    "id": "de0bfd424a11",
    "category": "concerts",
    "venue": "Vortex Jazz Club",
@@ -1140,6 +1042,20 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "d5415ae74c29",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "The New Year's Day Piccadilly Prom",
+   "url": "https://www.sjp.org.uk/whats-on/the-new-years-day-piccadilly-prom-2/",
+   "start": "2027-01-01",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Piccadilly-Sinfonietta_WMS-Hrpsd-_-STRINGS_180825_by-Suzi-Corker-2-1-scaled.jpg",
+   "description": "Friday 1 January 7.30pm A concert celebrating the New Year with the world's greatest classical music, featuring the Piccadilly Sinfonietta performing Beethoven, Elgar & more.",
+   "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
    "id": "62e22c8afa9e",
@@ -1464,18 +1380,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "9f6e6f434624",
+   "id": "616aab738a82",
    "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "London Symphony Orchestra/Half Six Fix",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrahalf-six-fix-john-adams",
+   "venue": "LSO (Barbican)",
+   "venue_id": "lso",
+   "title": "Half Six Fix: John Adams at 80",
+   "url": "https://www.lso.co.uk/whats-on/half-six-fix-john-adams-at-80-6-jan-27/",
    "start": "2027-01-06",
    "end": null,
    "time": "18:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Untitled%20design%20%2859%29.jpg.avif?itok=OZSNqogm",
-   "description": "Relax, grab a drink, and kick-start your evening with a Half Six Fix concert. Introduced by the performers with screens in the Hall to bring you closer to the action.",
-   "first_seen": "initial"
+   "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-73.jpg?fit=1024%2C1024",
+   "description": "Sir Simon Rattle leads the LSO in John Adams' dream‑infused Harmonielehre at a Half Six Fix concert, with performer insights and screens bringing you closer to the music.",
+   "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
    "id": "175c117cf779",
@@ -1590,18 +1506,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "ff7bf3bc5e9b",
+   "id": "180eec058b87",
    "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
+   "venue": "LSO (Barbican)",
+   "venue_id": "lso",
    "title": "Free Friday Lunchtime Concert",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/free-friday-lunchtime-concert",
+   "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-8-jan-27/",
    "start": "2027-01-08",
    "end": null,
    "time": "12:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/240112%20LSO%20FLTC%20-%20low%20res.%20Credit_Tom%20Lovatt-136.jpg.avif?itok=VQ-ZGCdn",
-   "description": "Curious about instrumental music? Looking to make lunchtime musical? Try a bite-size, informal concert, performed by a small group of musicians.",
-   "first_seen": "2026-12-26T11:40:02+00:00"
+   "image": "https://images.lso.co.uk/uploads/2026/03/Free_Friday_R8A5503.jpg?resize=150%2C150&gravity",
+   "description": "Make lunchtime musical with a free, bite-size concert with a small group of orchestral musicians.",
+   "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
    "id": "f1972e34d207",
@@ -1660,20 +1576,6 @@
    "first_seen": "initial"
   },
   {
-   "id": "c086fa413aeb",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "The National Youth Orchestra: Voyage",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/the-national-youth-orchestra-zimmer-tchaikovsky",
-   "start": "2027-01-08",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Voyage%201920x1080.jpg.avif?itok=m6QGJcyH",
-   "description": "The National Youth Orchestra take you on an adventure through time, space and the human spirit.",
-   "first_seen": "2026-12-26T11:40:02+00:00"
-  },
-  {
    "id": "6f853b4a7060",
    "category": "concerts",
    "venue": "St Martin-in-the-Fields",
@@ -1714,20 +1616,6 @@
    "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Uphill-Game-with-special-guest-Ed-Jones-.jpeg",
    "description": "<p>Uphill Game are an acoustic contemporary jazz quartet based in Bristol, UK. They play open, dynamic, driving, delicate, exploratory, groove and melody-focused music.</p>\\n",
    "first_seen": "initial"
-  },
-  {
-   "id": "300251b398d8",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "London Symphony Orchestra/Sir Simon Rattle",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrasir-simon-rattle-1",
-   "start": "2027-01-10",
-   "end": null,
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Untitled%20design%20%2852%29.jpg.avif?itok=bhm1seJ0",
-   "description": "Experience the breadth of composer John Adams’ music, from relentless, pulsating minimalism to a powerful exploration of faith and social justice.",
-   "first_seen": "2026-12-26T11:40:02+00:00"
   },
   {
    "id": "1c71030af4e6",
@@ -1968,18 +1856,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "6ce843b34371",
+   "id": "5d3b3b290f38",
    "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "London Symphony Orchestra/John Adams",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrajohn-adams",
+   "venue": "LSO (Barbican)",
+   "venue_id": "lso",
+   "title": "John Adams at 80",
+   "url": "https://www.lso.co.uk/whats-on/john-adams-at-80-13-jan-27/",
    "start": "2027-01-13",
    "end": null,
    "time": "19:00",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/John%20Adams%20%E2%94%AC%C2%AE%20Riccardo%20Musacchio..jpg.avif?itok=GGZQk3Ux",
-   "description": "A feast of John Adams including the fizzing Short Ride and a coruscating piano concerto composed for tonight’s soloist, Víkingur Ólafsson.",
-   "first_seen": "2026-12-26T11:40:02+00:00"
+   "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-62.jpg?resize=150%2C150&gravity",
+   "description": "John Adams joins the LSO for an evening of his own music, including After the Fall with pianist Víkingur Ólafsson, plus Shaker Loops, Short Ride in a Fast Machine and The Chairman Dances.",
+   "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
    "id": "f2d7e8297dae",
@@ -2318,18 +2206,18 @@
    "first_seen": "2026-12-28T14:14:25+00:00"
   },
   {
-   "id": "f27af22c3c01",
+   "id": "f410f098be91",
    "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "BBC SO Total Immersion: Music for Wellbeing",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/bbc-so-total-immersion-music-and-meditation-podcast-live",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "vortex collective presents: future standards & downstairs jam",
+   "url": "https://www.vortexjazz.co.uk/event/vortex-collective-presents-future-standards-downstairs-jam-12/",
    "start": "2027-01-16",
    "end": null,
-   "time": "17:00",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/16%20Jan_SO_Music%26Meditation_YELLOW.jpg.avif?itok=MT2VUkP3",
-   "description": "Total Immersion: Music for Wellbeing – The Music & Meditation Podcast Live with Izzy Judd, bestselling author Kirsty Gallagher and the BBC Singers.",
-   "first_seen": "2026-12-29T13:30:12+00:00"
+   "time": "15:00",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2025/10/fs_2025.jpg",
+   "description": "<p>Standards are engaging and accessible for musicians and listeners alike, but nearly all of jazz\\'s standard repertoire is from a 50 year period ca. 1920 - 1970. Another half century has </p>\\n",
+   "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
    "id": "36b76c2e0a7b",
@@ -2416,20 +2304,6 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
-  },
-  {
-   "id": "5faccc85fb90",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Total Immersion: Music for Wellbeing",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/total-immersion-music-for-wellbeing-night-tracks-live",
-   "start": "2027-01-16",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Olivia%20Chaney%201920x1080.jpg.avif?itok=gAgAvKyC",
-   "description": "Night Tracks, live in concert: Olivia Chaney, Passepartout Duo and the BBC Symphony Orchestra present a programme for adventurous minds, inspired by the popular BBC Radio 3 and Radio 3 Unwind show.",
-   "first_seen": "2026-12-30T12:49:34+00:00"
   },
   {
    "id": "c8b17a0e160c",
@@ -2676,7 +2550,7 @@
    "category": "concerts",
    "venue": "Vortex Jazz Club",
    "venue_id": "vortex",
-   "title": "Amigos Del Groove: the shared grooves sessions",
+   "title": "Amigos Del Groove: the shared grooves sessions – PERCUSSION(LESS)",
    "url": "https://www.vortexjazz.co.uk/event/amigos-del-groove-the-shared-grooves-sessions-2/",
    "start": "2027-01-19",
    "end": null,
@@ -2826,6 +2700,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "69bdaa6fa7a5",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Rachael Cohen",
+   "url": "https://www.vortexjazz.co.uk/event/rachael-cohen-4/",
+   "start": "2027-01-20",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2025/01/IMG_3617.jpeg",
+   "description": "<p>Rachael Cohen, a London-based alto saxophonist and composer, is one of the brightest emerging stars of her generation. </p>\\n",
+   "first_seen": "2026-12-31T13:04:44+00:00"
+  },
+  {
    "id": "a6e21f068379",
    "category": "concerts",
    "venue": "LPO (Royal Festival Hall)",
@@ -2963,20 +2851,6 @@
    "time": null,
    "image": "https://www.wallacecollection.org/media/images/image-4ed0d628-f27a-4e3a-9286-f109.2e16d0ba.fill-720x720.jpg",
    "description": "Listen to this lively in conversation with Rachel Kneebone, Marina Warner and Alison Smith as they discuss Metamorphoses.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "2d7cbae61c99",
-   "category": "exhibitions",
-   "venue": "Barbican Art Gallery",
-   "venue_id": "barbican-art",
-   "title": "Robert Wun",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/talking-fashion-robert-wun",
-   "start": "2027-01-22",
-   "end": "2027-04-30",
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/RW%20Woek%20In%20progress%20%282%29.jpg.avif?itok=ytCG7Y8o",
-   "description": "Combining sculptural forms and intricate details with conceptual storytelling collections, designer Robert Wun joins us as the first speaker in our new live conversations series.",
    "first_seen": "initial"
   },
   {
@@ -3616,20 +3490,6 @@
    "first_seen": "2026-12-23T12:18:00+00:00"
   },
   {
-   "id": "16d68fedb477",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-jazz",
-   "title": "Ronnie Scott's 100th Birthday",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/ronnie-scotts-100th-birthday",
-   "start": "2027-01-28",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Ronnie%20and%20Sonny%20img352%20credit%20Freddy%20Warren%20%281%29.jpg.avif?itok=2QwY28S6",
-   "description": "Marking 100 years since the birth of Ronnie Scott, this major concert celebrates the life and musical legacy of the legendary saxophonist, bandleader and co-founder of Ronnie Scott’s Jazz Club.",
-   "first_seen": "initial"
-  },
-  {
    "id": "b94a4e732132",
    "category": "concerts",
    "venue": "Vortex Jazz Club",
@@ -3786,6 +3646,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/vnLDxoHYgMv8SXkwyLruCWQ6JZ4=/6920/width-600/.phpref54938sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_ec1NUmR",
    "description": "Hebrides Ensemble Helen Grime, Judith Weir, Stuart MacRae and Thea Musgrave",
    "first_seen": "2026-12-30T12:49:34+00:00"
+  },
+  {
+   "id": "cad3e793e179",
+   "category": "concerts",
+   "venue": "Wigmore Hall",
+   "venue_id": "wigmore",
+   "title": "Hebrides Ensemble; Ailish Tynan soprano; Marcus Farnsworth baritone",
+   "url": "https://www.wigmore-hall.org.uk/whats-on/202701301500",
+   "start": "2027-01-30",
+   "end": null,
+   "time": "15:00",
+   "image": "https://admin.wigmore-hall.org.uk/images/lxu4RPuAoe_TnFngx8AXKNOnJEQ=/6921/width-600/.phpref54938sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_a2QBHYs",
+   "description": "Hebrides Ensemble; Ailish Tynan soprano; Marcus Farnsworth baritone Helen Grime, Judith Weir, Stuart MacRae and Thea Musgrave",
+   "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
    "id": "9eabe49641b1",
@@ -4808,6 +4682,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "591de63dbf16",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Smyth/Wastell duo with Cath Roberts, John Edwards & Maggie Nicols",
+   "url": "https://www.vortexjazz.co.uk/event/smyth-wastell-duo-with-cath-roberts-and-john-edwards/",
+   "start": "2027-02-16",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/SmythWastell-duo-with-Cath-Roberts-and-John-Edwards-.jpeg",
+   "description": "<p>Two masters of improvised music, Irish pianist Paul G. Smyth and London percussionist Mark Wastell, play together as a duo for the first time, opening a short UK tour at the Vortex.</p>\\n",
+   "first_seen": "2026-12-31T13:04:44+00:00"
+  },
+  {
    "id": "9ec743eeb28e",
    "category": "lectures",
    "venue": "National Gallery",
@@ -4862,6 +4750,20 @@
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270217_Paavo-Jarvi_c-Kaupo-Kikkas-e1789748410428.jpg",
    "description": "Book tickets for Paavo Järvi conducts Shostakovich’s Tenth in London, also featuring Benjamin Grosvenor and Beethoven’s Emperor Piano Concerto.",
    "first_seen": "initial"
+  },
+  {
+   "id": "0c35e89a4e56",
+   "category": "concerts",
+   "venue": "Cadogan Hall",
+   "venue_id": "cadogan",
+   "title": "Young Musicians Symphony Orchestra",
+   "url": "https://cadoganhall.com/whats-on/young-musicians-symphony-orchestra-with-maxim-calver/",
+   "start": "2027-02-17",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Maxim Calver joins YMSO for Elgar's Cello Concerto and Strauss's Alpine Symphony on 17 February 2027 at Cadogan Hall, London.",
+   "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
    "id": "ca940abfd006",
@@ -5004,6 +4906,20 @@
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270206_Iwona-Sobotka_c-Lukasz-Rajchert.jpg",
    "description": "Book tickets for Górecki's Third – the 'Symphony of Sorrowful Songs' – with soprano Iwona Sobotka and Andrey Boreyko, plus Prokofiev's Fifth, live in London.",
    "first_seen": "initial"
+  },
+  {
+   "id": "552858499980",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Stan Brunt ‘Fifteen’ feat. Jonny Mansfield",
+   "url": "https://www.vortexjazz.co.uk/event/stan-brunt-fifteen-feat-jonny-mansfield/",
+   "start": "2027-02-19",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Stan-Brunt-Fifteen-Album-Launch-feat.-Jonny-Mansfield-.jpeg",
+   "description": "<p>Guitarist and composer Stan Brunt brings his band to the Vortex to celebrate the release of his debut album ‘Fifteen’.</p>\\n",
+   "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
    "id": "fc234ac93350",
@@ -5204,6 +5120,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "951aea947820",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Brask Mask/Build a Band",
+   "url": "https://www.vortexjazz.co.uk/event/brask-mask-build-a-band/",
+   "start": "2027-02-25",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Brask-MaskBuild-a-Band.jpeg",
+   "description": "<p>Brass Mask will combine and join with Build a Band, which contains some some of the most exciting improvisers in London, performing Tom Challenger\\'s compositions.</p>\\n",
+   "first_seen": "2026-12-31T13:04:44+00:00"
+  },
+  {
    "id": "4d817e479c51",
    "category": "lectures",
    "venue": "The Wallace Collection",
@@ -5328,6 +5258,20 @@
    "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270227_Louise-Alder_c-Will-Alder.jpg",
    "description": "Book tickets for Fauré’s Requiem in London as Edward Gardner and the London Philharmonic Choir celebrate 80 years with music of remembrance, hope and transcendence.",
    "first_seen": "initial"
+  },
+  {
+   "id": "4176f4728d79",
+   "category": "concerts",
+   "venue": "Vortex Jazz Club",
+   "venue_id": "vortex",
+   "title": "Julian Siegel Quartet",
+   "url": "https://www.vortexjazz.co.uk/event/julian-siegel-quartet-19/",
+   "start": "2027-02-27",
+   "end": null,
+   "time": "19:45",
+   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/07/Julian-Siegel-Quartet-v4.jpeg",
+   "description": "<p>With the Julian Siegel Quartet, the BBC Jazz Award winning saxophonist and composer Julian Siegel can be heard alongside some of this generation’s most distinctive voices.</p>\\n",
+   "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
    "id": "d5c724020785",
@@ -8476,20 +8420,6 @@
    "source": "manual",
    "checked": "2026-12-28",
    "first_seen": "initial"
-  },
-  {
-   "id": "2d5ed181777f",
-   "category": "exhibitions",
-   "venue": "Whitechapel Gallery",
-   "venue_id": "whitechapel",
-   "title": "Backyard Biennial: East",
-   "url": "https://www.whitechapelgallery.org/exhibitions/backyard-biennial-east/",
-   "start": "2027-07-15",
-   "end": "2027-09-06",
-   "time": null,
-   "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/04/BB-Map-Logo-Image.png",
-   "description": "Backyard Biennial: East is a free summer arts festival initiated by Whitechapel Gallery in collaboration with more than 40 local partners across East London.",
-   "first_seen": "2026-12-30T12:49:34+00:00"
   },
   {
    "id": "e3062f2ca2b6",
