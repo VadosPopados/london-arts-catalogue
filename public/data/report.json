@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:04:44+00:00",
+ "updated": "2027-01-01T13:38:41+00:00",
  "venues": [
   {
    "venue": "606",
@@ -17,10 +17,10 @@
   },
   {
    "venue": "barbican-art",
-   "links": 11,
-   "pages_ok": 11,
+   "links": 12,
+   "pages_ok": 12,
    "no_date": 0,
-   "kept": 11,
+   "kept": 12,
    "error": null,
    "dropped": {},
    "samples": [
@@ -30,39 +30,40 @@
     "2025-02-10..2027-01-01  Concrete and Clay",
     "2026-10-28..2027-01-30  Relaxed View of Robert Ryman: The Real Thing"
    ],
-   "seconds": 8
+   "seconds": 9
   },
   {
    "venue": "barbican-jazz",
-   "links": 5,
-   "pages_ok": 5,
+   "links": 12,
+   "pages_ok": 12,
    "no_date": 0,
    "kept": 1,
    "error": null,
    "dropped": {
-    "no keyword": 4
+    "excluded title": 1,
+    "no keyword": 10
    },
    "samples": [
-    "2027-02-10..None 19:00 Guildhall Big Band: The Music of Allan Ganley"
+    "2027-01-28..None 19:30 Ronnie Scott's 100th Birthday"
    ],
-   "seconds": 4
+   "seconds": 9
   },
   {
    "venue": "barbican-music",
-   "links": 7,
-   "pages_ok": 7,
+   "links": 10,
+   "pages_ok": 10,
    "no_date": 0,
-   "kept": 7,
+   "kept": 10,
    "error": null,
    "dropped": {},
    "samples": [
-    "2026-12-31..None  Visit the Conservatory",
+    "2027-01-03..None  Visit the Conservatory",
     "2027-01-15..None 19:30 Beatrice Rana in Recital",
-    "2026-12-31..None 14:30 The Music of Zimmer vs. Williams",
     "2027-01-01..None 15:00 New Year\u2019s Day Proms",
-    "2027-01-11..None 19:30 London Schools Symphony Orchestra"
+    "2027-01-08..None 12:30 Free Friday Lunchtime Concert",
+    "2027-01-08..None 19:30 The National Youth Orchestra: Voyage"
    ],
-   "seconds": 5
+   "seconds": 8
   },
   {
    "venue": "bm-events",
@@ -77,13 +78,13 @@
    "error": null,
    "dropped": {
     "past": 1,
-    "no keyword": 34,
-    "excluded title": 4
+    "no keyword": 33,
+    "excluded title": 6
    },
    "samples": [
     "2026-10-30..2027-06-20  Conquest: The Making of Norman England"
    ],
-   "seconds": 26
+   "seconds": 32
   },
   {
    "venue": "british-museum",
@@ -107,7 +108,7 @@
     "2027-01-24..None 15:00 The Benny Goodman Orchestra\u2019s famous 1938 Carnegie Hall Concert",
     "2027-01-25..None 19:30 Odyssey Festival Orchestra"
    ],
-   "seconds": 21
+   "seconds": 27
   },
   {
    "venue": "courtauld",
@@ -121,7 +122,7 @@
     "NODATE https://courtauld.ac.uk/whats-on/permanent-collection-display/",
     "2026-10-02..2027-01-10  Salman Toor: Someone Like You"
    ],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "venue": "courtauld-talks",
@@ -142,7 +143,7 @@
     "2027-03-17..None 17:30 The Statue of St. Maurice in Magdeburg: Figuring Sanctity in a Thirtee",
     "2027-01-21..None 17:30 Cacao Trade, Coconuts, and the Art of Drinking Chocolate"
    ],
-   "seconds": 65
+   "seconds": 53
   },
   {
    "venue": "design-museum",
@@ -200,7 +201,7 @@
     "2027-01-27..None 19:30 Hilary Hahn plays Mozart",
     "2027-02-06..None 19:30 Beethoven & Tchaikovsky"
    ],
-   "seconds": 94
+   "seconds": 56
   },
   {
    "venue": "lso",
@@ -255,7 +256,7 @@
     "2027-01-12..None  Art and ambition: Power and patronage in early modern Europe",
     "2027-01-13..None 14:30 The 14 Holy Helpers"
    ],
-   "seconds": 38
+   "seconds": 37
   },
   {
    "venue": "npg",
@@ -297,7 +298,7 @@
     "2027-02-11..None 19:30 Beethoven 1 & Reich's Desert Music",
     "2027-01-04..None 10:00 St Pauls Bedford: Fellow Lunchtime Recital"
    ],
-   "seconds": 173
+   "seconds": 137
   },
   {
    "venue": "royal-academy",
@@ -316,7 +317,7 @@
     "2026-11-20..2027-01-10  SEQUENCE",
     "2027-03-02..2027-03-31  I Prefer Sunrises: Celebrating David Hockney at the RA"
    ],
-   "seconds": 21
+   "seconds": 17
   },
   {
    "venue": "royal-albert-hall",
@@ -340,25 +341,24 @@
     "2027-04-29..2027-08-22 11:00 Matt Copson",
     "2027-05-26..2027-09-05 11:00 Adrian Piper, I'm This Space: Selected Works 1967 - 2027"
    ],
-   "seconds": 20
+   "seconds": 16
   },
   {
    "venue": "sjp",
    "links": 9,
    "pages_ok": 8,
    "no_date": 2,
-   "kept": 4,
+   "kept": 3,
    "error": null,
    "dropped": {
-    "excluded title": 1
+    "excluded title": 2
    },
    "samples": [
-    "NODATE https://www.sjp.org.uk/whats-on/thursday-afternoon-eucharist/",
-    "NODATE https://www.sjp.org.uk/whats-on/weekday-morning-prayer/",
-    "2026-12-31..None 16:00 New Year's Eve Moonlight Sonata by Candlelight",
-    "2026-12-31..None 18:00 New Year's Eve Vivaldi Four Seasons by Candlelight",
-    "2026-12-31..None 20:00 New Year's Eve Vivaldi Four Seasons by Candlelight",
-    "2027-01-01..None 19:30 The New Year's Day Piccadilly Prom"
+    "NODATE https://www.sjp.org.uk/whats-on/sunday-eucharist/",
+    "NODATE https://www.sjp.org.uk/whats-on/sunday-forum/",
+    "2027-01-01..None 19:30 The New Year's Day Piccadilly Prom",
+    "2027-01-02..None 19:30 Rachmaninov 2nd Piano Concerto and The Nutcracker Suite by Candlelight",
+    "2027-01-03..None 19:30 Vivaldi's Four Seasons"
    ],
    "seconds": 9
   },
@@ -379,14 +379,14 @@
     "2027-01-21..None  Trio Rossetti",
     "2027-01-28..None  Dvo\u0159\u00e1k's American Quartet"
    ],
-   "seconds": 46
+   "seconds": 48
   },
   {
    "venue": "smitf",
    "links": 0,
    "pages_ok": 289,
    "no_date": 0,
-   "kept": 126,
+   "kept": 125,
    "error": null,
    "dropped": {},
    "samples": [
@@ -396,7 +396,7 @@
     "2027-05-25..None 19:30 Academy of St Martin in the Field and Eric Lu",
     "2027-05-01..None 19:30 Academy of St Martin in the Fields and Augustin Hadelich"
    ],
-   "seconds": 3
+   "seconds": 2
   },
   {
    "venue": "southbank",
@@ -422,7 +422,7 @@
     "2026-12-04..2027-05-16  Art Now: Clara Hastrup",
     "2027-03-26..2027-08-22  Sonia Boyce"
    ],
-   "seconds": 13
+   "seconds": 11
   },
   {
    "venue": "tate-modern",
@@ -443,7 +443,7 @@
     "2026-10-14..2027-02-21  Light and Magic",
     "2026-10-13..2027-04-11  Tarek Atoui: Hold"
    ],
-   "seconds": 15
+   "seconds": 10
   },
   {
    "venue": "va",
@@ -464,22 +464,22 @@
   },
   {
    "venue": "vortex",
-   "links": 46,
-   "pages_ok": 46,
+   "links": 45,
+   "pages_ok": 45,
    "no_date": 0,
-   "kept": 44,
+   "kept": 43,
    "error": null,
    "dropped": {
     "excluded title": 2
    },
    "samples": [
-    "2026-12-31..2027-01-01 21:30 Ian Shaw\u2019s New Year\u2019s Eve Bash",
+    "2027-01-01..None 19:45 The Procrastinators NYE Party",
     "2027-01-16..None 15:00 vortex collective presents: future standards & downstairs jam",
     "2027-02-16..None 19:45 Smyth/Wastell duo with Cath Roberts, John Edwards & Maggie Nicols",
     "2027-02-25..None 19:45 Brask Mask/Build a Band",
     "2027-02-27..None 19:45 Julian Siegel Quartet"
    ],
-   "seconds": 43
+   "seconds": 56
   },
   {
    "venue": "wallace",
@@ -501,7 +501,7 @@
     "2026-11-18..2027-03-21  The Medici Makeover: Cosimo\u2019s new court at Palazzo Vecchio",
     "2027-01-16..None  BSL Life Drawing: Movement"
    ],
-   "seconds": 28
+   "seconds": 29
   },
   {
    "venue": "warburg",
@@ -523,7 +523,7 @@
     "2026-10-07..2027-01-17  Screen Portraits: Whitechapel Gallery Artists - Part 2",
     "2027-03-17..2027-09-05  Through Holes in the Clouds"
    ],
-   "seconds": 16
+   "seconds": 15
   },
   {
    "venue": "wigmore",
@@ -536,11 +536,11 @@
     "excluded title": 4
    },
    "samples": [
-    "2026-12-31..None 19:00 VOCES8; Jonathan Dove piano",
     "2027-01-02..None 11:00 Explore Ensemble",
     "2027-01-02..None 15:00 GBSR Duo; Taylor MacLennan flutes",
     "2027-01-02..None 19:30 Explore Ensemble",
-    "2027-01-03..None 11:30 Ignas Maknickas piano"
+    "2027-01-03..None 11:30 Ignas Maknickas piano",
+    "2027-01-03..None 15:00 Juliet Fraser soprano; Newton Armstrong sound"
    ],
    "seconds": 51
   }

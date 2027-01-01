@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:04:44+00:00",
+ "updated": "2027-01-01T13:38:41+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -904,118 +904,6 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
-   "id": "26bfd657ca5b",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "Visit the Conservatory",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory",
-   "start": "2026-12-31",
-   "end": null,
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2017-08/0955-HDR%20Conservatory%2C%20Barbican%20Centre%2C%20CREDIT%20Max%20Colson.jpg.avif?itok=Moh1pDbn",
-   "description": "Visit the second biggest Conservatory in London and explore our hidden tropical oasis.",
-   "first_seen": "2026-12-31T13:04:44+00:00"
-  },
-  {
-   "id": "097cc9aa19c9",
-   "category": "concerts",
-   "venue": "St Martin-in-the-Fields",
-   "venue_id": "smitf",
-   "title": "New Year’s Eve Rhapsody in Blue by Candlelight",
-   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
-   "start": "2026-12-31",
-   "end": null,
-   "time": "14:00",
-   "image": "",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "1b5efadc20ae",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "The Music of Zimmer vs. Williams",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/the-music-of-zimmer-vs-williams",
-   "start": "2026-12-31",
-   "end": null,
-   "time": "14:30",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2025-09/RGL.ZimmerVsWilliams_1500x800px.jpg.avif?itok=_U5hNezi",
-   "description": "Prepare for an unforgettable evening as two of the greatest film composers of all time go head-to-head.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "8beffa3767f7",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "New Year's Eve Moonlight Sonata by Candlelight",
-   "url": "https://www.sjp.org.uk/whats-on/new-years-eve-moonlight-sonata-by-candlelight-2/",
-   "start": "2026-12-31",
-   "end": null,
-   "time": "16:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Warren-Mailley-Smith-scaled-e1788439460446.jpg",
-   "description": "Thursday 31 December 4pm Celebrate New Year's Eve on Piccadilly with a spectacular piano concert featuring the Moonlight Sonata and a selection of stunning classics.",
-   "first_seen": "2026-12-30T12:49:34+00:00"
-  },
-  {
-   "id": "58e7ba25a6e0",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "New Year's Eve Vivaldi Four Seasons by Candlelight",
-   "url": "https://www.sjp.org.uk/whats-on/new-years-eve-vivaldi-four-seasons-by-candlelight-4/",
-   "start": "2026-12-31",
-   "end": null,
-   "time": "18:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Piccadilly-Sinfonietta_WMS-Hrpsd-_-STRINGS_180825_by-Suzi-Corker-61-1-scaled.jpg",
-   "description": "Thursday 31 December 6pm Kick off your New Year’s Eve celebrations with The Piccadilly Sinfonietta and a performance of Vivaldi’s Four Seasons and Handel’s Firework Music.",
-   "first_seen": "2026-12-30T12:49:34+00:00"
-  },
-  {
-   "id": "9ea676e37d26",
-   "category": "concerts",
-   "venue": "Wigmore Hall",
-   "venue_id": "wigmore",
-   "title": "VOCES8; Jonathan Dove piano",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612311900",
-   "start": "2026-12-31",
-   "end": null,
-   "time": "19:00",
-   "image": "https://admin.wigmore-hall.org.uk/images/jBbb31f8cnYUFW75aF75PkmqGYQ=/6639/width-600/.phpref50620sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_y3F0zQe",
-   "description": "VOCES8; Jonathan Dove piano The Passing of the Year",
-   "first_seen": "initial"
-  },
-  {
-   "id": "3d21c0cbe064",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "New Year's Eve Vivaldi Four Seasons by Candlelight",
-   "url": "https://www.sjp.org.uk/whats-on/new-years-eve-vivaldi-four-seasons-by-candlelight-3/",
-   "start": "2026-12-31",
-   "end": null,
-   "time": "20:00",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Elizaveta-Saul-headshot-UPDATED-2-scaled.jpg",
-   "description": "Thursday 31 December 8pm Kick off your New Year’s Eve celebrations with The Piccadilly Sinfonietta and a performance of Vivaldi’s Four Seasons and Handel’s Firework Music.",
-   "first_seen": "2026-12-31T13:04:44+00:00"
-  },
-  {
-   "id": "de0bfd424a11",
-   "category": "concerts",
-   "venue": "Vortex Jazz Club",
-   "venue_id": "vortex",
-   "title": "Ian Shaw’s New Year’s Eve Bash",
-   "url": "https://www.vortexjazz.co.uk/event/ian-shaws-new-years-eve-bash-8/",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "time": "21:30",
-   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2023/10/Ian-Shaw-NYE.jpg",
-   "description": "<p>We are delighted to welcome back the multi-award winning Ian Shaw (vocals, piano) for his traditional New Year’s Eve performance.</p>\\n",
-   "first_seen": "initial"
-  },
-  {
    "id": "de3ed106d21f",
    "category": "concerts",
    "venue": "Barbican",
@@ -1142,6 +1030,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "93d0e39e3333",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "Rachmaninov 2nd Piano Concerto and The Nutcracker Suite by Candlelight",
+   "url": "https://www.sjp.org.uk/whats-on/rachmaninov-2nd-piano-concerto-and-the-nutcracker-suite-by-candlelight/",
+   "start": "2027-01-02",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Warren-Mailley-Smith-scaled-e1788439460446.jpg",
+   "description": "Saturday 2 January 7.30pm Celebrate the New Year with a concert to remember featuring Rachmaninov and Tchaikovsky with The Piccadilly Sinfonietta and pianist Warren Mailley-Smith.",
+   "first_seen": "2027-01-01T13:38:41+00:00"
+  },
+  {
    "id": "e11410013d03",
    "category": "concerts",
    "venue": "Vortex Jazz Club",
@@ -1168,6 +1070,20 @@
    "image": "https://courtauld.ac.uk/wp-content/uploads/2025/11/Social-Courtauld_RGB_Black.png",
    "description": "Join us for a lecture presented by Surya Bowyer, Curator of Art and Visual Culture, Science Museum",
    "first_seen": "initial"
+  },
+  {
+   "id": "8d7cb98f9685",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "Visit the Conservatory",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/visit-the-conservatory",
+   "start": "2027-01-03",
+   "end": null,
+   "time": null,
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2017-08/0955-HDR%20Conservatory%2C%20Barbican%20Centre%2C%20CREDIT%20Max%20Colson.jpg.avif?itok=Moh1pDbn",
+   "description": "Visit the second biggest Conservatory in London and explore our hidden tropical oasis.",
+   "first_seen": "2027-01-01T13:38:41+00:00"
   },
   {
    "id": "a6d214ef7201",
@@ -1210,6 +1126,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/7P7xkTFdPoQxZDIlnsTli_AKDlE=/7108/width-600/.phpref54927sizewb2extjpgpage1alternative-1watermarkedknoattachtruevaccess_k_5sJJSmY",
    "description": "Explore Ensemble; Lotte Betts-Dean mezzo-soprano Feldman, Laure M Hiendl, Lisa Illean and Sivan Eldar",
    "first_seen": "initial"
+  },
+  {
+   "id": "6cd6d38983ea",
+   "category": "concerts",
+   "venue": "St James's Piccadilly",
+   "venue_id": "sjp",
+   "title": "Vivaldi's Four Seasons",
+   "url": "https://www.sjp.org.uk/whats-on/vivaldis-four-seasons-bohemian-symphony-orchestra-prague/",
+   "start": "2027-01-03",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/11/bsop_square.jpg",
+   "description": "Sunday 3 January 7.30pm Back by popular demand: Vivaldi's Four Seasons plus Pachelbel, Mozart, Bach and Handel, with violin soloist Matteo Hager.",
+   "first_seen": "2027-01-01T13:38:41+00:00"
   },
   {
    "id": "0f1794031950",
@@ -1506,18 +1436,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "180eec058b87",
+   "id": "ff7bf3bc5e9b",
    "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
    "title": "Free Friday Lunchtime Concert",
-   "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-8-jan-27/",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/free-friday-lunchtime-concert",
    "start": "2027-01-08",
    "end": null,
    "time": "12:30",
-   "image": "https://images.lso.co.uk/uploads/2026/03/Free_Friday_R8A5503.jpg?resize=150%2C150&gravity",
-   "description": "Make lunchtime musical with a free, bite-size concert with a small group of orchestral musicians.",
-   "first_seen": "2026-12-31T13:04:44+00:00"
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/240112%20LSO%20FLTC%20-%20low%20res.%20Credit_Tom%20Lovatt-136.jpg.avif?itok=VQ-ZGCdn",
+   "description": "Curious about instrumental music? Looking to make lunchtime musical? Try a bite-size, informal concert, performed by a small group of musicians.",
+   "first_seen": "2027-01-01T13:38:41+00:00"
   },
   {
    "id": "f1972e34d207",
@@ -1574,6 +1504,20 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "c086fa413aeb",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "The National Youth Orchestra: Voyage",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/the-national-youth-orchestra-zimmer-tchaikovsky",
+   "start": "2027-01-08",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Voyage%201920x1080.jpg.avif?itok=m6QGJcyH",
+   "description": "The National Youth Orchestra take you on an adventure through time, space and the human spirit.",
+   "first_seen": "2027-01-01T13:38:41+00:00"
   },
   {
    "id": "6f853b4a7060",
@@ -1856,18 +1800,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "5d3b3b290f38",
+   "id": "6ce843b34371",
    "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "John Adams at 80",
-   "url": "https://www.lso.co.uk/whats-on/john-adams-at-80-13-jan-27/",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "London Symphony Orchestra/John Adams",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrajohn-adams",
    "start": "2027-01-13",
    "end": null,
    "time": "19:00",
-   "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-62.jpg?resize=150%2C150&gravity",
-   "description": "John Adams joins the LSO for an evening of his own music, including After the Fall with pianist Víkingur Ólafsson, plus Shaker Loops, Short Ride in a Fast Machine and The Chairman Dances.",
-   "first_seen": "2026-12-31T13:04:44+00:00"
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/John%20Adams%20%E2%94%AC%C2%AE%20Riccardo%20Musacchio..jpg.avif?itok=GGZQk3Ux",
+   "description": "A feast of John Adams including the fizzing Short Ride and a coruscating piano concerto composed for tonight’s soloist, Víkingur Ólafsson.",
+   "first_seen": "2027-01-01T13:38:41+00:00"
   },
   {
    "id": "f2d7e8297dae",
@@ -2854,6 +2798,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "2d7cbae61c99",
+   "category": "exhibitions",
+   "venue": "Barbican Art Gallery",
+   "venue_id": "barbican-art",
+   "title": "Robert Wun",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/talking-fashion-robert-wun",
+   "start": "2027-01-22",
+   "end": "2027-04-30",
+   "time": null,
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/RW%20Woek%20In%20progress%20%282%29.jpg.avif?itok=ytCG7Y8o",
+   "description": "Combining sculptural forms and intricate details with conceptual storytelling collections, designer Robert Wun joins us as the first speaker in our new live conversations series.",
+   "first_seen": "2027-01-01T13:38:41+00:00"
+  },
+  {
    "id": "9c186d256944",
    "category": "lectures",
    "venue": "National Gallery",
@@ -2922,6 +2880,20 @@
    "image": "https://admin.wigmore-hall.org.uk/images/9neOtBeFryAFsDGvImLw0rmfuYs=/6903/width-600/.phpref51562sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_NTGx2Bc",
    "description": "Barbara Hannigan soprano; Bertrand Chamayou piano Cage and Satie",
    "first_seen": "initial"
+  },
+  {
+   "id": "f719c72a5501",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "Jasdeep Singh Degun x BBC Symphony Orchestra",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/jasdeep-singh-degun-x-bbc-symphony-orchestra",
+   "start": "2027-01-22",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/22%20Jan_RED_Image_Template%20Jasdeep%20Singh%20Degun%20Crop.jpg.avif?itok=_37ZTJjr",
+   "description": "Kirill Karabits conducts Jasdeep Singh Degun's new Sitar Concerto and Sergei Prokofiev's seventh symphony in a programme that bridges cultures, contexts and continents.",
+   "first_seen": "2027-01-01T13:38:41+00:00"
   },
   {
    "id": "8e2d50c94d12",
@@ -3490,6 +3462,20 @@
    "first_seen": "2026-12-23T12:18:00+00:00"
   },
   {
+   "id": "16d68fedb477",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-jazz",
+   "title": "Ronnie Scott's 100th Birthday",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/ronnie-scotts-100th-birthday",
+   "start": "2027-01-28",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Ronnie%20and%20Sonny%20img352%20credit%20Freddy%20Warren%20%281%29.jpg.avif?itok=2QwY28S6",
+   "description": "Marking 100 years since the birth of Ronnie Scott, this major concert celebrates the life and musical legacy of the legendary saxophonist, bandleader and co-founder of Ronnie Scott’s Jazz Club.",
+   "first_seen": "2027-01-01T13:38:41+00:00"
+  },
+  {
    "id": "b94a4e732132",
    "category": "concerts",
    "venue": "Vortex Jazz Club",
@@ -3690,6 +3676,20 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "31ac6a238595",
+   "category": "concerts",
+   "venue": "Wigmore Hall",
+   "venue_id": "wigmore",
+   "title": "Hebrides Ensemble; Joshua Ellicott tenor",
+   "url": "https://www.wigmore-hall.org.uk/whats-on/202701301930",
+   "start": "2027-01-30",
+   "end": null,
+   "time": "19:30",
+   "image": "https://admin.wigmore-hall.org.uk/images/TztJyYCRd7Ym3Cy33uC4zLVqZ2E=/6924/width-600/.phpref54938sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_teblmFA",
+   "description": "Hebrides Ensemble; Joshua Ellicott tenor Bevan Baker, Helen Grime, Judith Weir, Stuart MacRae and Thea Musgrave",
+   "first_seen": "2027-01-01T13:38:41+00:00"
   },
   {
    "id": "dc62a34a2e63",
@@ -4254,20 +4254,6 @@
    "image": "",
    "description": "",
    "first_seen": "2026-12-28T09:24:35+00:00"
-  },
-  {
-   "id": "82cd5af5aec1",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-jazz",
-   "title": "Guildhall Big Band: The Music of Allan Ganley",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/guildhall-big-band-with-elaine-delmar",
-   "start": "2027-02-10",
-   "end": null,
-   "time": "19:00",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/Elaine%20Delmar%201%202023%20%28credit%20Stephen%20Boffey%29.jpg.avif?itok=RTAxbpGg",
-   "description": "Matt Skelton leads Guildhall Big Band in a dynamic programme of music by legendary British drummer Allan Ganley, featuring multi-award-winning vocalist Elaine Delmar.",
-   "first_seen": "2026-12-30T12:49:34+00:00"
   },
   {
    "id": "4c2cd610066a",
