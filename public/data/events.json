@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:38:41+00:00",
+ "updated": "2027-01-02T12:12:27+00:00",
  "events": [
   {
    "id": "d6826d442d2a",
@@ -13,20 +13,6 @@
    "time": null,
    "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_OlWyXGY.jpg",
    "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "cf0c1e6a17be",
-   "category": "exhibitions",
-   "venue": "Barbican Art Gallery",
-   "venue_id": "barbican-art",
-   "title": "Concrete and Clay",
-   "url": "https://www.barbican.org.uk/whats-on/2025/event/concrete-and-clay-archiving-the-barbican",
-   "start": "2025-02-10",
-   "end": "2027-01-01",
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2023-04/DSC_2433%20%281%29.jpg.avif?itok=Pm7ykw-0",
-   "description": "This free installation invites visitors to orient themselves in the buildings and their complex, fascinating histories in an exciting new display at the heart of the Barbican’s Foyers.",
    "first_seen": "initial"
   },
   {
@@ -904,62 +890,6 @@
    "first_seen": "2026-12-21T12:57:15+00:00"
   },
   {
-   "id": "de3ed106d21f",
-   "category": "concerts",
-   "venue": "Barbican",
-   "venue_id": "barbican-music",
-   "title": "New Year’s Day Proms",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/new-years-day-proms",
-   "start": "2027-01-01",
-   "end": null,
-   "time": "15:00",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2025-09/BAR25%201500x800_NY.jpg.avif?itok=oe_GOAmj",
-   "description": "Begin the new year in unforgettable style with the New Year’s Day Proms - a rousing celebration of classical favourites, uplifting anthems, and beloved operatic gems.",
-   "first_seen": "initial"
-  },
-  {
-   "id": "3367d9414ad1",
-   "category": "concerts",
-   "venue": "St Martin-in-the-Fields",
-   "venue_id": "smitf",
-   "title": "New Year's Extravaganza by Candlelight",
-   "url": "https://www.stmartin-in-the-fields.org/whats-on/",
-   "start": "2027-01-01",
-   "end": null,
-   "time": "19:00",
-   "image": "",
-   "description": "",
-   "first_seen": "initial"
-  },
-  {
-   "id": "d5415ae74c29",
-   "category": "concerts",
-   "venue": "St James's Piccadilly",
-   "venue_id": "sjp",
-   "title": "The New Year's Day Piccadilly Prom",
-   "url": "https://www.sjp.org.uk/whats-on/the-new-years-day-piccadilly-prom-2/",
-   "start": "2027-01-01",
-   "end": null,
-   "time": "19:30",
-   "image": "https://www.sjp.org.uk/wp-content/uploads/2026/09/Piccadilly-Sinfonietta_WMS-Hrpsd-_-STRINGS_180825_by-Suzi-Corker-2-1-scaled.jpg",
-   "description": "Friday 1 January 7.30pm A concert celebrating the New Year with the world's greatest classical music, featuring the Piccadilly Sinfonietta performing Beethoven, Elgar & more.",
-   "first_seen": "2026-12-31T13:04:44+00:00"
-  },
-  {
-   "id": "62e22c8afa9e",
-   "category": "concerts",
-   "venue": "Vortex Jazz Club",
-   "venue_id": "vortex",
-   "title": "The Procrastinators NYE Party",
-   "url": "https://www.vortexjazz.co.uk/event/the-procrastinators-nye-party/",
-   "start": "2027-01-01",
-   "end": null,
-   "time": "19:45",
-   "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/09/The-Procrastinators-NYE-Party.jpeg",
-   "description": "<p><b>Doors Open 19:45, Music Starts 20:30 | </b>Please join the Procrastinators as they celebrate the New Year - as per tradition - one day late. Gypsy and Hotclub jazz, tango, Klezmer and some jazz standards from some of the best musos in London!</p>\\n",
-   "first_seen": "initial"
-  },
-  {
    "id": "63078898ac04",
    "category": "lectures",
    "venue": "The Wallace Collection",
@@ -1310,18 +1240,18 @@
    "first_seen": "initial"
   },
   {
-   "id": "616aab738a82",
+   "id": "9f6e6f434624",
    "category": "concerts",
-   "venue": "LSO (Barbican)",
-   "venue_id": "lso",
-   "title": "Half Six Fix: John Adams at 80",
-   "url": "https://www.lso.co.uk/whats-on/half-six-fix-john-adams-at-80-6-jan-27/",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "London Symphony Orchestra/Half Six Fix",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrahalf-six-fix-john-adams",
    "start": "2027-01-06",
    "end": null,
    "time": "18:30",
-   "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-73.jpg?fit=1024%2C1024",
-   "description": "Sir Simon Rattle leads the LSO in John Adams' dream‑infused Harmonielehre at a Half Six Fix concert, with performer insights and screens bringing you closer to the music.",
-   "first_seen": "2026-12-31T13:04:44+00:00"
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Untitled%20design%20%2859%29.jpg.avif?itok=OZSNqogm",
+   "description": "Relax, grab a drink, and kick-start your evening with a Half Six Fix concert. Introduced by the performers with screens in the Hall to bring you closer to the action.",
+   "first_seen": "2027-01-02T12:12:27+00:00"
   },
   {
    "id": "175c117cf779",
@@ -1560,6 +1490,20 @@
    "image": "https://www.vortexjazz.co.uk/wp-content/uploads/2026/12/Uphill-Game-with-special-guest-Ed-Jones-.jpeg",
    "description": "<p>Uphill Game are an acoustic contemporary jazz quartet based in Bristol, UK. They play open, dynamic, driving, delicate, exploratory, groove and melody-focused music.</p>\\n",
    "first_seen": "initial"
+  },
+  {
+   "id": "300251b398d8",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "London Symphony Orchestra/Sir Simon Rattle",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrasir-simon-rattle-1",
+   "start": "2027-01-10",
+   "end": null,
+   "time": null,
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Untitled%20design%20%2852%29.jpg.avif?itok=bhm1seJ0",
+   "description": "Experience the breadth of composer John Adams’ music, from relentless, pulsating minimalism to a powerful exploration of faith and social justice.",
+   "first_seen": "2027-01-02T12:12:27+00:00"
   },
   {
    "id": "1c71030af4e6",
@@ -2164,6 +2108,20 @@
    "first_seen": "2026-12-31T13:04:44+00:00"
   },
   {
+   "id": "f27af22c3c01",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "BBC SO Total Immersion: Music for Wellbeing",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/bbc-so-total-immersion-music-and-meditation-podcast-live",
+   "start": "2027-01-16",
+   "end": null,
+   "time": "17:00",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/16%20Jan_SO_Music%26Meditation_YELLOW.jpg.avif?itok=MT2VUkP3",
+   "description": "Total Immersion: Music for Wellbeing – The Music & Meditation Podcast Live with Izzy Judd, bestselling author Kirsty Gallagher and the BBC Singers.",
+   "first_seen": "2027-01-02T12:12:27+00:00"
+  },
+  {
    "id": "36b76c2e0a7b",
    "category": "concerts",
    "venue": "Wigmore Hall",
@@ -2248,6 +2206,20 @@
    "image": "",
    "description": "",
    "first_seen": "initial"
+  },
+  {
+   "id": "5faccc85fb90",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "Total Immersion: Music for Wellbeing",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/total-immersion-music-for-wellbeing-night-tracks-live",
+   "start": "2027-01-16",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Olivia%20Chaney%201920x1080.jpg.avif?itok=gAgAvKyC",
+   "description": "Night Tracks, live in concert: Olivia Chaney, Passepartout Duo and the BBC Symphony Orchestra present a programme for adventurous minds, inspired by the popular BBC Radio 3 and Radio 3 Unwind show.",
+   "first_seen": "2027-01-02T12:12:27+00:00"
   },
   {
    "id": "c8b17a0e160c",
@@ -2770,6 +2742,20 @@
    "first_seen": "initial"
   },
   {
+   "id": "89adfc8b51ea",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "MacMillan and Beethoven",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/britten-sinfonia-macmillan-and-beethoven",
+   "start": "2027-01-21",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-02/MacMillan-Childs%20composite.jpg.avif?itok=4A2G5Pj8",
+   "description": "200 years since the death of Beethoven, Britten Sinfonia performs a string orchestra arrangement of his astonishing late quartet, Op.131, said to have been his favourite.",
+   "first_seen": "2027-01-02T12:12:27+00:00"
+  },
+  {
    "id": "08e07084b764",
    "category": "concerts",
    "venue": "Vortex Jazz Club",
@@ -2796,20 +2782,6 @@
    "image": "https://www.wallacecollection.org/media/images/image-4ed0d628-f27a-4e3a-9286-f109.2e16d0ba.fill-720x720.jpg",
    "description": "Listen to this lively in conversation with Rachel Kneebone, Marina Warner and Alison Smith as they discuss Metamorphoses.",
    "first_seen": "initial"
-  },
-  {
-   "id": "2d7cbae61c99",
-   "category": "exhibitions",
-   "venue": "Barbican Art Gallery",
-   "venue_id": "barbican-art",
-   "title": "Robert Wun",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/talking-fashion-robert-wun",
-   "start": "2027-01-22",
-   "end": "2027-04-30",
-   "time": null,
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/RW%20Woek%20In%20progress%20%282%29.jpg.avif?itok=ytCG7Y8o",
-   "description": "Combining sculptural forms and intricate details with conceptual storytelling collections, designer Robert Wun joins us as the first speaker in our new live conversations series.",
-   "first_seen": "2027-01-01T13:38:41+00:00"
   },
   {
    "id": "9c186d256944",
@@ -3108,6 +3080,20 @@
    "image": null,
    "description": "Pete Long and His Goodmen recreate Benny Goodman's landmark 1938 Carnegie Hall concert at Cadogan Hall on 24 January 2027.",
    "first_seen": "initial"
+  },
+  {
+   "id": "53422d52db2f",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-music",
+   "title": "Unsound Presents: The Warp x Providenza Ensemble",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/unsound-presents-the-warp-x-providenza-ensemble",
+   "start": "2027-01-24",
+   "end": null,
+   "time": "19:30",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/sinfonetta%20%2B%20providenza.png.avif?itok=lrkqIEh8",
+   "description": "Six artists, commissioned by Warp Records and Unsound, make their orchestral debuts in our Hall, premiering new works for 30 strings alongside the Sinfonietta Cracovia.",
+   "first_seen": "2027-01-02T12:12:27+00:00"
   },
   {
    "id": "6c2fb3af0717",
@@ -4256,6 +4242,20 @@
    "first_seen": "2026-12-28T09:24:35+00:00"
   },
   {
+   "id": "82cd5af5aec1",
+   "category": "concerts",
+   "venue": "Barbican",
+   "venue_id": "barbican-jazz",
+   "title": "Guildhall Big Band: The Music of Allan Ganley",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/guildhall-big-band-with-elaine-delmar",
+   "start": "2027-02-10",
+   "end": null,
+   "time": "19:00",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/Elaine%20Delmar%201%202023%20%28credit%20Stephen%20Boffey%29.jpg.avif?itok=RTAxbpGg",
+   "description": "Matt Skelton leads Guildhall Big Band in a dynamic programme of music by legendary British drummer Allan Ganley, featuring multi-award-winning vocalist Elaine Delmar.",
+   "first_seen": "2027-01-02T12:12:27+00:00"
+  },
+  {
    "id": "4c2cd610066a",
    "category": "concerts",
    "venue": "LPO (Royal Festival Hall)",
@@ -4794,6 +4794,20 @@
    "source": "manual",
    "checked": "2026-12-28",
    "first_seen": "initial"
+  },
+  {
+   "id": "dc4efe3f0f5e",
+   "category": "concerts",
+   "venue": "Cadogan Hall",
+   "venue_id": "cadogan",
+   "title": "Jason Fox",
+   "url": "https://cadoganhall.com/whats-on/jason-fox-embrace-the-chaos/",
+   "start": "2027-02-18",
+   "end": null,
+   "time": "19:30",
+   "image": null,
+   "description": "Former Special Forces operator Jason Fox brings Embrace the Chaos to Cadogan Hall, London on 18 February 2027.",
+   "first_seen": "2027-01-02T12:12:27+00:00"
   },
   {
    "id": "241977e5d5ec",
@@ -5614,6 +5628,20 @@
    "source": "manual",
    "checked": "2026-12-28",
    "first_seen": "initial"
+  },
+  {
+   "id": "3a9adc3998a2",
+   "category": "exhibitions",
+   "venue": "Barbican Art Gallery",
+   "venue_id": "barbican-art",
+   "title": "Dayanita Singh",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/dayanita-singh",
+   "start": "2027-03-10",
+   "end": "2027-05-23",
+   "time": null,
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Ustad%20Museum.jpg.avif?itok=FjBvGXdn",
+   "description": "The photographer transforms The Curve into a shifting landscape of images, reflecting the impact of Indian classical music on her pioneering artistic practice.",
+   "first_seen": "2027-01-02T12:12:27+00:00"
   },
   {
    "id": "2f998cb10a3f",
